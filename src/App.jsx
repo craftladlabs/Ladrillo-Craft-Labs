@@ -11,7 +11,7 @@ const APPROACH_IMAGE = '/studio-native-android.jpg';
 const PROCESS_IMAGE = '/studio-ship-what-matters.jpg';
 const CONTACT_IMAGE = 'https://framerusercontent.com/images/Ztsh1waF6cXu6Nljn0tIedrS4YY.png';
 const STREAMPLAYER_LOGO = 'https://streamplayerapp.netlify.app/Streamlogo.svg';
-const WEB3FORMS_ACCESS_KEY = '4e7647ab-0995-404a-939a-82247c2ba8c5';
+const WEB3FORMS_ACCESS_KEY = 'c0a8221e-2af8-4aa2-b548-20f87a75fe7e';
 
 const THEMES = ['cyber', 'dark', 'swiss'];
 
