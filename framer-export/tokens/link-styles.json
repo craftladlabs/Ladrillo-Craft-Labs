@@ -1,0 +1,66 @@
+[
+  {
+    "id": "BmwJsiX6X",
+    "type": "LinkStylePresetNode",
+    "name": "Navigation Link",
+    "$parentId": "presets",
+    "link": {
+      "textColor": "#0F1011",
+      "textDecoration": "none",
+      "hover": {
+        "textColor": "#8A8A8A"
+      },
+      "current": {
+        "textColor": "#8A8A8A"
+      },
+      "transition": {
+        "type": "tween",
+        "ease": [
+          0.44,
+          0,
+          0.56,
+          1
+        ],
+        "duration": "0.2s",
+        "delay": "0s"
+      }
+    },
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "bHjThgFW3",
+    "type": "LinkStylePresetNode",
+    "name": "Footer Link",
+    "$parentId": "presets",
+    "link": {
+      "textColor": "#0F1011",
+      "textDecoration": "none",
+      "hover": {
+        "textColor": "#8A8A8A"
+      },
+      "current": {},
+      "transition": {
+        "type": "tween",
+        "ease": [
+          0.44,
+          0,
+          0.56,
+          1
+        ],
+        "duration": "0.2s",
+        "delay": "0s"
+      }
+    },
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  }
+]

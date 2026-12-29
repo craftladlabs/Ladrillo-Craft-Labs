@@ -1,0 +1,1093 @@
+[
+  {
+    "id": "u6zvQPzzQ",
+    "type": "TextStylePresetNode",
+    "name": "H1",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "76px",
+        "letterSpacing": "-0.035em",
+        "lineHeight": "0.94em",
+        "paragraphSpacing": "0px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "61px",
+        "letterSpacing": "-0.035em",
+        "lineHeight": "0.98em",
+        "paragraphSpacing": "0px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "49px",
+        "letterSpacing": "-0.03em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "76px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.035em",
+    "lineHeight": "0.94em",
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 0,
+    "tag": "h1",
+    "textWrap": "balance",
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "bQpfyhZiN",
+    "type": "TextStylePresetNode",
+    "name": "H2",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "64px",
+        "letterSpacing": "-0.04em",
+        "lineHeight": "1.02em",
+        "paragraphSpacing": "40px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "48px",
+        "letterSpacing": "-0.03em",
+        "lineHeight": "1.04em",
+        "paragraphSpacing": "40px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "36px",
+        "letterSpacing": "-0.025em",
+        "lineHeight": "1.06em",
+        "paragraphSpacing": "40px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "64px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.04em",
+    "lineHeight": "1.02em",
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 40,
+    "tag": "h2",
+    "textWrap": "balance",
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "wT3_zpGnD",
+    "type": "TextStylePresetNode",
+    "name": "H3",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "25px",
+        "letterSpacing": "-0.02em",
+        "lineHeight": "1.14em",
+        "paragraphSpacing": "40px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "25px",
+        "letterSpacing": "-0.02em",
+        "lineHeight": "1.16em",
+        "paragraphSpacing": "40px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "20px",
+        "letterSpacing": "-0.015em",
+        "lineHeight": "1.2em",
+        "paragraphSpacing": "40px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "25px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.02em",
+    "lineHeight": "1.14em",
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 40,
+    "tag": "h3",
+    "textWrap": "balance",
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "BZIZ5gUl_",
+    "type": "TextStylePresetNode",
+    "name": "Large",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "20px",
+        "letterSpacing": "-0.005em",
+        "lineHeight": "1.45em",
+        "paragraphSpacing": "20px"
+      },
+      "medium": {
+        "minWidth": "0px",
+        "fontSize": "18px",
+        "letterSpacing": "-0.005em",
+        "lineHeight": "1.52em",
+        "paragraphSpacing": "20px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "20px",
+    "fontStyle": "normal",
+    "fontWeight": 400,
+    "letterSpacing": "-0.005em",
+    "lineHeight": "1.45em",
+    "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+    "paragraphSpacing": 20,
+    "textWrap": "balance",
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "QILN05JCQ",
+    "type": "TextStylePresetNode",
+    "name": "P",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "0px",
+        "fontSize": "16px",
+        "letterSpacing": "0em",
+        "lineHeight": "1.55em",
+        "paragraphSpacing": "20px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "16px",
+    "fontStyle": "normal",
+    "fontWeight": 400,
+    "letterSpacing": "0em",
+    "lineHeight": "1.55em",
+    "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+    "paragraphSpacing": 20,
+    "textWrap": "balance",
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "JQg7H5EAd",
+    "type": "TextStylePresetNode",
+    "name": "Label",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "0px",
+        "fontSize": "11px",
+        "letterSpacing": "0.14em",
+        "lineHeight": "1.2em",
+        "paragraphSpacing": "20px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "11px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "0.14em",
+    "lineHeight": "1.2em",
+    "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+    "textTransform": "uppercase",
+    "paragraphSpacing": 20,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "L77mx_OVM",
+    "type": "TextStylePresetNode",
+    "name": "Button",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "0px",
+        "fontSize": "13px",
+        "letterSpacing": "0.08em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "20px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "13px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "0.08em",
+    "lineHeight": "1em",
+    "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+    "textTransform": "uppercase",
+    "paragraphSpacing": 20,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "yn4Zs6Y12",
+    "type": "TextStylePresetNode",
+    "name": "Display",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "96px",
+        "letterSpacing": "-0.045em",
+        "lineHeight": "1.02em",
+        "paragraphSpacing": "0px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "52px",
+        "letterSpacing": "-0.04em",
+        "lineHeight": "1.02em",
+        "paragraphSpacing": "0px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "40px",
+        "letterSpacing": "-0.035em",
+        "lineHeight": "1.04em",
+        "paragraphSpacing": "0px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "96px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.045em",
+    "lineHeight": "1.02em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 0,
+    "tag": "h1",
+    "textWrap": "balance",
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "i_EUTiQTP",
+    "type": "TextStylePresetNode",
+    "name": "H4",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "20px",
+        "letterSpacing": "-0.02em",
+        "paragraphSpacing": "28px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "19px",
+        "letterSpacing": "-0.015em",
+        "lineHeight": "1.22em",
+        "paragraphSpacing": "28px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "18px",
+        "letterSpacing": "-0.01em",
+        "lineHeight": "1.24em",
+        "paragraphSpacing": "24px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "20px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.02em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 28,
+    "tag": "h4",
+    "textWrap": "balance",
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "LEh1oPSZ8",
+    "type": "TextStylePresetNode",
+    "name": "H5",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "18px",
+        "letterSpacing": "-0.015em",
+        "lineHeight": "1.25em",
+        "paragraphSpacing": "24px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "17px",
+        "letterSpacing": "-0.01em",
+        "lineHeight": "1.28em",
+        "paragraphSpacing": "24px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "16px",
+        "letterSpacing": "-0.005em",
+        "lineHeight": "1.3em",
+        "paragraphSpacing": "20px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "18px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.015em",
+    "lineHeight": "1.25em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 24,
+    "tag": "h5",
+    "textWrap": "balance",
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "oyzio_ATn",
+    "type": "TextStylePresetNode",
+    "name": "H6",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "lineHeight": "1.3em",
+        "paragraphSpacing": "20px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "15px",
+        "lineHeight": "1.32em",
+        "paragraphSpacing": "20px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "14px",
+        "lineHeight": "1.35em",
+        "paragraphSpacing": "18px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontStyle": "normal",
+    "fontWeight": 600,
+    "lineHeight": "1.3em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 20,
+    "tag": "h6",
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "Mk9QWU44Y",
+    "type": "TextStylePresetNode",
+    "name": "Quote",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "24px",
+        "letterSpacing": "-0.02em",
+        "lineHeight": "1.35em",
+        "paragraphSpacing": "24px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "22px",
+        "letterSpacing": "-0.015em",
+        "lineHeight": "1.38em",
+        "paragraphSpacing": "24px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "20px",
+        "letterSpacing": "-0.01em",
+        "lineHeight": "1.4em",
+        "paragraphSpacing": "20px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "24px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.02em",
+    "lineHeight": "1.35em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 24,
+    "textWrap": "balance",
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "NAy2mLWAJ",
+    "type": "TextStylePresetNode",
+    "name": "Meta Strong",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "15px",
+        "lineHeight": "1.25em",
+        "paragraphSpacing": "16px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "15px",
+        "lineHeight": "1.25em",
+        "paragraphSpacing": "16px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "14px",
+        "lineHeight": "1.3em",
+        "paragraphSpacing": "16px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "15px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "lineHeight": "1.25em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 16,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "Yr2x_e407",
+    "type": "TextStylePresetNode",
+    "name": "Meta",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "14px",
+        "lineHeight": "1.4em",
+        "paragraphSpacing": "16px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "14px",
+        "lineHeight": "1.4em",
+        "paragraphSpacing": "16px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "13px",
+        "lineHeight": "1.42em",
+        "paragraphSpacing": "16px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "14px",
+    "fontStyle": "normal",
+    "fontWeight": 400,
+    "lineHeight": "1.4em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+    "paragraphSpacing": 16,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "eXQG1mYt9",
+    "type": "TextStylePresetNode",
+    "name": "Small Strong",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "13px",
+        "lineHeight": "1.25em",
+        "paragraphSpacing": "14px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "13px",
+        "lineHeight": "1.25em",
+        "paragraphSpacing": "14px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "13px",
+        "lineHeight": "1.3em",
+        "paragraphSpacing": "14px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "13px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "lineHeight": "1.25em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 14,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "D0B8xNkn6",
+    "type": "TextStylePresetNode",
+    "name": "Small",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "13px",
+        "lineHeight": "1.4em",
+        "paragraphSpacing": "14px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "13px",
+        "lineHeight": "1.4em",
+        "paragraphSpacing": "14px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "13px",
+        "lineHeight": "1.42em",
+        "paragraphSpacing": "14px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "13px",
+    "fontStyle": "normal",
+    "fontWeight": 400,
+    "lineHeight": "1.4em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+    "paragraphSpacing": 14,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "H23amC5BL",
+    "type": "TextStylePresetNode",
+    "name": "XSmall",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "12px",
+        "lineHeight": "1.3em",
+        "paragraphSpacing": "12px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "12px",
+        "lineHeight": "1.3em",
+        "paragraphSpacing": "12px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "12px",
+        "lineHeight": "1.35em",
+        "paragraphSpacing": "12px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "12px",
+    "fontStyle": "normal",
+    "fontWeight": 400,
+    "lineHeight": "1.3em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+    "paragraphSpacing": 12,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "usrS3FonB",
+    "type": "TextStylePresetNode",
+    "name": "Navigation",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "12px",
+        "letterSpacing": "0.08em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "12px",
+        "letterSpacing": "0.08em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "12px",
+        "letterSpacing": "0.08em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "12px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "0.08em",
+    "lineHeight": "1em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "textTransform": "uppercase",
+    "paragraphSpacing": 0,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "he8HyYdy0",
+    "type": "TextStylePresetNode",
+    "name": "Menu",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "36px",
+        "letterSpacing": "-0.02em",
+        "paragraphSpacing": "0px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "36px",
+        "letterSpacing": "-0.02em",
+        "paragraphSpacing": "0px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "32px",
+        "letterSpacing": "-0.02em",
+        "paragraphSpacing": "0px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "36px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.02em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 0,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "YJNfIRKqv",
+    "type": "TextStylePresetNode",
+    "name": "Brand",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "18px",
+        "letterSpacing": "-0.03em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "18px",
+        "letterSpacing": "-0.03em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "18px",
+        "letterSpacing": "-0.03em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "18px",
+    "fontStyle": "normal",
+    "fontWeight": 900,
+    "letterSpacing": "-0.03em",
+    "lineHeight": "1em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 0,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "Usad4_kZl",
+    "type": "TextStylePresetNode",
+    "name": "Metric",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "31px",
+        "letterSpacing": "-0.035em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "31px",
+        "letterSpacing": "-0.035em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "28px",
+        "letterSpacing": "-0.03em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "31px",
+    "fontStyle": "normal",
+    "fontWeight": 700,
+    "letterSpacing": "-0.035em",
+    "lineHeight": "1em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 0,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "xjd5JT3Tf",
+    "type": "TextStylePresetNode",
+    "name": "Index",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "64px",
+        "letterSpacing": "-0.055em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "56px",
+        "letterSpacing": "-0.05em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "48px",
+        "letterSpacing": "-0.045em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "64px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.055em",
+    "lineHeight": "1em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "textTransform": "uppercase",
+    "paragraphSpacing": 0,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "iDRcXgboC",
+    "type": "TextStylePresetNode",
+    "name": "Large",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "72px",
+        "letterSpacing": "-0.06em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "64px",
+        "letterSpacing": "-0.055em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "52px",
+        "letterSpacing": "-0.05em",
+        "lineHeight": "1em",
+        "paragraphSpacing": "0px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "72px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.06em",
+    "lineHeight": "1em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "textTransform": "uppercase",
+    "paragraphSpacing": 0,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "wdporkdYe",
+    "type": "TextStylePresetNode",
+    "name": "Display",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "300px",
+        "letterSpacing": "-0.06em",
+        "lineHeight": "0.8em",
+        "paragraphSpacing": "0px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "220px",
+        "letterSpacing": "-0.06em",
+        "lineHeight": "0.82em",
+        "paragraphSpacing": "0px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "160px",
+        "letterSpacing": "-0.055em",
+        "lineHeight": "0.85em",
+        "paragraphSpacing": "0px"
+      }
+    },
+    "fontName": "Switzer",
+    "fontSize": "300px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.06em",
+    "lineHeight": "0.8em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+    "paragraphSpacing": 0,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  }
+]

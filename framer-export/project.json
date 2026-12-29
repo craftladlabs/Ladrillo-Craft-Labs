@@ -1,0 +1,109 @@
+{
+  "projectId": "IcdXZWFWoyHLDgm7xAbF",
+  "title": "Contora® - company business website (copy)",
+  "metadata": {
+    "title": "Contora — Digital Products, Brands & Interactive Websites",
+    "description": "Contora is an independent digital studio creating high-converting products, brand systems, and interactive Framer websites for ambitious companies.",
+    "socialImage": "data:framer/asset-reference,X0R1bF9WijaTCk8az5Gu9cei8.png?originalFilename=c1.png&width=1200&height=630",
+    "favicon": "data:framer/asset-reference,4x1qmMGwSSKXL4ofdIqRJnYHow.png?originalFilename=c_2.png&width=64&height=64",
+    "faviconDark": "data:framer/asset-reference,gBYDeh4ToNFIKPbksXMNROKsc0.png?originalFilename=c_1.png&width=64&height=64",
+    "appleTouchIcon": "data:framer/asset-reference,29uYMcKOm2O77Xi9c9IcT2qQqn0.png?originalFilename=c_w180.png&width=180&height=180",
+    "reducedMotion": true,
+    "adaptLayoutToTextDirection": true,
+    "automaticLocale": false,
+    "fontDisplaySwap": "auto",
+    "yieldThirdPartyScripts": true,
+    "enableFormsUTMTracking": false,
+    "canonicalURL": "default"
+  },
+  "fonts": [
+    "Switzer",
+    "Raleway",
+    "Geist Mono"
+  ],
+  "defaultLayoutTemplate": {
+    "id": "VcL4UJC81",
+    "name": "Main Landing"
+  },
+  "branch": {
+    "id": "main",
+    "title": "main",
+    "joined": true
+  },
+  "codeExports": {
+    "FluidmaskReveal.tsx": [
+      {
+        "id": "codeFile/MSp9gOo:default",
+        "displayName": "FluidMaskReveal",
+        "type": "component"
+      }
+    ],
+    "SwissMotion.tsx": [
+      {
+        "id": "codeFile/vwfIL1A:withSwissMotion",
+        "displayName": "withSwissMotion",
+        "type": "override"
+      }
+    ],
+    "SmoothScroll.tsx": [
+      {
+        "id": "codeFile/IeMKuWl:default",
+        "displayName": "SmoothScroll",
+        "type": "component"
+      }
+    ],
+    "QuickRetureControl.tsx": [
+      {
+        "id": "codeFile/VRZU2Xl:default",
+        "displayName": "QuickReturnController",
+        "type": "component"
+      }
+    ]
+  },
+  "canvasComponents": [
+    {
+      "id": "IjtC6TuFS",
+      "displayName": "Button"
+    },
+    {
+      "id": "u6HCwoWmL",
+      "displayName": "Section Header"
+    },
+    {
+      "id": "iGqO2oeMs",
+      "displayName": "Project Card"
+    },
+    {
+      "id": "ZA78LQFZI",
+      "displayName": "Service Row"
+    },
+    {
+      "id": "QgMzejXgZ",
+      "displayName": "Process Step"
+    },
+    {
+      "id": "CTdunC3Ba",
+      "displayName": "Testimonial"
+    },
+    {
+      "id": "I9yCxLWS_",
+      "displayName": "FAQ Item"
+    },
+    {
+      "id": "jZaxCOBvU",
+      "displayName": "Submit"
+    },
+    {
+      "id": "PnPTGFaWo",
+      "displayName": "Header"
+    },
+    {
+      "id": "ly4jvcZxZ",
+      "displayName": "CTA"
+    },
+    {
+      "id": "U8gvcaT3Y",
+      "displayName": "Value Card"
+    }
+  ]
+}

@@ -1,96 +1,523 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* Theme 1: Cyber (Default — Cyber Lime / Electric Cobalt / Hot Magenta) */
+:root,
+:root[data-theme="cyber"] {
+  --color-primary: #b8ff2c;
+  --color-on-primary: #1e40ff;
+  --color-secondary: #1e40ff;
+  --color-accent: #ff2a85;
+  --color-bg: #f4f4f2;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f4f4f2;
+  --color-ink: #0f1011;
+  --color-pure-dark: #000000;
+  --color-ink-body: rgba(15, 16, 17, 0.78);
+  --color-ink-meta: rgba(15, 16, 17, 0.58);
+  --color-border: #e2e2df;
+  --color-plate-bg: #0e070d;
+  --color-privacy-bg: #0f1011;
+
+  /* Why CLL pillar cards */
+  --pillar-1-bg: #f4f4f2;
+  --pillar-1-fg: #0f1011;
+  --pillar-1-body: rgba(15, 16, 17, 0.78);
+  --pillar-1-meta: rgba(15, 16, 17, 0.62);
+  --pillar-1-border: #e2e2df;
+
+  --pillar-2-bg: #b8ff2c;
+  --pillar-2-fg: #1e40ff;
+  --pillar-2-body: rgba(15, 16, 17, 0.88);
+  --pillar-2-meta: rgba(15, 16, 17, 0.78);
+  --pillar-2-border: #b8ff2c;
+
+  --pillar-3-bg: #1e40ff;
+  --pillar-3-fg: #ffffff;
+  --pillar-3-body: rgba(255, 255, 255, 0.9);
+  --pillar-3-meta: #b8ff2c;
+  --pillar-3-border: #1e40ff;
+
+  /* Feature accent tiles (Distribution) */
+  --tile-accent-bg: #b8ff2c;
+  --tile-accent-fg: #0f1011;
+  --tile-accent-label: #1e40ff;
+  --tile-accent-border: #b8ff2c;
+
+  --ease-swiss: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-roll: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+/* Theme 2: Dark (Everything pure black #000000, black text becomes white #FFFFFF) */
+:root[data-theme="dark"] {
+  --color-primary: #b8ff2c;
+  --color-on-primary: #000000;
+  --color-secondary: #1e40ff;
+  --color-accent: #ff2a85;
+  --color-bg: #000000;
+  --color-surface: #000000;
+  --color-surface-alt: #000000;
+  --color-ink: #ffffff;
+  --color-pure-dark: #000000;
+  --color-ink-body: rgba(255, 255, 255, 0.84);
+  --color-ink-meta: rgba(255, 255, 255, 0.62);
+  --color-border: rgba(255, 255, 255, 0.22);
+  --color-plate-bg: #000000;
+  --color-privacy-bg: #000000;
+
+  --pillar-1-bg: #000000;
+  --pillar-1-fg: #ffffff;
+  --pillar-1-body: rgba(255, 255, 255, 0.84);
+  --pillar-1-meta: rgba(255, 255, 255, 0.62);
+  --pillar-1-border: rgba(255, 255, 255, 0.22);
+
+  --pillar-2-bg: #000000;
+  --pillar-2-fg: #b8ff2c;
+  --pillar-2-body: rgba(255, 255, 255, 0.88);
+  --pillar-2-meta: #b8ff2c;
+  --pillar-2-border: rgba(184, 255, 44, 0.55);
+
+  --pillar-3-bg: #000000;
+  --pillar-3-fg: #5c7cff;
+  --pillar-3-body: rgba(255, 255, 255, 0.88);
+  --pillar-3-meta: #ff2a85;
+  --pillar-3-border: rgba(92, 124, 255, 0.6);
+
+  --tile-accent-bg: #000000;
+  --tile-accent-fg: #ffffff;
+  --tile-accent-label: #b8ff2c;
+  --tile-accent-border: rgba(184, 255, 44, 0.55);
+}
+
+/* Theme 3: Swiss (Classic Contora® Monochrome + Terracotta) */
+:root[data-theme="swiss"] {
+  --color-primary: #0f1011;
+  --color-on-primary: #ffffff;
+  --color-secondary: #e05a2b;
+  --color-accent: #0f1011;
+  --color-bg: #e8e8e8;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f4f4f2;
+  --color-ink: #0f1011;
+  --color-pure-dark: #000000;
+  --color-ink-body: rgba(15, 16, 17, 0.74);
+  --color-ink-meta: rgba(15, 16, 17, 0.58);
+  --color-border: #d8d8d5;
+  --color-plate-bg: #0e070d;
+  --color-privacy-bg: #0f1011;
+
+  --pillar-1-bg: #f4f4f2;
+  --pillar-1-fg: #0f1011;
+  --pillar-1-body: rgba(15, 16, 17, 0.74);
+  --pillar-1-meta: rgba(15, 16, 17, 0.58);
+  --pillar-1-border: #d8d8d5;
+
+  --pillar-2-bg: #ffffff;
+  --pillar-2-fg: #0f1011;
+  --pillar-2-body: rgba(15, 16, 17, 0.74);
+  --pillar-2-meta: rgba(15, 16, 17, 0.58);
+  --pillar-2-border: #0f1011;
+
+  --pillar-3-bg: #0f1011;
+  --pillar-3-fg: #ffffff;
+  --pillar-3-body: rgba(255, 255, 255, 0.8);
+  --pillar-3-meta: rgba(255, 255, 255, 0.65);
+  --pillar-3-border: #0f1011;
+
+  --tile-accent-bg: #f4f4f2;
+  --tile-accent-fg: #0f1011;
+  --tile-accent-label: #e05a2b;
+  --tile-accent-border: #d8d8d5;
+}
+
+/* Guaranteed theme-safe Why CLL cards */
+.pillar-card-1 {
+  background-color: var(--pillar-1-bg);
+  color: var(--pillar-1-fg);
+  border: 1px solid var(--pillar-1-border);
+}
+.pillar-card-1 .pillar-body { color: var(--pillar-1-body); }
+.pillar-card-1 .pillar-meta { color: var(--pillar-1-meta); border-top: 1px solid var(--pillar-1-border); }
+
+.pillar-card-2 {
+  background-color: var(--pillar-2-bg);
+  color: var(--pillar-2-fg);
+  border: 1px solid var(--pillar-2-border);
+}
+.pillar-card-2 .pillar-body { color: var(--pillar-2-body); }
+.pillar-card-2 .pillar-meta { color: var(--pillar-2-meta); border-top: 1px solid currentColor; border-top-color: rgba(128, 128, 128, 0.28); }
+
+.pillar-card-3 {
+  background-color: var(--pillar-3-bg);
+  color: var(--pillar-3-fg);
+  border: 1px solid var(--pillar-3-border);
+}
+.pillar-card-3 .pillar-body { color: var(--pillar-3-body); }
+.pillar-card-3 .pillar-meta { color: var(--pillar-3-meta); border-top: 1px solid rgba(255, 255, 255, 0.25); }
+
+.accent-tile {
+  background-color: var(--tile-accent-bg);
+  color: var(--tile-accent-fg);
+  border: 1px solid var(--tile-accent-border);
+}
+.accent-tile .accent-tile-label {
+  color: var(--tile-accent-label);
+}
+
+/* Pure black dark mode safeguard — overrides cached Tailwind hex utilities & form controls */
+:root[data-theme="dark"],
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] #root,
+:root[data-theme="dark"] header,
+:root[data-theme="dark"] main,
+:root[data-theme="dark"] section,
+:root[data-theme="dark"] footer,
+:root[data-theme="dark"] article,
+:root[data-theme="dark"] form,
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] textarea,
+:root[data-theme="dark"] .bg-surface,
+:root[data-theme="dark"] .bg-surfaceAlt,
+:root[data-theme="dark"] .bg-paper,
+:root[data-theme="dark"] .bg-subtle,
+:root[data-theme="dark"] .bg-white,
+:root[data-theme="dark"] .bg-inkPure {
+  background-color: #000000 !important;
+  color-scheme: dark;
+}
+
+:root[data-theme="dark"] .text-ink {
+  color: #ffffff !important;
+}
+
+:root[data-theme="dark"] .text-inkBody {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+:root[data-theme="dark"] .text-inkMeta {
+  color: rgba(255, 255, 255, 0.62) !important;
+}
+
+:root[data-theme="dark"] .border-line,
+:root[data-theme="dark"] .divide-line > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+:root[data-theme="dark"] .swiss-btn-secondary {
+  background-color: #000000 !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+  color: #ffffff !important;
+}
+
+:root[data-theme="dark"] .swiss-btn-secondary:hover {
+  background-color: #1e40ff !important;
+  border-color: #1e40ff !important;
+  color: #ffffff !important;
+}
+
+:root[data-theme="dark"] .swiss-btn-dark {
+  background-color: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+:root[data-theme="dark"] .swiss-btn-dark:hover {
+  background-color: #b8ff2c !important;
+  border-color: #b8ff2c !important;
+  color: #000000 !important;
+}
+
+:root[data-theme="dark"] button.bg-surface {
+  background-color: #000000 !important;
+  color: rgba(255, 255, 255, 0.82) !important;
+}
+
+:root[data-theme="dark"] button.bg-surface:hover {
+  background-color: #b8ff2c !important;
+  color: #000000 !important;
+}
+
+:root[data-theme="dark"] button.bg-electricCobalt {
+  background-color: #1e40ff !important;
+  color: #ffffff !important;
+}
+
+:root[data-theme="dark"] select option {
+  background-color: #000000;
+  color: #ffffff;
+}
+
 html {
   scroll-behavior: smooth;
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background-color: #181B20;
-  color: #F1F5F9;
-  overflow-x: hidden;
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  overflow-x: clip;
+  margin: 0;
+  transition: background-color 0.25s var(--ease-swiss), color 0.25s var(--ease-swiss);
 }
 
-/* Subtle architectural blueprint grid */
-.lab-grid {
-  background-size: 56px 56px;
-  background-image: 
-    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+h1, h2, h3, h4 {
+  font-family: "Space Grotesk", "Inter", sans-serif;
+  font-weight: 700;
 }
 
-/* Glassmorphic Header */
-.lab-nav {
-  background: rgba(24, 27, 32, 0.85);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+code, .font-mono {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-weight: 500;
 }
 
-/* Studio Cards */
-.lab-card {
-  background: linear-gradient(160deg, rgba(36, 41, 49, 0.82) 0%, rgba(26, 30, 36, 0.94) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+/* Previous ladrillo® display wordmark font — scoped solely to craftladlabs title text */
+.font-brand {
+  font-family: "Switzer", "Inter", system-ui, sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  text-transform: lowercase;
 }
 
-.lab-card:hover {
-  border-color: rgba(224, 90, 43, 0.45);
-  transform: translateY(-4px);
-  box-shadow: 0 22px 44px -16px rgba(0, 0, 0, 0.65);
+/* Signature Sharp Swiss Rolling Buttons */
+.swiss-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 0;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 15px 22px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  transition: background-color 0.3s var(--ease-swiss), border-color 0.3s var(--ease-swiss), color 0.3s var(--ease-swiss);
 }
 
-/* StreamPlayer Spotlight Container (Pink Vortex accent within Lab Slate) */
-.streamplayer-showcase {
-  background: radial-gradient(circle at 85% 20%, rgba(255, 20, 147, 0.14) 0%, rgba(30, 34, 40, 0.95) 55%, rgba(20, 12, 18, 0.98) 100%);
-  border: 1px solid rgba(255, 105, 180, 0.25);
-  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.75);
+.swiss-btn-primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
 }
 
-/* Dual-Tone Gradient Text */
-.duotone-text {
-  background: linear-gradient(125deg, #FFFFFF 0%, #F07549 52%, #4299E1 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+.swiss-btn-primary:hover {
+  background-color: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: #ffffff;
 }
 
-.btn-terra {
-  background: linear-gradient(135deg, #E05A2B 0%, #C8481C 100%);
-  box-shadow: 0 10px 26px -6px rgba(224, 90, 43, 0.45);
-  transition: all 0.25s ease;
+.swiss-btn-dark {
+  background-color: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-surface);
 }
 
-.btn-terra:hover {
-  background: linear-gradient(135deg, #F07549 0%, #E05A2B 100%);
-  box-shadow: 0 14px 32px -4px rgba(224, 90, 43, 0.65);
-  transform: translateY(-2px);
+.swiss-btn-dark:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
 }
 
-.btn-stream-pink {
-  background: linear-gradient(135deg, #FF1493 0%, #D946EF 100%);
-  box-shadow: 0 10px 28px -6px rgba(255, 20, 147, 0.5);
-  transition: all 0.25s ease;
+.swiss-btn-secondary {
+  background-color: var(--color-surface);
+  border-color: var(--color-ink);
+  color: var(--color-ink);
 }
 
-.btn-stream-pink:hover {
-  box-shadow: 0 14px 36px -4px rgba(255, 20, 147, 0.75);
-  transform: translateY(-2px);
+.swiss-btn-secondary:hover {
+  background-color: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: #ffffff;
 }
 
-/* Custom Scrollbar */
+.swiss-btn-accent {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #ffffff;
+}
+
+.swiss-btn-accent:hover {
+  background-color: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-primary);
+}
+
+.swiss-btn-ghost-dark {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+}
+
+.swiss-btn-ghost-dark:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.swiss-btn-roll {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+  line-height: 1.15;
+}
+
+.swiss-btn-roll > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.44s var(--ease-roll), opacity 0.44s var(--ease-roll);
+}
+
+.swiss-btn-roll > span:last-child {
+  position: absolute;
+  inset: 0;
+  transform: translateY(115%);
+  opacity: 0;
+}
+
+.swiss-btn:hover .swiss-btn-roll > span:first-child {
+  transform: translateY(-115%);
+  opacity: 0;
+}
+
+.swiss-btn:hover .swiss-btn-roll > span:last-child {
+  transform: translateY(0%);
+  opacity: 1;
+}
+
+/* Swiss Motion Reveal */
+.swiss-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s var(--ease-swiss), transform 0.7s var(--ease-swiss);
+  will-change: opacity, transform;
+}
+
+.swiss-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Branded Cyber Lime + Electric Cobalt CLL Loader (ONLY place with solid lime bg) */
+@keyframes cll-loader-bar {
+  0% {
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+  65% {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+  100% {
+    transform: scaleX(1);
+    transform-origin: right;
+  }
+}
+
+@keyframes cll-logo-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.9) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.cll-loader-overlay {
+  background-color: #b8ff2c;
+  transition: transform 0.55s var(--ease-roll), opacity 0.35s var(--ease-swiss);
+}
+
+.cll-loader-overlay[data-phase="enter"] {
+  transform: translateY(0%);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cll-loader-overlay[data-phase="exit"] {
+  transform: translateY(-100%);
+  opacity: 1;
+  pointer-events: none;
+}
+
+.cll-loader-overlay[data-phase="idle"] {
+  transform: translateY(-100%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cll-loader-logo {
+  animation: cll-logo-pop 0.38s var(--ease-swiss) both;
+}
+
+.cll-loader-progress {
+  animation: cll-loader-bar 0.85s var(--ease-swiss) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swiss-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .swiss-btn-roll > span,
+  .cll-loader-overlay,
+  .cll-loader-logo,
+  .cll-loader-progress {
+    transition: none !important;
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Smooth Accordion */
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.42s var(--ease-swiss);
+}
+
+.accordion-panel[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+
+.accordion-inner {
+  overflow: hidden;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
 ::-webkit-scrollbar {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #181B20;
+  background: var(--color-bg);
 }
 ::-webkit-scrollbar-thumb {
-  background: #333A45;
-  border-radius: 9999px;
+  background: var(--color-secondary);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #E05A2B;
+  background: var(--color-accent);
 }

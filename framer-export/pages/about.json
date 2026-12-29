@@ -1,0 +1,4332 @@
+{
+  "id": "SOJbLK6XH",
+  "type": "WebPageNode",
+  "name": "About",
+  "$breakpoints": [
+    {
+      "id": "e9QzgDH0Z",
+      "name": "Desktop",
+      "mediaQueryRange": "(min-width: 1200px)"
+    },
+    {
+      "id": "EukRWmH15",
+      "name": "Tablet",
+      "mediaQueryRange": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "id": "ikKovjMT_",
+      "name": "Phone",
+      "mediaQueryRange": "(max-width: 809.98px)"
+    }
+  ],
+  "$layoutTemplateDisplayName": "Subpages",
+  "$layoutTemplateId": "OF7SRpWA4",
+  "$parentId": "sn7IXw6X9",
+  "layoutTemplate": "OF7SRpWA4",
+  "metadata": {
+    "title": "About — Contora Studio",
+    "description": "An independent studio of senior designers and developers building brands, products, and websites that stay clear under pressure.",
+    "socialImage": "data:framer/asset-reference,X0R1bF9WijaTCk8az5Gu9cei8.png?originalFilename=c1.png&width=1200&height=630"
+  },
+  "path": "/about",
+  "variables": [],
+  "children": [
+    {
+      "id": "e9QzgDH0Z",
+      "type": "FrameNode",
+      "name": "Desktop",
+      "$groundNodeId": "e9QzgDH0Z",
+      "$isPrimary": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(min-width: 1200px)",
+        "name": "Desktop"
+      },
+      "$scopeId": "SOJbLK6XH",
+      "fill": "white",
+      "gap": "0px",
+      "height": "auto",
+      "htmlTag": "main",
+      "layout": "stack",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "1200px",
+      "children": [
+        {
+          "id": "U1sc610Pv",
+          "type": "FrameNode",
+          "name": "Studio Hero",
+          "$groundNodeId": "e9QzgDH0Z",
+          "$mediaQuery": {
+            "range": "(min-width: 1200px)",
+            "name": "Desktop"
+          },
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c)",
+          "gap": "48px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "176px 32px 120px 32px",
+          "paddingBottom": "120px",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "paddingTop": "176px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "TTuQMWnEF",
+              "type": "ComponentInstanceNode",
+              "name": "Studio Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "e9QzgDH0Z",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "82%",
+              "$control__variant": "RK8IBdGBK",
+              "$control__FjWxqf5ah": "The studio",
+              "$control__cIMY7I5Td": "A small senior team, deliberately kept that way.",
+              "$control__XpzGhxWzD": "Contora is an independent design and development studio. We take on a handful of clients at a time so the people who scope the work are the people who make it.",
+              "$control__FiYx7U3eE": "var(--token-21272b11-28a1-4bb5-b258-b55645757a7f)",
+              "$control__vFvUFKHa3": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "$control__goqAdYoIB": "var(--token-396c88c5-8fb8-4eb2-af4a-123de7892d53)",
+              "$rect": {
+                "x": -82,
+                "y": -100,
+                "width": 164,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "pHW7FlvFI",
+          "type": "FrameNode",
+          "name": "About Shared Core Visual",
+          "$groundNodeId": "e9QzgDH0Z",
+          "$mediaQuery": {
+            "range": "(min-width: 1200px)",
+            "name": "Desktop"
+          },
+          "$scopeId": "SOJbLK6XH",
+          "altText": "Two anonymous silhouettes meet through a luminous translucent plane",
+          "fill": "data:framer/asset-reference,S7Xfm8xB0zpycEKKfswoHrmqrgk.png?originalFilename=imported.png&width=1672&height=941",
+          "fillImagePositionX": "center",
+          "fillImagePositionY": "center",
+          "height": "620px",
+          "htmlTag": "figure",
+          "overflow": "clip",
+          "position": "relative",
+          "width": "1fr",
+          "$rect": {
+            "x": -100,
+            "y": -310,
+            "width": 200,
+            "height": 620
+          }
+        },
+        {
+          "id": "i6eh58mHK",
+          "type": "FrameNode",
+          "name": "Studio Statement",
+          "$groundNodeId": "e9QzgDH0Z",
+          "$mediaQuery": {
+            "range": "(min-width: 1200px)",
+            "name": "Desktop"
+          },
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+          "gap": "64px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "96px 32px 96px 32px",
+          "paddingBottom": "96px",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "paddingTop": "96px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "OuDEDvDsn",
+              "type": "FrameNode",
+              "name": "Statement Grid",
+              "$groundNodeId": "e9QzgDH0Z",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "SOJbLK6XH",
+              "gap": "24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 12,
+              "gridColumnMinWidth": "50px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "deK89sAi2",
+                  "type": "RichTextNode",
+                  "name": "Statement Label",
+                  "$groundNodeId": "e9QzgDH0Z",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "SOJbLK6XH",
+                  "textStylePreset": "JQg7H5EAd",
+                  "gridItemColumnSpan": 4,
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Who we are",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:deK89sAi2:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textStylePreset": "JQg7H5EAd",
+                      "children": [
+                        {
+                          "id": "v:deK89sAi2:n1",
+                          "type": "TextRun",
+                          "text": "Who we are",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "sAb_VyKHo",
+                  "type": "RichTextNode",
+                  "name": "Statement Copy",
+                  "$groundNodeId": "e9QzgDH0Z",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "SOJbLK6XH",
+                  "textStylePreset": "BZIZ5gUl_",
+                  "gridItemColumnSpan": 8,
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "We started Contora because good work kept getting lost in handovers. A strategy deck went to one team, a design file to another, and the thing that shipped resembled neither. So we kept the studio small enough that the same people carry a project from the first question to the final build.",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:sAb_VyKHo:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "children": [
+                        {
+                          "id": "v:sAb_VyKHo:n1",
+                          "type": "TextRun",
+                          "text": "We started Contora because good work kept getting lost in handovers. A strategy deck went to one team, a design file to another, and the thing that shipped resembled neither. So we kept the studio small enough that the same people carry a project from the first question to the final build.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "EP9VvDg3V",
+              "type": "FrameNode",
+              "name": "Studio Facts",
+              "$groundNodeId": "e9QzgDH0Z",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "SOJbLK6XH",
+              "borderBottom": "0px",
+              "borderColor": "var(--token-61504101-21c8-4c1f-9eca-8eaf39999411)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "1px",
+              "gap": "24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 4,
+              "gridColumnMinWidth": "50px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "padding": "32px 0px 0px 0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "32px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "FYaLJlhFB",
+                  "type": "FrameNode",
+                  "name": "Fact — Founded",
+                  "$groundNodeId": "e9QzgDH0Z",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "BYLMmwY9z",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "e9QzgDH0Z",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "2019",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:BYLMmwY9z:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:BYLMmwY9z:n1",
+                              "type": "TextRun",
+                              "text": "2019",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "ViKf9C53r",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "e9QzgDH0Z",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Founded",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:ViKf9C53r:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:ViKf9C53r:n1",
+                              "type": "TextRun",
+                              "text": "Founded",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "QDbwS2rJH",
+                  "type": "FrameNode",
+                  "name": "Fact — People in the studio",
+                  "$groundNodeId": "e9QzgDH0Z",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "VdGLKGGZF",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "e9QzgDH0Z",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "06",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:VdGLKGGZF:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:VdGLKGGZF:n1",
+                              "type": "TextRun",
+                              "text": "06",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "Oz9HZ2KFP",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "e9QzgDH0Z",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "People in the studio",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:Oz9HZ2KFP:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:Oz9HZ2KFP:n1",
+                              "type": "TextRun",
+                              "text": "People in the studio",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "MlYDUVydD",
+                  "type": "FrameNode",
+                  "name": "Fact — Typical engagement",
+                  "$groundNodeId": "e9QzgDH0Z",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "JGACMSG9P",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "e9QzgDH0Z",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "6 wk",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:JGACMSG9P:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:JGACMSG9P:n1",
+                              "type": "TextRun",
+                              "text": "6 wk",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "jN3nXrEgg",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "e9QzgDH0Z",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Typical engagement",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:jN3nXrEgg:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:jN3nXrEgg:n1",
+                              "type": "TextRun",
+                              "text": "Typical engagement",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "czm3t7tqW",
+                  "type": "FrameNode",
+                  "name": "Fact — Clients a year",
+                  "$groundNodeId": "e9QzgDH0Z",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "JQehKFYZk",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "e9QzgDH0Z",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "04",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:JQehKFYZk:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:JQehKFYZk:n1",
+                              "type": "TextRun",
+                              "text": "04",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "IcltFNpPM",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "e9QzgDH0Z",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Clients a year",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:IcltFNpPM:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:IcltFNpPM:n1",
+                              "type": "TextRun",
+                              "text": "Clients a year",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "c7IYvLMqw",
+          "type": "FrameNode",
+          "name": "Connected Practice Story",
+          "$groundNodeId": "e9QzgDH0Z",
+          "$mediaQuery": {
+            "range": "(min-width: 1200px)",
+            "name": "Desktop"
+          },
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b)",
+          "gap": "0px",
+          "gridAlignment": "center",
+          "gridColumnCount": 12,
+          "gridColumnMinWidth": "50px",
+          "gridRowCount": 1,
+          "gridRowHeight": "200px",
+          "gridRowHeightType": "auto",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "grid",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "width": "1fr",
+          "children": [
+            {
+              "id": "PN_tuMkiw",
+              "type": "FrameNode",
+              "name": "Connected Practice Visual",
+              "$groundNodeId": "e9QzgDH0Z",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "SOJbLK6XH",
+              "altText": "Three anonymous silhouettes connected by one warm line of light",
+              "fill": "data:framer/asset-reference,rdFuFTC175fOPk0tBrqz00Usc.png?originalFilename=imported.png&width=1672&height=941",
+              "fillImagePositionX": "center",
+              "fillImagePositionY": "center",
+              "gridItemColumnSpan": 8,
+              "height": "540px",
+              "htmlTag": "figure",
+              "overflow": "clip",
+              "position": "relative",
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -270,
+                "width": 200,
+                "height": 540
+              }
+            },
+            {
+              "id": "C1nHFCkyn",
+              "type": "FrameNode",
+              "name": "Connected Practice Copy",
+              "$groundNodeId": "e9QzgDH0Z",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "SOJbLK6XH",
+              "borderBottom": "0px",
+              "borderColor": "var(--token-5239d94c-89fb-48b0-a5be-9602c02e951b)",
+              "borderLeft": "1px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "0px",
+              "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+              "gridItemColumnSpan": 4,
+              "height": "540px",
+              "layout": "stack",
+              "overflow": "clip",
+              "padding": "40px",
+              "paddingBottom": "40px",
+              "paddingLeft": "40px",
+              "paddingRight": "40px",
+              "paddingTop": "40px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "space-between",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "MWXxTpIha",
+                  "type": "FrameNode",
+                  "name": "Practice Introduction",
+                  "$groundNodeId": "e9QzgDH0Z",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "20px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "WWRdLFfD5",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "e9QzgDH0Z",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "SOJbLK6XH",
+                      "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                      "textStylePreset": "Yr2x_e407",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "HOW WE WORK / 03 PRINCIPLES",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:WWRdLFfD5:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                          "textStylePreset": "Yr2x_e407",
+                          "children": [
+                            {
+                              "id": "v:WWRdLFfD5:n1",
+                              "type": "TextRun",
+                              "text": "HOW WE WORK / 03 PRINCIPLES",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "gfIGyaD48",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "e9QzgDH0Z",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "SOJbLK6XH",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "wT3_zpGnD",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h2",
+                      "text": "Different viewpoints. One line of responsibility.",
+                      "textWrap": "balance",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:gfIGyaD48:n0",
+                          "type": "TextBlock",
+                          "tag": "h2",
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                          "textStylePreset": "wT3_zpGnD",
+                          "children": [
+                            {
+                              "id": "v:gfIGyaD48:n1",
+                              "type": "TextRun",
+                              "text": "Different viewpoints. One line of responsibility.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "NkbdgXgT4",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "e9QzgDH0Z",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "SOJbLK6XH",
+                      "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+                      "textStylePreset": "QILN05JCQ",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "The people who define the problem stay close enough to shape the system, test the details, and stand behind what launches.",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:NkbdgXgT4:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+                          "textStylePreset": "QILN05JCQ",
+                          "children": [
+                            {
+                              "id": "v:NkbdgXgT4:n1",
+                              "type": "TextRun",
+                              "text": "The people who define the problem stay close enough to shape the system, test the details, and stand behind what launches.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "qaadWEsf5",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "e9QzgDH0Z",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "SOJbLK6XH",
+                  "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                  "textStylePreset": "wdporkdYe",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "01—03",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:qaadWEsf5:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "wdporkdYe",
+                      "children": [
+                        {
+                          "id": "v:qaadWEsf5:n1",
+                          "type": "TextRun",
+                          "text": "01—03",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -270,
+                "width": 200,
+                "height": 540
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "BFfzE94yX",
+          "type": "FrameNode",
+          "name": "Principles",
+          "$groundNodeId": "e9QzgDH0Z",
+          "$mediaQuery": {
+            "range": "(min-width: 1200px)",
+            "name": "Desktop"
+          },
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b)",
+          "gap": "64px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "96px 32px 96px 32px",
+          "paddingBottom": "96px",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "paddingTop": "96px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "DWg3bbCIb",
+              "type": "ComponentInstanceNode",
+              "name": "Principles Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "e9QzgDH0Z",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "82%",
+              "$control__variant": "R7pUNLS1Y",
+              "$control__FjWxqf5ah": "What we believe",
+              "$control__cIMY7I5Td": "Three commitments that shape every engagement.",
+              "$control__XpzGhxWzD": "They are not slogans — each one changes how the work is staffed, reviewed, and handed over.",
+              "$control__FiYx7U3eE": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+              "$control__vFvUFKHa3": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$control__goqAdYoIB": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$rect": {
+                "x": -82,
+                "y": -100,
+                "width": 164,
+                "height": 200
+              }
+            },
+            {
+              "id": "D9w8wAKbr",
+              "type": "FrameNode",
+              "name": "Principles Grid",
+              "$groundNodeId": "e9QzgDH0Z",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "SOJbLK6XH",
+              "gap": "24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 3,
+              "gridColumnMinWidth": "50px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "IEsQ8TbYQ",
+                  "type": "ComponentInstanceNode",
+                  "$componentDisplayName": "Value Card",
+                  "$groundNodeId": "e9QzgDH0Z",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "SOJbLK6XH",
+                  "paginationVariants": null,
+                  "component": "U8gvcaT3Y",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__DJWxnfSXo": "01",
+                  "$control__r5d22gA8r": "Senior people, start to finish",
+                  "$control__qqbgWAQPl": "The team that scopes your project is the team that builds it. Nothing is handed to a junior bench once the pitch is won.",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "ZICoo9mRs",
+                  "type": "ComponentInstanceNode",
+                  "$componentDisplayName": "Value Card",
+                  "$groundNodeId": "e9QzgDH0Z",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "SOJbLK6XH",
+                  "paginationVariants": null,
+                  "component": "U8gvcaT3Y",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__DJWxnfSXo": "02",
+                  "$control__r5d22gA8r": "Decisions in the open",
+                  "$control__qqbgWAQPl": "Every choice stays visible and reversible while it is still cheap to change. You see the reasoning, not only the result.",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "qTXOpGNq_",
+                  "type": "ComponentInstanceNode",
+                  "$componentDisplayName": "Value Card",
+                  "$groundNodeId": "e9QzgDH0Z",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "SOJbLK6XH",
+                  "paginationVariants": null,
+                  "component": "U8gvcaT3Y",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__DJWxnfSXo": "03",
+                  "$control__r5d22gA8r": "Systems you can own",
+                  "$control__qqbgWAQPl": "We hand over structure your team can extend without us: named layers, documented tokens, and no private conventions.",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "TG8GCRT2F",
+          "type": "FrameNode",
+          "name": "Services Teaser",
+          "$groundNodeId": "e9QzgDH0Z",
+          "$mediaQuery": {
+            "range": "(min-width: 1200px)",
+            "name": "Desktop"
+          },
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+          "gap": "40px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "96px 32px 96px 32px",
+          "paddingBottom": "96px",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "paddingTop": "96px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "xVHn3Lpe7",
+              "type": "ComponentInstanceNode",
+              "name": "Services Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "e9QzgDH0Z",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "82%",
+              "$control__variant": "R7pUNLS1Y",
+              "$control__FjWxqf5ah": "What we do",
+              "$control__cIMY7I5Td": "Three disciplines, one connected team.",
+              "$control__XpzGhxWzD": "Take a single focused engagement, or combine all three into one launch. Each one is scoped, priced, and staffed the same way.",
+              "$control__FiYx7U3eE": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+              "$control__vFvUFKHa3": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$control__goqAdYoIB": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$rect": {
+                "x": -82,
+                "y": -100,
+                "width": 164,
+                "height": 200
+              }
+            },
+            {
+              "id": "NxkDAd6NA",
+              "type": "ComponentInstanceNode",
+              "name": "View Services",
+              "$componentDisplayName": "Button",
+              "$groundNodeId": "e9QzgDH0Z",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "IjtC6TuFS",
+              "height": "auto",
+              "position": "relative",
+              "width": "auto",
+              "$control__variant": "yvspiNaWt",
+              "$control__Gf52lJ3i0": "See all services",
+              "$control__M0_O87cWV": "/services",
+              "$control__RIuQ1KRiE": "What we do",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 200
+      }
+    },
+    {
+      "id": "EukRWmH15",
+      "type": "FrameNode",
+      "name": "Tablet",
+      "$groundNodeId": "EukRWmH15",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+        "name": "Tablet"
+      },
+      "$originalId": "e9QzgDH0Z",
+      "$scopeId": "SOJbLK6XH",
+      "fill": "white",
+      "gap": "0px",
+      "height": "auto",
+      "htmlTag": "main",
+      "layout": "stack",
+      "left": "1300px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "810px",
+      "children": [
+        {
+          "id": "EukRWmH15U1sc610Pv",
+          "type": "FrameNode",
+          "name": "Studio Hero",
+          "$groundNodeId": "EukRWmH15",
+          "$mediaQuery": {
+            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+            "name": "Tablet"
+          },
+          "$originalId": "U1sc610Pv",
+          "$replicaId": "EukRWmH15",
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c)",
+          "gap": "48px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "144px 24px 96px 24px",
+          "paddingBottom": "96px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "paddingTop": "144px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "EukRWmH15TTuQMWnEF",
+              "type": "ComponentInstanceNode",
+              "name": "Studio Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "EukRWmH15",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "TTuQMWnEF",
+              "$replicaId": "EukRWmH15",
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "100%",
+              "$control__variant": "RK8IBdGBK",
+              "$control__FjWxqf5ah": "The studio",
+              "$control__cIMY7I5Td": "A small senior team, deliberately kept that way.",
+              "$control__XpzGhxWzD": "Contora is an independent design and development studio. We take on a handful of clients at a time so the people who scope the work are the people who make it.",
+              "$control__FiYx7U3eE": "var(--token-21272b11-28a1-4bb5-b258-b55645757a7f)",
+              "$control__vFvUFKHa3": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "$control__goqAdYoIB": "var(--token-396c88c5-8fb8-4eb2-af4a-123de7892d53)",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "EukRWmH15pHW7FlvFI",
+          "type": "FrameNode",
+          "name": "About Shared Core Visual",
+          "$groundNodeId": "EukRWmH15",
+          "$mediaQuery": {
+            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+            "name": "Tablet"
+          },
+          "$originalId": "pHW7FlvFI",
+          "$replicaId": "EukRWmH15",
+          "$scopeId": "SOJbLK6XH",
+          "altText": "Two anonymous silhouettes meet through a luminous translucent plane",
+          "fill": "data:framer/asset-reference,S7Xfm8xB0zpycEKKfswoHrmqrgk.png?originalFilename=imported.png&width=1672&height=941",
+          "fillImagePositionX": "center",
+          "fillImagePositionY": "center",
+          "height": "456px",
+          "htmlTag": "figure",
+          "overflow": "clip",
+          "position": "relative",
+          "width": "1fr",
+          "$rect": {
+            "x": -100,
+            "y": -228,
+            "width": 200,
+            "height": 456
+          }
+        },
+        {
+          "id": "EukRWmH15i6eh58mHK",
+          "type": "FrameNode",
+          "name": "Studio Statement",
+          "$groundNodeId": "EukRWmH15",
+          "$mediaQuery": {
+            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+            "name": "Tablet"
+          },
+          "$originalId": "i6eh58mHK",
+          "$replicaId": "EukRWmH15",
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+          "gap": "64px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "80px 24px 80px 24px",
+          "paddingBottom": "80px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "paddingTop": "80px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "EukRWmH15OuDEDvDsn",
+              "type": "FrameNode",
+              "name": "Statement Grid",
+              "$groundNodeId": "EukRWmH15",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "OuDEDvDsn",
+              "$replicaId": "EukRWmH15",
+              "$scopeId": "SOJbLK6XH",
+              "gap": "24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 12,
+              "gridColumnMinWidth": "50px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "EukRWmH15deK89sAi2",
+                  "type": "RichTextNode",
+                  "name": "Statement Label",
+                  "$groundNodeId": "EukRWmH15",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "deK89sAi2",
+                  "$replicaId": "EukRWmH15",
+                  "$scopeId": "SOJbLK6XH",
+                  "textStylePreset": "JQg7H5EAd",
+                  "gridItemColumnSpan": 4,
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Who we are",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:EukRWmH15deK89sAi2:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textStylePreset": "JQg7H5EAd",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15deK89sAi2:n1",
+                          "type": "TextRun",
+                          "text": "Who we are",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "EukRWmH15sAb_VyKHo",
+                  "type": "RichTextNode",
+                  "name": "Statement Copy",
+                  "$groundNodeId": "EukRWmH15",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "sAb_VyKHo",
+                  "$replicaId": "EukRWmH15",
+                  "$scopeId": "SOJbLK6XH",
+                  "textStylePreset": "BZIZ5gUl_",
+                  "gridItemColumnSpan": 8,
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "We started Contora because good work kept getting lost in handovers. A strategy deck went to one team, a design file to another, and the thing that shipped resembled neither. So we kept the studio small enough that the same people carry a project from the first question to the final build.",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:EukRWmH15sAb_VyKHo:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15sAb_VyKHo:n1",
+                          "type": "TextRun",
+                          "text": "We started Contora because good work kept getting lost in handovers. A strategy deck went to one team, a design file to another, and the thing that shipped resembled neither. So we kept the studio small enough that the same people carry a project from the first question to the final build.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "EukRWmH15EP9VvDg3V",
+              "type": "FrameNode",
+              "name": "Studio Facts",
+              "$groundNodeId": "EukRWmH15",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "EP9VvDg3V",
+              "$replicaId": "EukRWmH15",
+              "$scopeId": "SOJbLK6XH",
+              "borderBottom": "0px",
+              "borderColor": "var(--token-61504101-21c8-4c1f-9eca-8eaf39999411)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "1px",
+              "gap": "24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 4,
+              "gridColumnMinWidth": "50px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "padding": "32px 0px 0px 0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "32px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "EukRWmH15FYaLJlhFB",
+                  "type": "FrameNode",
+                  "name": "Fact — Founded",
+                  "$groundNodeId": "EukRWmH15",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "FYaLJlhFB",
+                  "$replicaId": "EukRWmH15",
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "EukRWmH15BYLMmwY9z",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "EukRWmH15",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "BYLMmwY9z",
+                      "$replicaId": "EukRWmH15",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "2019",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15BYLMmwY9z:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:EukRWmH15BYLMmwY9z:n1",
+                              "type": "TextRun",
+                              "text": "2019",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "EukRWmH15ViKf9C53r",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "EukRWmH15",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "ViKf9C53r",
+                      "$replicaId": "EukRWmH15",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Founded",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15ViKf9C53r:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:EukRWmH15ViKf9C53r:n1",
+                              "type": "TextRun",
+                              "text": "Founded",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "EukRWmH15QDbwS2rJH",
+                  "type": "FrameNode",
+                  "name": "Fact — People in the studio",
+                  "$groundNodeId": "EukRWmH15",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "QDbwS2rJH",
+                  "$replicaId": "EukRWmH15",
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "EukRWmH15VdGLKGGZF",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "EukRWmH15",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "VdGLKGGZF",
+                      "$replicaId": "EukRWmH15",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "06",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15VdGLKGGZF:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:EukRWmH15VdGLKGGZF:n1",
+                              "type": "TextRun",
+                              "text": "06",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "EukRWmH15Oz9HZ2KFP",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "EukRWmH15",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "Oz9HZ2KFP",
+                      "$replicaId": "EukRWmH15",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "People in the studio",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15Oz9HZ2KFP:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:EukRWmH15Oz9HZ2KFP:n1",
+                              "type": "TextRun",
+                              "text": "People in the studio",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "EukRWmH15MlYDUVydD",
+                  "type": "FrameNode",
+                  "name": "Fact — Typical engagement",
+                  "$groundNodeId": "EukRWmH15",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "MlYDUVydD",
+                  "$replicaId": "EukRWmH15",
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "EukRWmH15JGACMSG9P",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "EukRWmH15",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "JGACMSG9P",
+                      "$replicaId": "EukRWmH15",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "6 wk",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15JGACMSG9P:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:EukRWmH15JGACMSG9P:n1",
+                              "type": "TextRun",
+                              "text": "6 wk",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "EukRWmH15jN3nXrEgg",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "EukRWmH15",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "jN3nXrEgg",
+                      "$replicaId": "EukRWmH15",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Typical engagement",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15jN3nXrEgg:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:EukRWmH15jN3nXrEgg:n1",
+                              "type": "TextRun",
+                              "text": "Typical engagement",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "EukRWmH15czm3t7tqW",
+                  "type": "FrameNode",
+                  "name": "Fact — Clients a year",
+                  "$groundNodeId": "EukRWmH15",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "czm3t7tqW",
+                  "$replicaId": "EukRWmH15",
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "EukRWmH15JQehKFYZk",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "EukRWmH15",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "JQehKFYZk",
+                      "$replicaId": "EukRWmH15",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "04",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15JQehKFYZk:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:EukRWmH15JQehKFYZk:n1",
+                              "type": "TextRun",
+                              "text": "04",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "EukRWmH15IcltFNpPM",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "EukRWmH15",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "IcltFNpPM",
+                      "$replicaId": "EukRWmH15",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Clients a year",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15IcltFNpPM:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:EukRWmH15IcltFNpPM:n1",
+                              "type": "TextRun",
+                              "text": "Clients a year",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "EukRWmH15c7IYvLMqw",
+          "type": "FrameNode",
+          "name": "Connected Practice Story",
+          "$groundNodeId": "EukRWmH15",
+          "$mediaQuery": {
+            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+            "name": "Tablet"
+          },
+          "$originalId": "c7IYvLMqw",
+          "$replicaId": "EukRWmH15",
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b)",
+          "gap": "0px",
+          "gridAlignment": "center",
+          "gridColumnCount": 2,
+          "gridColumnMinWidth": "50px",
+          "gridRowCount": 1,
+          "gridRowHeight": "200px",
+          "gridRowHeightType": "auto",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "grid",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "width": "1fr",
+          "children": [
+            {
+              "id": "EukRWmH15PN_tuMkiw",
+              "type": "FrameNode",
+              "name": "Connected Practice Visual",
+              "$groundNodeId": "EukRWmH15",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "PN_tuMkiw",
+              "$replicaId": "EukRWmH15",
+              "$scopeId": "SOJbLK6XH",
+              "altText": "Three anonymous silhouettes connected by one warm line of light",
+              "fill": "data:framer/asset-reference,rdFuFTC175fOPk0tBrqz00Usc.png?originalFilename=imported.png&width=1672&height=941",
+              "fillImagePositionX": "center",
+              "fillImagePositionY": "center",
+              "gridItemColumnSpan": 1,
+              "height": "430px",
+              "htmlTag": "figure",
+              "overflow": "clip",
+              "position": "relative",
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -215,
+                "width": 200,
+                "height": 430
+              }
+            },
+            {
+              "id": "EukRWmH15C1nHFCkyn",
+              "type": "FrameNode",
+              "name": "Connected Practice Copy",
+              "$groundNodeId": "EukRWmH15",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "C1nHFCkyn",
+              "$replicaId": "EukRWmH15",
+              "$scopeId": "SOJbLK6XH",
+              "borderBottom": "0px",
+              "borderColor": "var(--token-5239d94c-89fb-48b0-a5be-9602c02e951b)",
+              "borderLeft": "1px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "0px",
+              "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+              "gridItemColumnSpan": 1,
+              "height": "430px",
+              "layout": "stack",
+              "overflow": "clip",
+              "padding": "32px",
+              "paddingBottom": "32px",
+              "paddingLeft": "32px",
+              "paddingRight": "32px",
+              "paddingTop": "32px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "space-between",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "EukRWmH15MWXxTpIha",
+                  "type": "FrameNode",
+                  "name": "Practice Introduction",
+                  "$groundNodeId": "EukRWmH15",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "MWXxTpIha",
+                  "$replicaId": "EukRWmH15",
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "20px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "EukRWmH15WWRdLFfD5",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "EukRWmH15",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "WWRdLFfD5",
+                      "$replicaId": "EukRWmH15",
+                      "$scopeId": "SOJbLK6XH",
+                      "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                      "textStylePreset": "Yr2x_e407",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "HOW WE WORK / 03 PRINCIPLES",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15WWRdLFfD5:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                          "textStylePreset": "Yr2x_e407",
+                          "children": [
+                            {
+                              "id": "v:EukRWmH15WWRdLFfD5:n1",
+                              "type": "TextRun",
+                              "text": "HOW WE WORK / 03 PRINCIPLES",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "EukRWmH15gfIGyaD48",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "EukRWmH15",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "gfIGyaD48",
+                      "$replicaId": "EukRWmH15",
+                      "$scopeId": "SOJbLK6XH",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "i_EUTiQTP",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h4",
+                      "text": "Different viewpoints. One line of responsibility.",
+                      "textWrap": "balance",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15gfIGyaD48:n0",
+                          "type": "TextBlock",
+                          "tag": "h4",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                          "textStylePreset": "i_EUTiQTP",
+                          "children": [
+                            {
+                              "id": "v:EukRWmH15gfIGyaD48:n1",
+                              "type": "TextRun",
+                              "text": "Different viewpoints. One line of responsibility.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "EukRWmH15NkbdgXgT4",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "EukRWmH15",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "NkbdgXgT4",
+                      "$replicaId": "EukRWmH15",
+                      "$scopeId": "SOJbLK6XH",
+                      "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+                      "textStylePreset": "QILN05JCQ",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "The people who define the problem stay close enough to shape the system, test the details, and stand behind what launches.",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15NkbdgXgT4:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+                          "textStylePreset": "QILN05JCQ",
+                          "children": [
+                            {
+                              "id": "v:EukRWmH15NkbdgXgT4:n1",
+                              "type": "TextRun",
+                              "text": "The people who define the problem stay close enough to shape the system, test the details, and stand behind what launches.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "EukRWmH15qaadWEsf5",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "EukRWmH15",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "qaadWEsf5",
+                  "$replicaId": "EukRWmH15",
+                  "$scopeId": "SOJbLK6XH",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                  "textStylePreset": "bQpfyhZiN",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "h2",
+                  "text": "01—03",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:EukRWmH15qaadWEsf5:n0",
+                      "type": "TextBlock",
+                      "tag": "h2",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "bQpfyhZiN",
+                      "children": [
+                        {
+                          "id": "v:EukRWmH15qaadWEsf5:n1",
+                          "type": "TextRun",
+                          "text": "01—03",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -215,
+                "width": 200,
+                "height": 430
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "EukRWmH15BFfzE94yX",
+          "type": "FrameNode",
+          "name": "Principles",
+          "$groundNodeId": "EukRWmH15",
+          "$mediaQuery": {
+            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+            "name": "Tablet"
+          },
+          "$originalId": "BFfzE94yX",
+          "$replicaId": "EukRWmH15",
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b)",
+          "gap": "64px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "80px 24px 80px 24px",
+          "paddingBottom": "80px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "paddingTop": "80px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "EukRWmH15DWg3bbCIb",
+              "type": "ComponentInstanceNode",
+              "name": "Principles Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "EukRWmH15",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "DWg3bbCIb",
+              "$replicaId": "EukRWmH15",
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "100%",
+              "$control__variant": "R7pUNLS1Y",
+              "$control__FjWxqf5ah": "What we believe",
+              "$control__cIMY7I5Td": "Three commitments that shape every engagement.",
+              "$control__XpzGhxWzD": "They are not slogans — each one changes how the work is staffed, reviewed, and handed over.",
+              "$control__FiYx7U3eE": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+              "$control__vFvUFKHa3": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$control__goqAdYoIB": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "EukRWmH15D9w8wAKbr",
+              "type": "FrameNode",
+              "name": "Principles Grid",
+              "$groundNodeId": "EukRWmH15",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "D9w8wAKbr",
+              "$replicaId": "EukRWmH15",
+              "$scopeId": "SOJbLK6XH",
+              "gap": "24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 3,
+              "gridColumnMinWidth": "50px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "EukRWmH15IEsQ8TbYQ",
+                  "type": "ComponentInstanceNode",
+                  "$componentDisplayName": "Value Card",
+                  "$groundNodeId": "EukRWmH15",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "IEsQ8TbYQ",
+                  "$replicaId": "EukRWmH15",
+                  "$scopeId": "SOJbLK6XH",
+                  "paginationVariants": null,
+                  "component": "U8gvcaT3Y",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__DJWxnfSXo": "01",
+                  "$control__r5d22gA8r": "Senior people, start to finish",
+                  "$control__qqbgWAQPl": "The team that scopes your project is the team that builds it. Nothing is handed to a junior bench once the pitch is won.",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "EukRWmH15ZICoo9mRs",
+                  "type": "ComponentInstanceNode",
+                  "$componentDisplayName": "Value Card",
+                  "$groundNodeId": "EukRWmH15",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "ZICoo9mRs",
+                  "$replicaId": "EukRWmH15",
+                  "$scopeId": "SOJbLK6XH",
+                  "paginationVariants": null,
+                  "component": "U8gvcaT3Y",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__DJWxnfSXo": "02",
+                  "$control__r5d22gA8r": "Decisions in the open",
+                  "$control__qqbgWAQPl": "Every choice stays visible and reversible while it is still cheap to change. You see the reasoning, not only the result.",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "EukRWmH15qTXOpGNq_",
+                  "type": "ComponentInstanceNode",
+                  "$componentDisplayName": "Value Card",
+                  "$groundNodeId": "EukRWmH15",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "qTXOpGNq_",
+                  "$replicaId": "EukRWmH15",
+                  "$scopeId": "SOJbLK6XH",
+                  "paginationVariants": null,
+                  "component": "U8gvcaT3Y",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__DJWxnfSXo": "03",
+                  "$control__r5d22gA8r": "Systems you can own",
+                  "$control__qqbgWAQPl": "We hand over structure your team can extend without us: named layers, documented tokens, and no private conventions.",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "EukRWmH15TG8GCRT2F",
+          "type": "FrameNode",
+          "name": "Services Teaser",
+          "$groundNodeId": "EukRWmH15",
+          "$mediaQuery": {
+            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+            "name": "Tablet"
+          },
+          "$originalId": "TG8GCRT2F",
+          "$replicaId": "EukRWmH15",
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+          "gap": "40px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "80px 24px 80px 24px",
+          "paddingBottom": "80px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "paddingTop": "80px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "EukRWmH15xVHn3Lpe7",
+              "type": "ComponentInstanceNode",
+              "name": "Services Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "EukRWmH15",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "xVHn3Lpe7",
+              "$replicaId": "EukRWmH15",
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "100%",
+              "$control__variant": "R7pUNLS1Y",
+              "$control__FjWxqf5ah": "What we do",
+              "$control__cIMY7I5Td": "Three disciplines, one connected team.",
+              "$control__XpzGhxWzD": "Take a single focused engagement, or combine all three into one launch. Each one is scoped, priced, and staffed the same way.",
+              "$control__FiYx7U3eE": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+              "$control__vFvUFKHa3": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$control__goqAdYoIB": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "EukRWmH15NxkDAd6NA",
+              "type": "ComponentInstanceNode",
+              "name": "View Services",
+              "$componentDisplayName": "Button",
+              "$groundNodeId": "EukRWmH15",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "NxkDAd6NA",
+              "$replicaId": "EukRWmH15",
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "IjtC6TuFS",
+              "height": "auto",
+              "position": "relative",
+              "width": "auto",
+              "$control__variant": "yvspiNaWt",
+              "$control__Gf52lJ3i0": "See all services",
+              "$control__M0_O87cWV": "/services",
+              "$control__RIuQ1KRiE": "What we do",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 1300,
+        "y": 0,
+        "width": 810,
+        "height": 200
+      }
+    },
+    {
+      "id": "ikKovjMT_",
+      "type": "FrameNode",
+      "name": "Phone",
+      "$groundNodeId": "ikKovjMT_",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(max-width: 809.98px)",
+        "name": "Phone"
+      },
+      "$originalId": "e9QzgDH0Z",
+      "$scopeId": "SOJbLK6XH",
+      "fill": "white",
+      "gap": "0px",
+      "height": "auto",
+      "htmlTag": "main",
+      "layout": "stack",
+      "left": "2600px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "390px",
+      "children": [
+        {
+          "id": "ikKovjMT_U1sc610Pv",
+          "type": "FrameNode",
+          "name": "Studio Hero",
+          "$groundNodeId": "ikKovjMT_",
+          "$mediaQuery": {
+            "range": "(max-width: 809.98px)",
+            "name": "Phone"
+          },
+          "$originalId": "U1sc610Pv",
+          "$replicaId": "ikKovjMT_",
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c)",
+          "gap": "48px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "120px 20px 72px 20px",
+          "paddingBottom": "72px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "paddingTop": "120px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "ikKovjMT_TTuQMWnEF",
+              "type": "ComponentInstanceNode",
+              "name": "Studio Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "ikKovjMT_",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "TTuQMWnEF",
+              "$replicaId": "ikKovjMT_",
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "100%",
+              "$control__variant": "RK8IBdGBK",
+              "$control__FjWxqf5ah": "The studio",
+              "$control__cIMY7I5Td": "A small senior team, deliberately kept that way.",
+              "$control__XpzGhxWzD": "Contora is an independent design and development studio. We take on a handful of clients at a time so the people who scope the work are the people who make it.",
+              "$control__FiYx7U3eE": "var(--token-21272b11-28a1-4bb5-b258-b55645757a7f)",
+              "$control__vFvUFKHa3": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "$control__goqAdYoIB": "var(--token-396c88c5-8fb8-4eb2-af4a-123de7892d53)",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "ikKovjMT_pHW7FlvFI",
+          "type": "FrameNode",
+          "name": "About Shared Core Visual",
+          "$groundNodeId": "ikKovjMT_",
+          "$mediaQuery": {
+            "range": "(max-width: 809.98px)",
+            "name": "Phone"
+          },
+          "$originalId": "pHW7FlvFI",
+          "$replicaId": "ikKovjMT_",
+          "$scopeId": "SOJbLK6XH",
+          "altText": "Two anonymous silhouettes meet through a luminous translucent plane",
+          "fill": "data:framer/asset-reference,S7Xfm8xB0zpycEKKfswoHrmqrgk.png?originalFilename=imported.png&width=1672&height=941",
+          "fillImagePositionX": "43%",
+          "fillImagePositionY": "center",
+          "height": "260px",
+          "htmlTag": "figure",
+          "overflow": "clip",
+          "position": "relative",
+          "width": "1fr",
+          "$rect": {
+            "x": -100,
+            "y": -130,
+            "width": 200,
+            "height": 260
+          }
+        },
+        {
+          "id": "ikKovjMT_i6eh58mHK",
+          "type": "FrameNode",
+          "name": "Studio Statement",
+          "$groundNodeId": "ikKovjMT_",
+          "$mediaQuery": {
+            "range": "(max-width: 809.98px)",
+            "name": "Phone"
+          },
+          "$originalId": "i6eh58mHK",
+          "$replicaId": "ikKovjMT_",
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+          "gap": "40px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "64px 20px 64px 20px",
+          "paddingBottom": "64px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "paddingTop": "64px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "ikKovjMT_OuDEDvDsn",
+              "type": "FrameNode",
+              "name": "Statement Grid",
+              "$groundNodeId": "ikKovjMT_",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "OuDEDvDsn",
+              "$replicaId": "ikKovjMT_",
+              "$scopeId": "SOJbLK6XH",
+              "gap": "12px",
+              "height": "auto",
+              "layout": "stack",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "ikKovjMT_deK89sAi2",
+                  "type": "RichTextNode",
+                  "name": "Statement Label",
+                  "$groundNodeId": "ikKovjMT_",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "deK89sAi2",
+                  "$replicaId": "ikKovjMT_",
+                  "$scopeId": "SOJbLK6XH",
+                  "textAlignment": "start",
+                  "textStylePreset": "JQg7H5EAd",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Who we are",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:ikKovjMT_deK89sAi2:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textStylePreset": "JQg7H5EAd",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_deK89sAi2:n1",
+                          "type": "TextRun",
+                          "text": "Who we are",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "ikKovjMT_sAb_VyKHo",
+                  "type": "RichTextNode",
+                  "name": "Statement Copy",
+                  "$groundNodeId": "ikKovjMT_",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "sAb_VyKHo",
+                  "$replicaId": "ikKovjMT_",
+                  "$scopeId": "SOJbLK6XH",
+                  "textAlignment": "start",
+                  "textStylePreset": "BZIZ5gUl_",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "We started Contora because good work kept getting lost in handovers. A strategy deck went to one team, a design file to another, and the thing that shipped resembled neither. So we kept the studio small enough that the same people carry a project from the first question to the final build.",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:ikKovjMT_sAb_VyKHo:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_sAb_VyKHo:n1",
+                          "type": "TextRun",
+                          "text": "We started Contora because good work kept getting lost in handovers. A strategy deck went to one team, a design file to another, and the thing that shipped resembled neither. So we kept the studio small enough that the same people carry a project from the first question to the final build.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "ikKovjMT_EP9VvDg3V",
+              "type": "FrameNode",
+              "name": "Studio Facts",
+              "$groundNodeId": "ikKovjMT_",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "EP9VvDg3V",
+              "$replicaId": "ikKovjMT_",
+              "$scopeId": "SOJbLK6XH",
+              "borderBottom": "0px",
+              "borderColor": "var(--token-61504101-21c8-4c1f-9eca-8eaf39999411)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "1px",
+              "gap": "32px 24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 2,
+              "gridColumnMinWidth": "50px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "padding": "32px 0px 0px 0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "32px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "ikKovjMT_FYaLJlhFB",
+                  "type": "FrameNode",
+                  "name": "Fact — Founded",
+                  "$groundNodeId": "ikKovjMT_",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "FYaLJlhFB",
+                  "$replicaId": "ikKovjMT_",
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "ikKovjMT_BYLMmwY9z",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "ikKovjMT_",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "BYLMmwY9z",
+                      "$replicaId": "ikKovjMT_",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "2019",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_BYLMmwY9z:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:ikKovjMT_BYLMmwY9z:n1",
+                              "type": "TextRun",
+                              "text": "2019",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "ikKovjMT_ViKf9C53r",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "ikKovjMT_",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "ViKf9C53r",
+                      "$replicaId": "ikKovjMT_",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Founded",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_ViKf9C53r:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:ikKovjMT_ViKf9C53r:n1",
+                              "type": "TextRun",
+                              "text": "Founded",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "ikKovjMT_QDbwS2rJH",
+                  "type": "FrameNode",
+                  "name": "Fact — People in the studio",
+                  "$groundNodeId": "ikKovjMT_",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "QDbwS2rJH",
+                  "$replicaId": "ikKovjMT_",
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "ikKovjMT_VdGLKGGZF",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "ikKovjMT_",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "VdGLKGGZF",
+                      "$replicaId": "ikKovjMT_",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "06",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_VdGLKGGZF:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:ikKovjMT_VdGLKGGZF:n1",
+                              "type": "TextRun",
+                              "text": "06",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "ikKovjMT_Oz9HZ2KFP",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "ikKovjMT_",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "Oz9HZ2KFP",
+                      "$replicaId": "ikKovjMT_",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "People in the studio",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_Oz9HZ2KFP:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:ikKovjMT_Oz9HZ2KFP:n1",
+                              "type": "TextRun",
+                              "text": "People in the studio",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "ikKovjMT_MlYDUVydD",
+                  "type": "FrameNode",
+                  "name": "Fact — Typical engagement",
+                  "$groundNodeId": "ikKovjMT_",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "MlYDUVydD",
+                  "$replicaId": "ikKovjMT_",
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "ikKovjMT_JGACMSG9P",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "ikKovjMT_",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "JGACMSG9P",
+                      "$replicaId": "ikKovjMT_",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "6 wk",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_JGACMSG9P:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:ikKovjMT_JGACMSG9P:n1",
+                              "type": "TextRun",
+                              "text": "6 wk",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "ikKovjMT_jN3nXrEgg",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "ikKovjMT_",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "jN3nXrEgg",
+                      "$replicaId": "ikKovjMT_",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Typical engagement",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_jN3nXrEgg:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:ikKovjMT_jN3nXrEgg:n1",
+                              "type": "TextRun",
+                              "text": "Typical engagement",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "ikKovjMT_czm3t7tqW",
+                  "type": "FrameNode",
+                  "name": "Fact — Clients a year",
+                  "$groundNodeId": "ikKovjMT_",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "czm3t7tqW",
+                  "$replicaId": "ikKovjMT_",
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "ikKovjMT_JQehKFYZk",
+                      "type": "RichTextNode",
+                      "name": "Value",
+                      "$groundNodeId": "ikKovjMT_",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "JQehKFYZk",
+                      "$replicaId": "ikKovjMT_",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "Usad4_kZl",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "04",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_JQehKFYZk:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "Usad4_kZl",
+                          "children": [
+                            {
+                              "id": "v:ikKovjMT_JQehKFYZk:n1",
+                              "type": "TextRun",
+                              "text": "04",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "ikKovjMT_IcltFNpPM",
+                      "type": "RichTextNode",
+                      "name": "Caption",
+                      "$groundNodeId": "ikKovjMT_",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "IcltFNpPM",
+                      "$replicaId": "ikKovjMT_",
+                      "$scopeId": "SOJbLK6XH",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Clients a year",
+                      "width": "100%",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_IcltFNpPM:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:ikKovjMT_IcltFNpPM:n1",
+                              "type": "TextRun",
+                              "text": "Clients a year",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "ikKovjMT_c7IYvLMqw",
+          "type": "FrameNode",
+          "name": "Connected Practice Story",
+          "$groundNodeId": "ikKovjMT_",
+          "$mediaQuery": {
+            "range": "(max-width: 809.98px)",
+            "name": "Phone"
+          },
+          "$originalId": "c7IYvLMqw",
+          "$replicaId": "ikKovjMT_",
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b)",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "ikKovjMT_PN_tuMkiw",
+              "type": "FrameNode",
+              "name": "Connected Practice Visual",
+              "$groundNodeId": "ikKovjMT_",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "PN_tuMkiw",
+              "$replicaId": "ikKovjMT_",
+              "$scopeId": "SOJbLK6XH",
+              "altText": "Three anonymous silhouettes connected by one warm line of light",
+              "fill": "data:framer/asset-reference,rdFuFTC175fOPk0tBrqz00Usc.png?originalFilename=imported.png&width=1672&height=941",
+              "fillImagePositionX": "64%",
+              "fillImagePositionY": "center",
+              "height": "260px",
+              "htmlTag": "figure",
+              "overflow": "clip",
+              "position": "relative",
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -130,
+                "width": 200,
+                "height": 260
+              }
+            },
+            {
+              "id": "ikKovjMT_C1nHFCkyn",
+              "type": "FrameNode",
+              "name": "Connected Practice Copy",
+              "$groundNodeId": "ikKovjMT_",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "C1nHFCkyn",
+              "$replicaId": "ikKovjMT_",
+              "$scopeId": "SOJbLK6XH",
+              "borderBottom": "0px",
+              "borderColor": "var(--token-5239d94c-89fb-48b0-a5be-9602c02e951b)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "1px",
+              "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+              "gap": "28px",
+              "height": "auto",
+              "layout": "stack",
+              "overflow": "clip",
+              "padding": "32px 20px 32px 20px",
+              "paddingBottom": "32px",
+              "paddingLeft": "20px",
+              "paddingRight": "20px",
+              "paddingTop": "32px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "ikKovjMT_MWXxTpIha",
+                  "type": "FrameNode",
+                  "name": "Practice Introduction",
+                  "$groundNodeId": "ikKovjMT_",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "MWXxTpIha",
+                  "$replicaId": "ikKovjMT_",
+                  "$scopeId": "SOJbLK6XH",
+                  "gap": "16px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "ikKovjMT_WWRdLFfD5",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "ikKovjMT_",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "WWRdLFfD5",
+                      "$replicaId": "ikKovjMT_",
+                      "$scopeId": "SOJbLK6XH",
+                      "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                      "textStylePreset": "Yr2x_e407",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "HOW WE WORK / 03 PRINCIPLES",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_WWRdLFfD5:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                          "textStylePreset": "Yr2x_e407",
+                          "children": [
+                            {
+                              "id": "v:ikKovjMT_WWRdLFfD5:n1",
+                              "type": "TextRun",
+                              "text": "HOW WE WORK / 03 PRINCIPLES",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "ikKovjMT_gfIGyaD48",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "ikKovjMT_",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "gfIGyaD48",
+                      "$replicaId": "ikKovjMT_",
+                      "$scopeId": "SOJbLK6XH",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "wT3_zpGnD",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h3",
+                      "text": "Different viewpoints. One line of responsibility.",
+                      "textWrap": "balance",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_gfIGyaD48:n0",
+                          "type": "TextBlock",
+                          "tag": "h3",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                          "textStylePreset": "wT3_zpGnD",
+                          "children": [
+                            {
+                              "id": "v:ikKovjMT_gfIGyaD48:n1",
+                              "type": "TextRun",
+                              "text": "Different viewpoints. One line of responsibility.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "ikKovjMT_NkbdgXgT4",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "ikKovjMT_",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "NkbdgXgT4",
+                      "$replicaId": "ikKovjMT_",
+                      "$scopeId": "SOJbLK6XH",
+                      "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+                      "textStylePreset": "QILN05JCQ",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "The people who define the problem stay close enough to shape the system, test the details, and stand behind what launches.",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_NkbdgXgT4:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)",
+                          "textStylePreset": "QILN05JCQ",
+                          "children": [
+                            {
+                              "id": "v:ikKovjMT_NkbdgXgT4:n1",
+                              "type": "TextRun",
+                              "text": "The people who define the problem stay close enough to shape the system, test the details, and stand behind what launches.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "ikKovjMT_qaadWEsf5",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "ikKovjMT_",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "qaadWEsf5",
+                  "$replicaId": "ikKovjMT_",
+                  "$scopeId": "SOJbLK6XH",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                  "textStylePreset": "bQpfyhZiN",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "h2",
+                  "text": "01—03",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:ikKovjMT_qaadWEsf5:n0",
+                      "type": "TextBlock",
+                      "tag": "h2",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "bQpfyhZiN",
+                      "children": [
+                        {
+                          "id": "v:ikKovjMT_qaadWEsf5:n1",
+                          "type": "TextRun",
+                          "text": "01—03",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "ikKovjMT_BFfzE94yX",
+          "type": "FrameNode",
+          "name": "Principles",
+          "$groundNodeId": "ikKovjMT_",
+          "$mediaQuery": {
+            "range": "(max-width: 809.98px)",
+            "name": "Phone"
+          },
+          "$originalId": "BFfzE94yX",
+          "$replicaId": "ikKovjMT_",
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b)",
+          "gap": "40px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "64px 20px 64px 20px",
+          "paddingBottom": "64px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "paddingTop": "64px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "ikKovjMT_DWg3bbCIb",
+              "type": "ComponentInstanceNode",
+              "name": "Principles Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "ikKovjMT_",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "DWg3bbCIb",
+              "$replicaId": "ikKovjMT_",
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "100%",
+              "$control__variant": "R7pUNLS1Y",
+              "$control__FjWxqf5ah": "What we believe",
+              "$control__cIMY7I5Td": "Three commitments that shape every engagement.",
+              "$control__XpzGhxWzD": "They are not slogans — each one changes how the work is staffed, reviewed, and handed over.",
+              "$control__FiYx7U3eE": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+              "$control__vFvUFKHa3": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$control__goqAdYoIB": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "ikKovjMT_D9w8wAKbr",
+              "type": "FrameNode",
+              "name": "Principles Grid",
+              "$groundNodeId": "ikKovjMT_",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "D9w8wAKbr",
+              "$replicaId": "ikKovjMT_",
+              "$scopeId": "SOJbLK6XH",
+              "gap": "40px",
+              "height": "auto",
+              "layout": "stack",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "ikKovjMT_IEsQ8TbYQ",
+                  "type": "ComponentInstanceNode",
+                  "$componentDisplayName": "Value Card",
+                  "$groundNodeId": "ikKovjMT_",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "IEsQ8TbYQ",
+                  "$replicaId": "ikKovjMT_",
+                  "$scopeId": "SOJbLK6XH",
+                  "paginationVariants": null,
+                  "component": "U8gvcaT3Y",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__DJWxnfSXo": "01",
+                  "$control__r5d22gA8r": "Senior people, start to finish",
+                  "$control__qqbgWAQPl": "The team that scopes your project is the team that builds it. Nothing is handed to a junior bench once the pitch is won.",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "ikKovjMT_ZICoo9mRs",
+                  "type": "ComponentInstanceNode",
+                  "$componentDisplayName": "Value Card",
+                  "$groundNodeId": "ikKovjMT_",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "ZICoo9mRs",
+                  "$replicaId": "ikKovjMT_",
+                  "$scopeId": "SOJbLK6XH",
+                  "paginationVariants": null,
+                  "component": "U8gvcaT3Y",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__DJWxnfSXo": "02",
+                  "$control__r5d22gA8r": "Decisions in the open",
+                  "$control__qqbgWAQPl": "Every choice stays visible and reversible while it is still cheap to change. You see the reasoning, not only the result.",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "ikKovjMT_qTXOpGNq_",
+                  "type": "ComponentInstanceNode",
+                  "$componentDisplayName": "Value Card",
+                  "$groundNodeId": "ikKovjMT_",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "qTXOpGNq_",
+                  "$replicaId": "ikKovjMT_",
+                  "$scopeId": "SOJbLK6XH",
+                  "paginationVariants": null,
+                  "component": "U8gvcaT3Y",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__DJWxnfSXo": "03",
+                  "$control__r5d22gA8r": "Systems you can own",
+                  "$control__qqbgWAQPl": "We hand over structure your team can extend without us: named layers, documented tokens, and no private conventions.",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "ikKovjMT_TG8GCRT2F",
+          "type": "FrameNode",
+          "name": "Services Teaser",
+          "$groundNodeId": "ikKovjMT_",
+          "$mediaQuery": {
+            "range": "(max-width: 809.98px)",
+            "name": "Phone"
+          },
+          "$originalId": "TG8GCRT2F",
+          "$replicaId": "ikKovjMT_",
+          "$scopeId": "SOJbLK6XH",
+          "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+          "gap": "32px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "64px 20px 64px 20px",
+          "paddingBottom": "64px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "paddingTop": "64px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "ikKovjMT_xVHn3Lpe7",
+              "type": "ComponentInstanceNode",
+              "name": "Services Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "ikKovjMT_",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "xVHn3Lpe7",
+              "$replicaId": "ikKovjMT_",
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "100%",
+              "$control__variant": "R7pUNLS1Y",
+              "$control__FjWxqf5ah": "What we do",
+              "$control__cIMY7I5Td": "Three disciplines, one connected team.",
+              "$control__XpzGhxWzD": "Take a single focused engagement, or combine all three into one launch. Each one is scoped, priced, and staffed the same way.",
+              "$control__FiYx7U3eE": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+              "$control__vFvUFKHa3": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$control__goqAdYoIB": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "ikKovjMT_NxkDAd6NA",
+              "type": "ComponentInstanceNode",
+              "name": "View Services",
+              "$componentDisplayName": "Button",
+              "$groundNodeId": "ikKovjMT_",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "NxkDAd6NA",
+              "$replicaId": "ikKovjMT_",
+              "$scopeId": "SOJbLK6XH",
+              "paginationVariants": null,
+              "component": "IjtC6TuFS",
+              "height": "auto",
+              "position": "relative",
+              "width": "auto",
+              "$control__variant": "yvspiNaWt",
+              "$control__Gf52lJ3i0": "See all services",
+              "$control__M0_O87cWV": "/services",
+              "$control__RIuQ1KRiE": "What we do",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 2600,
+        "y": 0,
+        "width": 390,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

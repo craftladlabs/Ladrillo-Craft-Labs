@@ -1,0 +1,151 @@
+{
+  "id": "B7RCILQqk",
+  "name": "FAQs",
+  "fields": [
+    {
+      "id": "ephTrNGD5",
+      "name": "Question",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "ekp3adO8Y",
+      "name": "Slug",
+      "type": "slug",
+      "initialValue": "",
+      "associatedStringVariable": "ephTrNGD5"
+    },
+    {
+      "id": "Z8CYuddiP",
+      "name": "Answer",
+      "type": "string",
+      "initialValue": "",
+      "options": {
+        "displayTextArea": true
+      },
+      "required": true
+    }
+  ],
+  "items": [
+    {
+      "id": "Wj8D_29NC",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "B7RCILQqk",
+      "$parentId": "B7RCILQqk",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__ephTrNGD5": "How long does a typical project take?",
+      "$control__ekp3adO8Y": "how-long-does-a-typical-project-take",
+      "$control__Z8CYuddiP": "Most focused website engagements take four to six weeks. Larger product or identity systems are scoped around the required depth and number of decision-makers.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "UuyB_0nmP",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "B7RCILQqk",
+      "$parentId": "B7RCILQqk",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__ephTrNGD5": "What does a project usually cost?",
+      "$control__ekp3adO8Y": "what-does-a-project-usually-cost",
+      "$control__Z8CYuddiP": "Focused engagements commonly start around €15k. After a short discovery call, we recommend a scope and investment range tied to the outcome you need.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "NmdR3Wsho",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "B7RCILQqk",
+      "$parentId": "B7RCILQqk",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__ephTrNGD5": "Can you work with our existing brand?",
+      "$control__ekp3adO8Y": "can-you-work-with-our-existing-brand",
+      "$control__Z8CYuddiP": "Yes. We can extend a mature identity, sharpen an inconsistent one, or build a new system when the current brand cannot support the next stage.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "DJw23Benu",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "B7RCILQqk",
+      "$parentId": "B7RCILQqk",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__ephTrNGD5": "Do you handle development?",
+      "$control__ekp3adO8Y": "do-you-handle-development",
+      "$control__Z8CYuddiP": "Yes. We design and build in Framer, and can also deliver React or WebGL work when the interaction or product requirements call for it.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "OdPrtvtfR",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "B7RCILQqk",
+      "$parentId": "B7RCILQqk",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__ephTrNGD5": "How involved does our team need to be?",
+      "$control__ekp3adO8Y": "how-involved-does-our-team-need-to-be",
+      "$control__Z8CYuddiP": "We keep collaboration focused: one owner on your side, a weekly working session, and clear checkpoints for strategic and visual decisions.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "TWUFbVqvN",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "B7RCILQqk",
+      "$parentId": "B7RCILQqk",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__ephTrNGD5": "What happens after launch?",
+      "$control__ekp3adO8Y": "what-happens-after-launch",
+      "$control__Z8CYuddiP": "Every project includes handover and documentation. Ongoing optimization, new pages, and retained design support can be added when useful.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "nJ8tkQswQ",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "B7RCILQqk",
+      "$parentId": "B7RCILQqk",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__ephTrNGD5": "Can you start with a small paid sprint?",
+      "$control__ekp3adO8Y": "can-you-start-with-a-small-paid-sprint",
+      "$control__Z8CYuddiP": "Yes. A focused direction sprint can clarify positioning, page structure, and visual territory before committing to a larger build.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+/* Auto-exported Framer color tokens from IcdXZWFWoyHLDgm7xAbF (Contora®) */
+:root {
+  --token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b: rgb(255, 255, 255); /* Default */
+  --color-default: var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b);
+  --token-a02164ac-b57e-436f-8310-165ecbffebc3: rgb(15, 16, 17); /* Inverse */
+  --color-inverse: var(--token-a02164ac-b57e-436f-8310-165ecbffebc3);
+  --token-f1e1e8b6-0834-4d7e-ba26-e9ed0448b819: rgb(242, 242, 242); /* Muted */
+  --color-muted: var(--token-f1e1e8b6-0834-4d7e-ba26-e9ed0448b819);
+  --token-614ee212-a182-4748-9f96-fbf5d408fe29: rgb(22, 22, 22); /* Inverse */
+  --color-inverse: var(--token-614ee212-a182-4748-9f96-fbf5d408fe29);
+  --token-25b59b73-c754-4b12-bc58-444b2db094e5: rgb(15, 16, 17); /* Primary */
+  --color-primary: var(--token-25b59b73-c754-4b12-bc58-444b2db094e5);
+  --token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb: rgb(102, 102, 102); /* Secondary */
+  --color-secondary: var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb);
+  --token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d: rgb(255, 255, 255); /* Inverse */
+  --color-inverse: var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d);
+  --token-17dbd1a6-bbc3-4655-a615-989643bcf37f: rgb(15, 16, 17); /* Primary */
+  --color-primary: var(--token-17dbd1a6-bbc3-4655-a615-989643bcf37f);
+  --token-d70a0c40-7cc8-45f6-906b-6d73d564fd49: rgb(61, 61, 61); /* Primary Hover */
+  --color-primary-hover: var(--token-d70a0c40-7cc8-45f6-906b-6d73d564fd49);
+  --token-0d2234c5-35ac-41e8-b292-ff067a643713: rgb(220, 220, 220); /* Subtle */
+  --color-subtle: var(--token-0d2234c5-35ac-41e8-b292-ff067a643713);
+  --token-67908471-1312-4b3e-819f-1e464dee8fe5: rgb(0, 0, 0); /* Visible */
+  --color-visible: var(--token-67908471-1312-4b3e-819f-1e464dee8fe5);
+  --token-34d7cb6e-4d74-4165-bada-7d70d8d0ff3f: rgb(217, 45, 32); /* Error */
+  --color-error: var(--token-34d7cb6e-4d74-4165-bada-7d70d8d0ff3f);
+  --token-55a77b44-9472-4710-9330-272e760e5ab2: rgb(22, 130, 93); /* Success */
+  --color-success: var(--token-55a77b44-9472-4710-9330-272e760e5ab2);
+  --token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c: rgb(0, 0, 0); /* Black */
+  --color-black: var(--token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c);
+  --token-f11ca7f7-dd52-4b5b-adcc-ea4408324bee: rgb(232, 232, 232); /* Subtle */
+  --color-subtle: var(--token-f11ca7f7-dd52-4b5b-adcc-ea4408324bee);
+  --token-b80b0242-bd04-4264-b242-614cf136c74f: rgb(244, 244, 242); /* Paper */
+  --color-paper: var(--token-b80b0242-bd04-4264-b242-614cf136c74f);
+  --token-eff49d08-d682-4bb8-8d74-782c35b38db5: rgb(244, 242, 238); /* Warm */
+  --color-warm: var(--token-eff49d08-d682-4bb8-8d74-782c35b38db5);
+  --token-68b57c6d-dac6-4fde-be72-7bc7dfd583ef: rgba(255, 255, 255, 0.95); /* Translucent */
+  --color-translucent: var(--token-68b57c6d-dac6-4fde-be72-7bc7dfd583ef);
+  --token-a7f9f7cb-b3c5-4c64-8af6-6d5ae61c1a78: rgba(0, 0, 0, 0); /* Transparent */
+  --color-transparent: var(--token-a7f9f7cb-b3c5-4c64-8af6-6d5ae61c1a78);
+  --token-559bd67d-40ef-4f90-b380-b94d9cd592e2: rgb(245, 243, 238); /* Secondary Action */
+  --color-secondary-action: var(--token-559bd67d-40ef-4f90-b380-b94d9cd592e2);
+  --token-6dcdf372-63f9-47c0-8c6a-49f46f7f36ab: rgb(232, 230, 224); /* Secondary Action Hover */
+  --color-secondary-action-hover: var(--token-6dcdf372-63f9-47c0-8c6a-49f46f7f36ab);
+  --token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799: rgb(0, 0, 0); /* Black */
+  --color-black: var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799);
+  --token-a5ae1158-5f00-4983-9c63-536168260d66: rgb(95, 95, 90); /* Muted */
+  --color-muted: var(--token-a5ae1158-5f00-4983-9c63-536168260d66);
+  --token-c6252e86-e331-41eb-b6b2-ff262b0880b8: rgb(204, 204, 204); /* Disabled */
+  --color-disabled: var(--token-c6252e86-e331-41eb-b6b2-ff262b0880b8);
+  --token-2aea2ebf-b103-4d55-baa3-77ccb99a835b: rgba(15, 16, 17, 0.58); /* Meta */
+  --color-meta: var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b);
+  --token-3cafe05c-360e-4423-9690-78ea3bdebedd: rgba(15, 16, 17, 0.68); /* Soft */
+  --color-soft: var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd);
+  --token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe: rgba(15, 16, 17, 0.74); /* Body */
+  --color-body: var(--token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe);
+  --token-4a13eba7-b749-4617-874b-e90a2dc92581: rgba(15, 16, 17, 0.3); /* Decorative */
+  --color-decorative: var(--token-4a13eba7-b749-4617-874b-e90a2dc92581);
+  --token-45a2779b-de51-413c-96f6-f04947ac1071: rgb(194, 194, 194); /* Inverse Muted */
+  --color-inverse-muted: var(--token-45a2779b-de51-413c-96f6-f04947ac1071);
+  --token-eec2a17d-3b51-412d-9baf-0a359bcf925a: rgba(255, 255, 255, 0.3); /* Inverse Ghost */
+  --color-inverse-ghost: var(--token-eec2a17d-3b51-412d-9baf-0a359bcf925a);
+  --token-61504101-21c8-4c1f-9eca-8eaf39999411: rgb(232, 232, 232); /* Default */
+  --color-default: var(--token-61504101-21c8-4c1f-9eca-8eaf39999411);
+  --token-6063f5d0-4776-400a-a09f-5d4958b8c7a7: rgb(255, 255, 255); /* Inverse */
+  --color-inverse: var(--token-6063f5d0-4776-400a-a09f-5d4958b8c7a7);
+  --token-5239d94c-89fb-48b0-a5be-9602c02e951b: rgb(15, 16, 17); /* Strong */
+  --color-strong: var(--token-5239d94c-89fb-48b0-a5be-9602c02e951b);
+  --token-7a0581fc-2c13-4a5a-a500-94466c552af7: rgb(138, 142, 148); /* Placeholder */
+  --color-placeholder: var(--token-7a0581fc-2c13-4a5a-a500-94466c552af7);
+  --token-c59c365e-fb9a-4771-89ed-8d694881ba8c: rgb(153, 153, 153); /* Muted */
+  --color-muted: var(--token-c59c365e-fb9a-4771-89ed-8d694881ba8c);
+  --token-d099e184-0340-41fc-aaa2-5a40115f84dc: rgb(92, 92, 92); /* Disabled */
+  --color-disabled: var(--token-d099e184-0340-41fc-aaa2-5a40115f84dc);
+  --token-27a89851-4833-4635-8aa0-d8d64c811b08: rgb(138, 138, 138); /* Loading */
+  --color-loading: var(--token-27a89851-4833-4635-8aa0-d8d64c811b08);
+  --token-9d8b5a1e-5165-4e1a-9ca9-e8437c196b34: rgba(0, 0, 0, 0.05); /* Soft */
+  --color-soft: var(--token-9d8b5a1e-5165-4e1a-9ca9-e8437c196b34);
+  --token-21272b11-28a1-4bb5-b258-b55645757a7f: rgb(122, 122, 122); /* Inverse Secondary */
+  --color-inverse-secondary: var(--token-21272b11-28a1-4bb5-b258-b55645757a7f);
+  --token-396c88c5-8fb8-4eb2-af4a-123de7892d53: rgb(178, 178, 178); /* Inverse Soft */
+  --color-inverse-soft: var(--token-396c88c5-8fb8-4eb2-af4a-123de7892d53);
+  --token-c8815fe3-2794-4735-810f-9a774a6b4695: rgb(13, 13, 12); /* Ink */
+  --color-ink: var(--token-c8815fe3-2794-4735-810f-9a774a6b4695);
+  --token-fecf28d9-defd-4304-9432-a8e57ab9bce5: rgb(243, 242, 238); /* Inverse */
+  --color-inverse: var(--token-fecf28d9-defd-4304-9432-a8e57ab9bce5);
+  --token-e3c422f9-baf0-4516-a5ed-d75535787a97: rgb(255, 255, 255); /* Paper */
+  --color-paper: var(--token-e3c422f9-baf0-4516-a5ed-d75535787a97);
+  --token-6357685c-4454-42c6-8f2b-74ffea638538: rgb(110, 107, 100); /* Text */
+  --color-text: var(--token-6357685c-4454-42c6-8f2b-74ffea638538);
+  --token-b9a04397-2cef-45fd-8cde-6be382bba56f: rgb(42, 41, 38); /* Text Strong */
+  --color-text-strong: var(--token-b9a04397-2cef-45fd-8cde-6be382bba56f);
+  --token-fc9d4b9d-b134-4e88-b712-7f95768d1b0f: rgb(0, 0, 0); /* Ink Pure */
+  --color-ink-pure: var(--token-fc9d4b9d-b134-4e88-b712-7f95768d1b0f);
+}

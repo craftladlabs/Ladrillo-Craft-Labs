@@ -1,0 +1,299 @@
+{
+  "id": "QgMzejXgZ",
+  "type": "ComponentNode",
+  "name": "Process Step",
+  "$parentId": "sn7IXw6X9",
+  "$variants": [
+    {
+      "id": "plM4fVvhN",
+      "name": "Default"
+    }
+  ],
+  "variables": [
+    {
+      "id": "fB52_I0DU",
+      "name": "Index",
+      "type": "string",
+      "initialValue": "01",
+      "optional": false
+    },
+    {
+      "id": "a3O6yCNzv",
+      "name": "Timing",
+      "type": "string",
+      "initialValue": "Week 1",
+      "optional": false
+    },
+    {
+      "id": "pZtwka57g",
+      "name": "Title",
+      "type": "string",
+      "initialValue": "Discover & Define",
+      "optional": false
+    },
+    {
+      "id": "vkZY9wksD",
+      "name": "Description",
+      "type": "string",
+      "initialValue": "We align on business goals, audiences, constraints, and measures of success.",
+      "options": {
+        "displayTextArea": true
+      },
+      "optional": false
+    },
+    {
+      "id": "UinsdoxVL",
+      "name": "Outputs",
+      "type": "string",
+      "initialValue": "Brief · Content map · User journey",
+      "options": {
+        "displayTextArea": true
+      },
+      "optional": false
+    }
+  ],
+  "$control__fB52_I0DU": "01",
+  "$control__a3O6yCNzv": "Week 1",
+  "$control__pZtwka57g": "Discover & Define",
+  "$control__vkZY9wksD": "We align on business goals, audiences, constraints, and measures of success.",
+  "$control__UinsdoxVL": "Brief · Content map · User journey",
+  "children": [
+    {
+      "id": "plM4fVvhN",
+      "type": "FrameNode",
+      "name": "Default",
+      "$groundNodeId": "plM4fVvhN",
+      "$isPrimary": true,
+      "$scopeId": "QgMzejXgZ",
+      "border": "1px solid var(--token-61504101-21c8-4c1f-9eca-8eaf39999411)",
+      "borderBottom": "1px",
+      "borderLeft": "1px",
+      "borderRight": "1px",
+      "borderWidth": "1px",
+      "borderTop": "1px",
+      "fill": "var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b)",
+      "gap": "32px",
+      "height": "auto",
+      "htmlTag": "article",
+      "layout": "stack",
+      "minHeight": "350px",
+      "padding": "24px",
+      "paddingBottom": "24px",
+      "paddingLeft": "24px",
+      "paddingRight": "24px",
+      "paddingTop": "24px",
+      "radius": "0px",
+      "radiusBottomLeft": "0px",
+      "radiusBottomRight": "0px",
+      "radiusTopLeft": "0px",
+      "radiusTopRight": "0px",
+      "stackAlignment": "start",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "280px",
+      "children": [
+        {
+          "id": "e22VP3W21",
+          "type": "FrameNode",
+          "name": "Step Meta",
+          "$groundNodeId": "plM4fVvhN",
+          "$scopeId": "QgMzejXgZ",
+          "height": "auto",
+          "layout": "stack",
+          "padding": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "horizontal",
+          "stackDistribution": "space-between",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "QuEoYCq5m",
+              "type": "RichTextNode",
+              "$groundNodeId": "plM4fVvhN",
+              "$scopeId": "QgMzejXgZ",
+              "textAlignment": "start",
+              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+              "textStylePreset": "xjd5JT3Tf",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "fB52_I0DU",
+                "providerId": "QgMzejXgZ"
+              },
+              "width": "auto",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "riUguxXp4",
+              "type": "RichTextNode",
+              "$groundNodeId": "plM4fVvhN",
+              "$scopeId": "QgMzejXgZ",
+              "textAlignment": "start",
+              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+              "textStylePreset": "JQg7H5EAd",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "a3O6yCNzv",
+                "providerId": "QgMzejXgZ"
+              },
+              "width": "auto",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "zbuUBvGjj",
+          "type": "FrameNode",
+          "name": "Step Copy",
+          "$groundNodeId": "plM4fVvhN",
+          "$scopeId": "QgMzejXgZ",
+          "gap": "14px",
+          "height": "auto",
+          "layout": "stack",
+          "padding": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "r7BxELhH9",
+              "type": "RichTextNode",
+              "$groundNodeId": "plM4fVvhN",
+              "$scopeId": "QgMzejXgZ",
+              "textAlignment": "start",
+              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+              "textStylePreset": "wT3_zpGnD",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "h3",
+              "text": {
+                "type": "reference",
+                "id": "pZtwka57g",
+                "providerId": "QgMzejXgZ"
+              },
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "bNzLjuXTD",
+              "type": "RichTextNode",
+              "$groundNodeId": "plM4fVvhN",
+              "$scopeId": "QgMzejXgZ",
+              "textAlignment": "start",
+              "textColor": "var(--token-a5ae1158-5f00-4983-9c63-536168260d66)",
+              "textStylePreset": "QILN05JCQ",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "vkZY9wksD",
+                "providerId": "QgMzejXgZ"
+              },
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "ZyNllICB4",
+          "type": "RichTextNode",
+          "$groundNodeId": "plM4fVvhN",
+          "$scopeId": "QgMzejXgZ",
+          "textAlignment": "start",
+          "textColor": "var(--token-a5ae1158-5f00-4983-9c63-536168260d66)",
+          "textStylePreset": "JQg7H5EAd",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "UinsdoxVL",
+            "providerId": "QgMzejXgZ"
+          },
+          "width": "1fr",
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 350
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

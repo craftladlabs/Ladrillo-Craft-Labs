@@ -1,0 +1,93 @@
+{
+  "id": "JEgM3xEa0",
+  "name": "Testimonials",
+  "fields": [
+    {
+      "id": "d70Z7pPHJ",
+      "name": "Quote",
+      "type": "string",
+      "initialValue": "",
+      "options": {
+        "displayTextArea": true
+      },
+      "required": true
+    },
+    {
+      "id": "NqC1c0PQ4",
+      "name": "Slug",
+      "type": "slug",
+      "initialValue": "",
+      "associatedStringVariable": "d70Z7pPHJ"
+    },
+    {
+      "id": "a_AMMS0nU",
+      "name": "Name",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "DBs3Bz0aP",
+      "name": "Role",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    }
+  ],
+  "items": [
+    {
+      "id": "LJLPiomd9",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "JEgM3xEa0",
+      "$parentId": "JEgM3xEa0",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__d70Z7pPHJ": "A strong partnership should leave the business with more clarity than it started with.",
+      "$control__NqC1c0PQ4": "clarity-at-every-step",
+      "$control__a_AMMS0nU": "Clarity at every step",
+      "$control__DBs3Bz0aP": "How we partner",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "OCTsaIIGJ",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "JEgM3xEa0",
+      "$parentId": "JEgM3xEa0",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__d70Z7pPHJ": "We make the work visible early, so feedback arrives while it can still shape the outcome.",
+      "$control__NqC1c0PQ4": "no-black-box-process",
+      "$control__a_AMMS0nU": "No black-box process",
+      "$control__DBs3Bz0aP": "How we collaborate",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "t0wVZoJLr",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "JEgM3xEa0",
+      "$parentId": "JEgM3xEa0",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__d70Z7pPHJ": "The finished site is only part of the result. The system behind it has to keep working.",
+      "$control__NqC1c0PQ4": "built-to-be-owned",
+      "$control__a_AMMS0nU": "Built to be owned",
+      "$control__DBs3Bz0aP": "What we leave behind",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ]
+}

@@ -1,7 +1,56 @@
-import  { useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { BrandLoader } from './components/BrandLoader';
+import { CllLogoMark } from './components/BrandMarks';
+import { QuickReturnHeader } from './components/QuickReturnHeader';
+import { Reveal } from './components/Reveal';
+import { SwissButton } from './components/SwissButton';
+
+const HERO_VIDEO = 'https://framerusercontent.com/assets/TUYdJNb4F5FkPOy0XD1vWVIZY.mp4';
+const HERO_POSTER = 'https://framerusercontent.com/images/YTKizlePGdhI9QXZQ2TWE7cXgtg.png';
+const APPROACH_IMAGE = '/studio-native-android.jpg';
+const PROCESS_IMAGE = '/studio-ship-what-matters.jpg';
+const CONTACT_IMAGE = 'https://framerusercontent.com/images/Ztsh1waF6cXu6Nljn0tIedrS4YY.png';
+const STREAMPLAYER_LOGO = 'https://streamplayerapp.netlify.app/Streamlogo.svg';
+const WEB3FORMS_ACCESS_KEY = '4e7647ab-0995-404a-939a-82247c2ba8c5';
+
+const THEMES = ['cyber', 'dark', 'swiss'];
+
+const STACK_ITEMS = [
+  'Kotlin',
+  'C++ NDK',
+  'AndroidX Media3',
+  'FFmpeg (libffmpeg.so)',
+  'HLS / M3U',
+  'ASS / SSA',
+];
+
+const APPROACH_PILLARS = [
+  {
+    index: '01',
+    title: 'Native Performance',
+    body: 'We bypass bloated cross-platform wrappers in favor of Kotlin, Jetpack components, and C/C++ NDK libraries. Direct hardware acceleration ensures cold starts in milliseconds and smooth 60fps UI responsiveness even on mid-range hardware.',
+    meta: 'Kotlin · C++ NDK · AndroidX Media3',
+    theme: 'light',
+  },
+  {
+    index: '02',
+    title: 'Privacy-First by Default',
+    body: 'Our software operates strictly on a local-first data model. No mandatory account sign-ups, no third-party ad networks, and zero behavioral analytics SDKs. User media libraries, playback preferences, and playlists never leave the device.',
+    meta: 'Zero Telemetry · Local Storage Only',
+    theme: 'primary',
+  },
+  {
+    index: '03',
+    title: 'Clean Product Design',
+    body: 'Inspired by industrial precision and tactile interfaces, every screen is designed for ergonomic clarity. OLED-friendly dark themes, intuitive gesture controls, and structured visual hierarchy keep the focus on your content.',
+    meta: 'OLED Dark UI · Tactile Ergonomics',
+    theme: 'secondary',
+  },
+];
 
 const STREAMPLAYER_TABS = {
   ffmpeg: {
+    label: 'Media3 + FFmpeg',
     badge: 'NATIVE C++ NDK + MEDIA3',
     title: 'Hybrid Hardware & Software Decoding',
     description:
@@ -13,6 +62,7 @@ const STREAMPLAYER_TABS = {
     ],
   },
   iptv: {
+    label: 'Live TV (IPTV)',
     badge: 'LIVE TV & M3U PARSER',
     title: 'Zero-Lag Live IPTV Streaming Engine',
     description:
@@ -24,6 +74,7 @@ const STREAMPLAYER_TABS = {
     ],
   },
   gestures: {
+    label: 'MX Gestures',
     badge: 'TACTILE PLAYBACK CONTROLS',
     title: 'MX-Style Touch Gestures & Intents',
     description:
@@ -36,726 +87,1122 @@ const STREAMPLAYER_TABS = {
   },
 };
 
+const ARCHITECTURE_STEPS = [
+  {
+    index: '01',
+    timing: 'LAYER 01',
+    title: 'Hybrid Decode Core',
+    description:
+      'AndroidX Media3 hardware paths paired seamlessly with native libffmpeg.so software fallbacks for EAC3, AC3, DTS, DTS-HD, and TrueHD.',
+    outputs: 'HEVC · AV1 · FLAC · OPUS',
+  },
+  {
+    index: '02',
+    timing: 'LAYER 02',
+    title: 'Adaptive Stream Parser',
+    description:
+      'Fast M3U / M3U8 categorization engine built for adaptive HLS, MPEG-TS, and DASH playback with buffer pre-warm and PiP support.',
+    outputs: 'HLS · MPEG-TS · DASH · M3U',
+  },
+  {
+    index: '03',
+    timing: 'LAYER 03',
+    title: 'Gesture & Intent Surface',
+    description:
+      'MX-style vertical swipe controls, double-tap ±10s seek, pinch-to-zoom scaling, and direct launch from File Managers or Telegram shares.',
+    outputs: '200% VOLUME · ASS/SSA · PIP',
+  },
+  {
+    index: '04',
+    timing: 'LAYER 04',
+    title: 'Local-First Sandbox',
+    description:
+      'All playback history, subtitle styling, and playlist pointers remain strictly inside device storage with zero telemetry or ad SDKs.',
+    outputs: 'NO ACCOUNTS · ZERO TRACKING',
+  },
+];
+
+const PRIVACY_SECTIONS = [
+  {
+    id: 'overview',
+    title: '1. Overview',
+    content: (
+      <p>
+        craftladlabs (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) develops and publishes{' '}
+        <strong className="font-semibold text-ink">StreamPlayer</strong> (
+        <code className="font-mono text-[13px] bg-surfaceAlt border border-line px-1.5 py-0.5 text-ink">
+          com.craftladlabs.streamplayer
+        </code>
+        ) as a free, lightweight media player application. We respect user privacy and engineer our applications to
+        operate without collecting personal user data.
+      </p>
+    ),
+  },
+  {
+    id: 'no-pii',
+    title: '2. No Personal Data Collection',
+    content: (
+      <p>
+        <strong className="font-semibold text-ink">
+          craftladlabs does not collect, store, sell, or transmit any personally identifiable information (PII).
+        </strong>{' '}
+        StreamPlayer requires no user account, registration, email address, or phone number, and contains zero
+        third-party advertising networks or behavioral tracking SDKs.
+      </p>
+    ),
+  },
+  {
+    id: 'permissions',
+    title: '3. Android Permissions & On-Device Usage',
+    content: (
+      <ul className="space-y-3 list-disc pl-5">
+        <li>
+          <strong className="font-semibold text-ink">
+            Media &amp; Storage Access (
+            <code className="font-mono text-[12px] bg-surfaceAlt px-1 py-0.5">READ_MEDIA_VIDEO</code>,{' '}
+            <code className="font-mono text-[12px] bg-surfaceAlt px-1 py-0.5">READ_EXTERNAL_STORAGE</code>):
+          </strong>{' '}
+          Used strictly on-device to scan, index, and play video and audio files stored locally on your Android device.
+          Your local media files are never uploaded externally.
+        </li>
+        <li>
+          <strong className="font-semibold text-ink">
+            Internet &amp; Network State (
+            <code className="font-mono text-[12px] bg-surfaceAlt px-1 py-0.5">INTERNET</code>,{' '}
+            <code className="font-mono text-[12px] bg-surfaceAlt px-1 py-0.5">ACCESS_NETWORK_STATE</code>):
+          </strong>{' '}
+          Used exclusively to play user-provided network stream URLs, IPTV playlists (M3U), and fetch public media
+          artwork/metadata from open HTTPS metadata catalogs.
+        </li>
+        <li>
+          <strong className="font-semibold text-ink">Wake Lock &amp; Picture-in-Picture / Audio Focus:</strong> Used to
+          keep the screen awake during active playback and support floating-window or background audio playback.
+        </li>
+      </ul>
+    ),
+  },
+  {
+    id: 'storage',
+    title: '4. External Streams & Local Data Storage',
+    content: (
+      <div className="space-y-3">
+        <p>
+          StreamPlayer acts as a standalone client player. Any IPTV playlists, direct video URLs, or third-party add-on
+          endpoints you open connect directly from your device to those external servers. craftladlabs does not host,
+          control, or log the streams you access.
+        </p>
+        <p>
+          All playback settings, subtitle preferences, and saved stream URLs are stored locally on your Android device
+          and are permanently removed if you clear app data or uninstall the application. StreamPlayer does not
+          knowingly collect data from children under 13.
+        </p>
+      </div>
+    ),
+  },
+];
+
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const temp = document.createElement('textarea');
+    temp.value = text;
+    document.body.appendChild(temp);
+    temp.select();
+    document.execCommand('copy');
+    document.body.removeChild(temp);
+  }
+}
+
 export default function App() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [theme, setTheme] = useState(() => {
+    try {
+      const saved = window.localStorage.getItem('cll-theme');
+      return THEMES.includes(saved) ? saved : 'cyber';
+    } catch {
+      return 'cyber';
+    }
+  });
+
   const [activeStreamTab, setActiveStreamTab] = useState('ffmpeg');
-  const [privacyExpanded, setPrivacyExpanded] = useState(true);
+  const [openPrivacy, setOpenPrivacy] = useState(() => new Set(['overview', 'no-pii', 'permissions', 'storage']));
   const [copiedPolicy, setCopiedPolicy] = useState(false);
+  const [heroProgress, setHeroProgress] = useState(0);
+
+  // Fullscreen Cyber Lime (#B8FF2C) + Electric Cobalt (#1E40FF) CLL Loader state
+  const [loaderPhase, setLoaderPhase] = useState('enter');
+  const [loaderRunId, setLoaderRunId] = useState(0);
+  const timersRef = useRef([]);
+
+  // Web3Forms contact submission state
+  const [brief, setBrief] = useState({
+    name: '',
+    email: '',
+    topic: 'StreamPlayer Support',
+    message: '',
+    botcheck: false,
+  });
+  const [formStatus, setFormStatus] = useState('idle'); // idle | submitting | success | error
+  const [formFeedback, setFormFeedback] = useState('');
 
   const currentTab = STREAMPLAYER_TABS[activeStreamTab];
 
+  // Apply theme to root element and body
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme);
+    document.body.setAttribute('data-theme', theme);
+    try {
+      window.localStorage.setItem('cll-theme', theme);
+    } catch {
+      // ignore storage restrictions
+    }
+  }, [theme]);
+
+  const clearLoaderTimers = useCallback(() => {
+    timersRef.current.forEach((t) => window.clearTimeout(t));
+    timersRef.current = [];
+  }, []);
+
+  const triggerLoader = useCallback(
+    (onMidpoint) => {
+      clearLoaderTimers();
+      setLoaderRunId((id) => id + 1);
+      setLoaderPhase('enter');
+
+      const mid = window.setTimeout(() => {
+        if (onMidpoint) onMidpoint();
+      }, 280);
+
+      const exit = window.setTimeout(() => {
+        setLoaderPhase('exit');
+      }, 540);
+
+      const done = window.setTimeout(() => {
+        setLoaderPhase('idle');
+      }, 1100);
+
+      timersRef.current = [mid, exit, done];
+    },
+    [clearLoaderTimers]
+  );
+
+  const handleCycleTheme = useCallback(() => {
+    const next = THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length];
+    triggerLoader(() => setTheme(next));
+  }, [theme, triggerLoader]);
+
+  // Initial startup splash: Cyber Lime background + blue CLL logo
+  useEffect(() => {
+    const exit = window.setTimeout(() => {
+      setLoaderPhase('exit');
+    }, 950);
+
+    const done = window.setTimeout(() => {
+      setLoaderPhase('idle');
+    }, 1520);
+
+    timersRef.current = [exit, done];
+    return clearLoaderTimers;
+  }, [clearLoaderTimers]);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const vh = window.innerHeight || 800;
+      const p = Math.min(1, Math.max(0, window.scrollY / vh));
+      setHeroProgress(p);
+    };
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const togglePrivacyItem = (id) => {
+    setOpenPrivacy((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  };
+
   const handleCopyPolicyUrl = async () => {
     const url = `${window.location.origin}${window.location.pathname}#privacy`;
+    await copyText(url);
+    setCopiedPolicy(true);
+    setTimeout(() => setCopiedPolicy(false), 2200);
+  };
+
+  const handleSubmitBrief = async (e) => {
+    e.preventDefault();
+    if (brief.botcheck) return;
+
+    triggerLoader();
+    setFormStatus('submitting');
+    setFormFeedback('');
+
     try {
-      await navigator.clipboard.writeText(url);
-      setCopiedPolicy(true);
-      setTimeout(() => setCopiedPolicy(false), 2200);
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `craftladlabs — ${brief.topic}`,
+          from_name: 'craftladlabs website',
+          name: brief.name,
+          email: brief.email,
+          topic: brief.topic,
+          message: brief.message,
+        }),
+      });
+
+      const data = await response.json();
+      if (response.ok && data.success) {
+        setFormStatus('success');
+        setFormFeedback('Message sent successfully. We will get back to you soon.');
+        setBrief({
+          name: '',
+          email: '',
+          topic: 'StreamPlayer Support',
+          message: '',
+          botcheck: false,
+        });
+      } else {
+        setFormStatus('error');
+        setFormFeedback(data.message || 'Could not send message. Please try again.');
+      }
     } catch {
-      const tempInput = document.createElement('input');
-      tempInput.value = url;
-      document.body.appendChild(tempInput);
-      tempInput.select();
-      document.execCommand('copy');
-      document.body.removeChild(tempInput);
-      setCopiedPolicy(true);
-      setTimeout(() => setCopiedPolicy(false), 2200);
+      setFormStatus('error');
+      setFormFeedback('Network error while sending. Please try again.');
     }
   };
 
   return (
-    <div className="bg-labCharcoal text-slate-100 antialiased selection:bg-labTerra selection:text-white min-h-screen">
-      {/* Hidden Reusable SVG Gradients for StreamPlayer Pulsar Vortex Emblem */}
-      <svg width="0" height="0" className="hidden" aria-hidden="true">
-        <defs>
-          <radialGradient id="spBaseGlow" cx="50%" cy="50%" r="75%">
-            <stop offset="0%" stopColor="#1A0D18" />
-            <stop offset="60%" stopColor="#0E070D" />
-            <stop offset="100%" stopColor="#060205" />
-          </radialGradient>
-          <linearGradient id="spOrbitHotPink" x1="0%" y1="100%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#FF007F" />
-            <stop offset="50%" stopColor="#FF1493" />
-            <stop offset="100%" stopColor="#FF69B4" />
-          </linearGradient>
-          <linearGradient id="spOrbitRose" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#D946EF" />
-            <stop offset="50%" stopColor="#EC4899" />
-            <stop offset="100%" stopColor="#FDA4AF" />
-          </linearGradient>
-          <linearGradient id="spCorePink" x1="0%" y1="30%" x2="100%" y2="70%">
-            <stop offset="0%" stopColor="#FFFFFF" />
-            <stop offset="45%" stopColor="#FFB5D5" />
-            <stop offset="100%" stopColor="#FF1493" />
-          </linearGradient>
-        </defs>
-      </svg>
+    <div id="top" className="min-h-screen bg-paper text-ink overflow-x-clip">
+      <BrandLoader phase={loaderPhase} runId={loaderRunId} />
+      <QuickReturnHeader
+        onTransition={triggerLoader}
+        theme={theme}
+        onCycleTheme={handleCycleTheme}
+      />
 
-      {/* ==================== 1. STICKY STUDIO HEADER ==================== */}
-      <header className="fixed top-0 inset-x-0 z-50 lab-nav">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
-          {/* Ladrillo Craft Labs Split-Flask Brand Lockup */}
-          <a href="#" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-[#1C2026] border border-white/10 p-1.5 flex items-center justify-center shadow-md group-hover:border-labTerra/50 transition-colors">
-              <svg viewBox="0 0 120 130" className="w-full h-full overflow-visible" aria-label="Ladrillo Craft Labs Flask Emblem">
-                <circle cx="66" cy="11" r="4.2" fill="#E05A2B" className="animate-bubble-rise" />
-                <circle cx="57" cy="18" r="2.2" fill="#E05A2B" opacity="0.85" />
-                <path
-                  d="M 46,24 L 60,24 L 60,118 L 28,96 C 23,92 22,85 26,79 L 48,47 L 48,31 L 45,31 C 43,31 42,29.5 42,27.5 C 42,25.5 43.5,24 46,24 Z"
-                  fill="#E05A2B"
-                />
-                <path
-                  d="M 74,24 L 60,24 L 60,118 L 92,96 C 97,92 98,85 94,79 L 72,47 L 72,31 L 75,31 C 77,31 78,29.5 78,27.5 C 78,25.5 76.5,24 74,24 Z"
-                  fill="#2B6CB0"
-                />
-                <polygon points="60,55 81,82 60,94 39,82" fill="#181B20" />
-                <ellipse cx="51" cy="79" rx="5.5" ry="4.5" fill="#E05A2B" />
-                <ellipse cx="69" cy="79" rx="5.5" ry="4.5" fill="#E05A2B" />
-              </svg>
+      {/* ==================== 1. FULL-BLEED HERO (No logo, no title badge, no watermark) ==================== */}
+      <section className="relative h-[100svh] min-h-[620px] w-full overflow-hidden bg-inkPure">
+        <video
+          src={HERO_VIDEO}
+          poster={HERO_POSTER}
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute inset-0 w-full h-full object-cover transition-transform duration-150 ease-out"
+          style={{ transform: `scale(${1 + heroProgress * 0.08})` }}
+        />
+
+        {/* Editorial dark scrim so copy & CTAs stay crisp */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'linear-gradient(180deg, rgba(11, 13, 17, 0.58) 0%, rgba(11, 13, 17, 0.36) 45%, rgba(11, 13, 17, 0.84) 100%)',
+          }}
+        />
+
+        {/* Foreground Hero Copy & Dual Sharp Buttons */}
+        <div className="relative z-10 h-full w-full px-6 md:px-10 lg:px-14 pt-24 pb-16 flex flex-col justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div className="inline-flex items-center gap-2.5 font-mono text-[11px] font-medium tracking-label uppercase text-white/90">
+              <span className="w-2.5 h-2.5 bg-cyberLime inline-block" />
+              <span>Independent Software Studio · Thiruvananthapuram, India</span>
             </div>
-
-            <div className="flex flex-col">
-              <span className="font-extrabold tracking-[0.14em] text-base sm:text-lg text-white leading-none">LADRILLO</span>
-              <span className="text-[10px] font-bold tracking-[0.26em] text-labTerra uppercase mt-1">CRAFT LABS</span>
+            <div className="hidden sm:block font-mono text-[11px] tracking-[0.06em] uppercase text-[#B8FF2C]">
+              Est. Kerala, IN · Status: Active
             </div>
-          </a>
-
-          {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
-            <a href="#about" className="hover:text-labTerra transition-colors">About Lab</a>
-            <a href="#flagship" className="hover:text-labTerra transition-colors">Flagship Product</a>
-            <a href="#engineering" className="hover:text-labCobaltLight transition-colors">Engineering</a>
-            <a href="#privacy" className="hover:text-labTerra transition-colors">Privacy</a>
-            <a href="#contact" className="hover:text-labCobaltLight transition-colors">Contact</a>
-          </nav>
-
-          {/* Flagship App CTA & Mobile Menu Toggle */}
-          <div className="flex items-center gap-3">
-            <a
-              href="#flagship"
-              className="btn-terra px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white tracking-wide flex items-center gap-2"
-            >
-              <span>Flagship App</span>
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.3" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-              </svg>
-            </a>
-
-            <button
-              onClick={() => setMobileMenuOpen((prev) => !prev)}
-              aria-label="Open navigation menu"
-              className="md:hidden p-2.5 rounded-xl bg-labSurface border border-white/10 text-slate-200 hover:border-labTerra/50 transition"
-            >
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-              </svg>
-            </button>
           </div>
-        </div>
 
-        {/* Mobile Dropdown */}
-        {mobileMenuOpen && (
-          <div className="md:hidden px-4 pt-2 pb-5 bg-labCharcoal/98 border-b border-white/10 space-y-1.5">
-            <a href="#about" onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-labSurface">
-              About Lab
-            </a>
-            <a href="#flagship" onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-labSurface">
-              Flagship Product (StreamPlayer)
-            </a>
-            <a href="#engineering" onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-labSurface">
-              Engineering Pillars
-            </a>
-            <a href="#privacy" onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-labSurface">
-              Privacy Policy
-            </a>
-            <a href="#contact" onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-labSurface">
-              Contact Studio
-            </a>
-          </div>
-        )}
-      </header>
+          <div
+            className="max-w-[1160px]"
+            style={{
+              transform: `translateY(${heroProgress * -28}px)`,
+              opacity: Math.max(0.25, 1 - heroProgress * 0.65),
+            }}
+          >
+            <h1 className="font-heading text-[clamp(2.5rem,6.5vw,5.8rem)] font-bold leading-[0.98] tracking-display text-white max-w-[16ch]">
+              Engineering mobile &amp; media software built to last.
+            </h1>
 
-      {/* ==================== 2. STUDIO HERO SECTION ==================== */}
-      <section id="about" className="relative pt-28 pb-20 lg:pt-36 lg:pb-28 lab-grid overflow-hidden">
-        <div className="pointer-events-none absolute top-24 -left-24 w-[480px] h-[480px] rounded-full bg-labTerra/15 blur-[130px] animate-pulse-slow"></div>
-        <div className="pointer-events-none absolute top-32 -right-24 w-[480px] h-[480px] rounded-full bg-labCobalt/20 blur-[130px] animate-pulse-slow"></div>
+            <p className="mt-6 text-[16px] md:text-[20px] font-normal leading-[1.48] text-white/85 max-w-[56ch]">
+              An independent product and systems engineering studio founded by{' '}
+              <a
+                href="https://sidharthmn.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-[#B8FF2C] underline-offset-4 hover:text-[#B8FF2C] text-white transition-colors"
+              >
+                Sidharth M N
+              </a>
+              . Native C++ multimedia engines, modern Android architecture, and zero-bloat design.
+            </p>
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            {/* Studio Copy */}
-            <div className="lg:col-span-7 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-labSurface border border-white/10 text-xs font-semibold tracking-wider uppercase text-slate-300 mb-6">
-                <span className="w-2 h-2 rounded-full bg-labTerra"></span>
-                <span>Independent Software Studio &bull; Thiruvananthapuram, India</span>
-              </div>
-
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08] mb-6">
-                <span className="text-white">Engineering High-Performance</span>
-                <br />
-                <span className="duotone-text">Mobile &amp; Media Software.</span>
-              </h1>
-
-              <p className="text-base sm:text-lg text-slate-300/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-8">
-                <strong className="text-white">Ladrillo Craft Labs</strong> is an independent product and systems engineering studio founded by{' '}
-                <a
-                  href="https://sidharthmn.netlify.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-labTerraLight hover:underline font-semibold"
-                >
-                  Sidharth M N
-                </a>
-                . We combine native C++ multimedia engines, modern Android architecture, and zero-bloat design to craft software that feels instantaneous.
-              </p>
-
-              {/* Studio Hero CTAs */}
-              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-12">
-                <a
-                  href="#flagship"
-                  className="w-full sm:w-auto btn-terra px-7 py-4 rounded-2xl text-sm sm:text-base font-bold text-white flex items-center justify-center gap-2.5"
-                >
-                  <span>Explore StreamPlayer</span>
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2.3" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                  </svg>
-                </a>
-                <a
-                  href="https://github.com/Ladrillo-Craft-Labs"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full sm:w-auto px-7 py-4 rounded-2xl text-sm sm:text-base font-semibold text-slate-200 bg-labSurface hover:bg-white/10 border border-white/10 transition flex items-center justify-center gap-2.5"
-                >
-                  <svg className="w-5 h-5 text-labCobaltLight" fill="currentColor" viewBox="0 0 24 24">
-                    <path
-                      fillRule="evenodd"
-                      clipRule="evenodd"
-                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
-                    />
-                  </svg>
-                  <span>GitHub Organization</span>
-                </a>
-              </div>
-
-              {/* Studio Metrics Strip */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-white/10">
-                <div className="p-3.5 rounded-2xl bg-labSlate/70 border border-white/5">
-                  <div className="text-sm font-extrabold text-white flex items-center justify-center lg:justify-start gap-2">
-                    <span className="w-2 h-2 rounded-full bg-labTerra"></span>
-                    <span>Native C++ &amp; Kotlin</span>
-                  </div>
-                  <div className="text-xs text-slate-400 mt-1">NDK &amp; Media3 Architecture</div>
-                </div>
-                <div className="p-3.5 rounded-2xl bg-labSlate/70 border border-white/5">
-                  <div className="text-sm font-extrabold text-white flex items-center justify-center lg:justify-start gap-2">
-                    <span className="w-2 h-2 rounded-full bg-labCobaltLight"></span>
-                    <span>Zero-Tracking Core</span>
-                  </div>
-                  <div className="text-xs text-slate-400 mt-1">100% On-Device Privacy</div>
-                </div>
-                <div className="p-3.5 rounded-2xl bg-labSlate/70 border border-white/5">
-                  <div className="text-sm font-extrabold text-white flex items-center justify-center lg:justify-start gap-2">
-                    <span className="w-2 h-2 rounded-full bg-emerald-400"></span>
-                    <span>Open Distribution</span>
-                  </div>
-                  <div className="text-xs text-slate-400 mt-1">Direct Releases &amp; App Stores</div>
-                </div>
-              </div>
-            </div>
-
-            {/* Studio Brand Emblem Card */}
-            <div className="lg:col-span-5 flex justify-center">
-              <div className="relative w-full max-w-[360px] animate-float">
-                <div className="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-tr from-labTerra/25 via-transparent to-labCobalt/25 blur-2xl pointer-events-none"></div>
-
-                <div className="relative lab-card rounded-[2.2rem] p-8 sm:p-10 text-center border-white/10">
-                  <div className="w-40 h-44 mx-auto mb-5 flex items-center justify-center">
-                    <svg viewBox="0 0 120 135" className="w-full h-full drop-shadow-2xl">
-                      <circle cx="67" cy="12" r="4.5" fill="#E05A2B" className="animate-bubble-rise" />
-                      <circle cx="57" cy="20" r="2.3" fill="#E05A2B" opacity="0.9" />
-                      <path
-                        d="M 45,27 L 60,27 L 60,126 L 26,102 C 21,98 20,90 24,84 L 47,51 L 47,34 L 44,34 C 42,34 41,32.5 41,30.5 C 41,28.5 42.5,27 45,27 Z"
-                        fill="#E05A2B"
-                      />
-                      <path
-                        d="M 75,27 L 60,27 L 60,126 L 94,102 C 99,98 100,90 96,84 L 73,51 L 73,34 L 76,34 C 78,34 79,32.5 79,30.5 C 79,28.5 77.5,27 75,27 Z"
-                        fill="#2B6CB0"
-                      />
-                      <polygon points="60,59 82,87 60,100 38,87" fill="#1E2228" />
-                      <ellipse cx="50.5" cy="84" rx="6" ry="4.8" fill="#E05A2B" />
-                      <ellipse cx="69.5" cy="84" rx="6" ry="4.8" fill="#E05A2B" />
-                    </svg>
-                  </div>
-
-                  <div className="text-2xl sm:text-3xl font-black tracking-[0.14em] text-white leading-none">
-                    LADRILLO
-                  </div>
-                  <div className="text-xs sm:text-sm font-bold tracking-[0.34em] text-labTerra uppercase mt-2">
-                    CRAFT LABS
-                  </div>
-
-                  <div className="mt-6 pt-5 border-t border-white/10 flex items-center justify-between text-xs font-mono text-slate-400">
-                    <span>EST. KERALA, IN</span>
-                    <span className="text-labCobaltLight font-semibold">LAB STATUS: ACTIVE</span>
-                  </div>
-                </div>
-              </div>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <SwissButton
+                href="#flagship"
+                variant="primary"
+                hoverLabel="StreamPlayer v2.0.1"
+                onTransition={triggerLoader}
+              >
+                Explore StreamPlayer
+              </SwissButton>
+              <SwissButton
+                href="https://github.com/craftladlabs"
+                external
+                variant="secondary"
+                hoverLabel="Open GitHub"
+                onTransition={triggerLoader}
+              >
+                GitHub Organization
+              </SwissButton>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ==================== 3. FLAGSHIP PRODUCT SPOTLIGHT: STREAMPLAYER ==================== */}
-      <section id="flagship" className="py-20 lg:py-28 relative border-t border-white/10 bg-[#15181D]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
-            <div>
-              <div className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.26em] text-labTerra uppercase mb-2">
-                <span>01 // Flagship Release</span>
+      {/* ==================== 2. SOLID FULL-BLEED WRAPPER (Covers hero completely) ==================== */}
+      <main className="relative z-10 w-full bg-paper">
+        <div className="w-full max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-8 flex flex-col gap-8">
+          {/* ---- TRUST / TOOL STACK BAR ---- */}
+          <section className="bg-surface border border-line px-6 md:px-8 py-7">
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+              <p className="font-mono text-[11px] font-medium leading-[1.2] tracking-label uppercase text-inkMeta shrink-0">
+                Built with native Android &amp; systems tooling
+              </p>
+              <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
+                {STACK_ITEMS.map((item) => (
+                  <span
+                    key={item}
+                    className="font-mono text-[13px] font-medium tracking-[-0.01em] text-ink flex items-center gap-2"
+                  >
+                    <span className="w-1.5 h-1.5 bg-electricCobalt inline-block" />
+                    {item}
+                  </span>
+                ))}
               </div>
-              <h2 className="text-3xl sm:text-4xl font-black text-white">
-                Featured Studio Product: <span className="text-streamRose">StreamPlayer</span>
-              </h2>
             </div>
-            <div className="font-mono text-xs text-slate-400 bg-labSlate px-3.5 py-2 rounded-xl border border-white/10">
-              Package ID: <span className="text-streamRose font-semibold">com.ladrillocraftlabs.streamplayer</span>
-            </div>
-          </div>
+          </section>
 
-          <div className="streamplayer-showcase rounded-[2.25rem] p-6 sm:p-10 lg:p-12 relative overflow-hidden">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-              {/* Left Side */}
-              <div className="lg:col-span-6">
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden shadow-xl shadow-pink-500/25 shrink-0 border border-pink-400/30">
-                    <svg viewBox="0 0 512 512" className="w-full h-full" aria-label="StreamPlayer Pulsar Vortex Logo">
-                      <rect width="512" height="512" rx="120" ry="120" fill="url(#spBaseGlow)" />
-                      <rect width="510" height="510" x="1" y="1" rx="119" ry="119" fill="none" stroke="#FF69B4" strokeOpacity="0.25" strokeWidth="2" />
-                      <g transform="translate(256, 256)">
-                        <path d="M -160,0 A 160,160 0 1,1 0,160 L -12,120 A 120,120 0 1,0 -120,0 Z" fill="url(#spOrbitRose)" opacity="0.9" />
-                        <path d="M 160,0 A 160,160 0 1,1 0,-160 L 12,-120 A 120,120 0 1,0 120,0 Z" fill="url(#spOrbitHotPink)" opacity="0.95" />
-                        <path
-                          d="M -42,-64 C -42,-72 -33,-77 -26,-72 L 78,-10 C 85,-6 85,5 78,9 L -26,71 C -33,76 -42,71 -42,63 Z"
-                          fill="#120710"
-                          stroke="url(#spOrbitHotPink)"
-                          strokeWidth="4"
-                        />
-                        <path d="M -34,-50 L 58,0 L -34,50 Z" fill="url(#spCorePink)" />
-                        <path d="M -34,-50 L 58,0 L -34,0 Z" fill="#FFFFFF" opacity="0.4" />
-                      </g>
-                    </svg>
-                  </div>
-
-                  <div>
-                    <div className="inline-block px-2.5 py-0.5 rounded-md bg-streamPink/20 border border-streamPink/40 text-[10px] font-bold tracking-[0.22em] text-streamRose uppercase mb-1.5">
-                      BINGE ANYTHING &bull; ULTRA HD MEDIA ENGINE
-                    </div>
-                    <h3 className="text-2xl sm:text-3xl font-black text-white tracking-wide">
-                      STREAMPLAYER
-                    </h3>
-                    <p className="text-xs font-mono text-pink-200/75 mt-0.5">
-                      Release v1.0.1 &bull; Android 8.0+ (API 26+)
-                    </p>
-                  </div>
+          {/* ---- APPROACH — BALANCED 3-CARD GRID (01, 02, 03 all always visible) ---- */}
+          <section
+            id="approach"
+            className="bg-surface border border-line px-6 md:px-8 py-20 md:py-28 scroll-mt-16"
+          >
+            <Reveal>
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start mb-14 md:mb-16">
+                <div className="lg:col-span-3">
+                  <p className="font-mono text-[11px] font-medium leading-[1.2] tracking-label uppercase text-electricCobalt">
+                    Why CLL
+                  </p>
                 </div>
-
-                <p className="text-sm sm:text-base text-slate-200/85 leading-relaxed mb-6">
-                  Our flagship Android media engine built from the ground up with <strong className="text-white">AndroidX Media3 (ExoPlayer)</strong> and custom-compiled <strong className="text-streamRose">C++ NDK FFmpeg decoders</strong>. StreamPlayer unifies local 4K HDR playback, Live TV (IPTV M3U) streaming, and on-demand movie/anime HLS streams into one fast, ad-free client.
-                </p>
-
-                <div className="flex flex-wrap gap-2 mb-8">
-                  <span className="px-3 py-1 rounded-lg bg-pink-500/15 border border-pink-500/30 text-xs font-mono text-streamRose">
-                    libffmpeg.so (EAC3 / DTS / TrueHD)
-                  </span>
-                  <span className="px-3 py-1 rounded-lg bg-white/5 border border-white/10 text-xs font-mono text-slate-200">
-                    HLS (.m3u8) &amp; MKV
-                  </span>
-                  <span className="px-3 py-1 rounded-lg bg-white/5 border border-white/10 text-xs font-mono text-slate-200">
-                    MX-Style Gestures
-                  </span>
-                  <span className="px-3 py-1 rounded-lg bg-white/5 border border-white/10 text-xs font-mono text-slate-200">
-                    ASS/SSA Subtitles
-                  </span>
-                </div>
-
-                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
-                  <a
-                    href="https://github.com/Ladrillo-Craft-Labs/StreamPlayer/releases/tag/v1.0.1"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-stream-pink px-6 py-4 rounded-2xl text-sm font-bold text-white flex items-center justify-center gap-2.5"
-                  >
-                    <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2.4" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                    </svg>
-                    <span>Download v1.0.1 Release</span>
-                  </a>
-
-                  <a
-                    href="#privacy"
-                    className="px-6 py-4 rounded-2xl text-sm font-semibold text-pink-100 bg-white/5 hover:bg-pink-500/15 border border-pink-400/25 text-center transition"
-                  >
-                    App Privacy Policy
-                  </a>
+                <div className="lg:col-span-9">
+                  <h2 className="font-heading text-[clamp(2.1rem,4.6vw,4rem)] font-bold leading-[1.02] tracking-heading text-ink max-w-[19ch]">
+                    Software should feel instantaneous before the first frame plays.
+                  </h2>
                 </div>
               </div>
+            </Reveal>
 
-              {/* Right Side: Interactive Architecture & Feature Tabs */}
-              <div className="lg:col-span-6">
-                <div className="rounded-3xl bg-[#11080E]/90 border border-pink-500/25 p-5 sm:p-7">
-                  <div className="flex items-center justify-between mb-4">
-                    <span className="text-xs font-mono uppercase tracking-wider text-pink-300/80">Interactive Engine Inspector</span>
-                    <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-[10px] font-mono text-emerald-300">
-                      v1.0.1 LIVE
+            {/* Balanced 3-Column Grid: 01, 02, 03 */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+              {APPROACH_PILLARS.map((pillar, idx) => (
+                <article
+                  key={pillar.index}
+                  className={`pillar-card-${idx + 1} p-6 md:p-7 min-h-[300px] flex flex-col justify-between transition-transform duration-300 ease-swiss hover:-translate-y-1`}
+                >
+                  <div className="flex items-start justify-between gap-4 mb-10">
+                    <span className="font-heading text-[56px] md:text-[72px] font-bold leading-none tracking-index uppercase">
+                      {pillar.index}
+                    </span>
+                    <span className="text-[18px] leading-none pt-2 opacity-80" aria-hidden="true">
+                      ↗
                     </span>
                   </div>
 
-                  {/* Interactive Tabs */}
-                  <div className="grid grid-cols-3 gap-1.5 p-1 rounded-2xl bg-black/50 border border-pink-500/15 mb-5 text-xs font-bold">
-                    {[
-                      { key: 'ffmpeg', label: 'Media3 + FFmpeg' },
-                      { key: 'iptv', label: 'Live TV (IPTV)' },
-                      { key: 'gestures', label: 'MX Gestures' },
-                    ].map(({ key, label }) => (
-                      <button
-                        key={key}
-                        onClick={() => setActiveStreamTab(key)}
-                        className={
-                          activeStreamTab === key
-                            ? 'py-2.5 px-2 rounded-xl bg-streamPink text-white shadow transition cursor-pointer'
-                            : 'py-2.5 px-2 rounded-xl text-pink-200/75 hover:text-white transition cursor-pointer'
-                        }
+                  <div>
+                    <h3 className="font-heading text-[24px] md:text-[26px] font-bold leading-[1.12] tracking-[-0.025em] mb-3">
+                      {pillar.title}
+                    </h3>
+                    <p className="pillar-body text-[15px] leading-[1.55] mb-5">
+                      {pillar.body}
+                    </p>
+                    <div className="pillar-meta pt-4 font-mono text-[11px] uppercase tracking-[0.06em]">
+                      {pillar.meta}
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+
+            {/* Uploaded Image 1 + Transparent CLL Brand Tile */}
+            <Reveal delay={100} className="mt-10 md:mt-14 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+              <div className="lg:col-span-7 overflow-hidden bg-surfaceAlt border border-line">
+                <img
+                  src={APPROACH_IMAGE}
+                  alt="Native Android. Zero Bloat. — craftladlabs engineering setup"
+                  loading="lazy"
+                  className="w-full h-full aspect-[16/9] object-cover block"
+                />
+              </div>
+              <div className="lg:col-span-5 bg-surfaceAlt border border-line p-6 md:p-8 flex flex-col justify-between gap-8">
+                <div className="flex flex-col items-start gap-4">
+                  <CllLogoMark className="w-[210px] sm:w-[240px] h-auto" />
+                  <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                    <span className="font-brand text-[20px] text-ink">craftladlabs</span>
+                    <span className="font-mono text-[11px] font-medium tracking-[0.14em] uppercase text-inkMeta">
+                      · est. kerala, in
+                    </span>
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-3 gap-4 pt-5 border-t border-line">
+                  <div>
+                    <div className="font-heading text-[15px] font-bold text-ink">Native</div>
+                    <div className="font-mono text-[11px] text-inkMeta mt-1">C++ &amp; Kotlin</div>
+                  </div>
+                  <div>
+                    <div className="font-heading text-[15px] font-bold text-ink">Private</div>
+                    <div className="font-mono text-[11px] text-inkMeta mt-1">On-Device</div>
+                  </div>
+                  <div>
+                    <div className="font-heading text-[15px] font-bold text-ink">Open</div>
+                    <div className="font-mono text-[11px] text-inkMeta mt-1">Direct APK</div>
+                  </div>
+                </div>
+              </div>
+            </Reveal>
+          </section>
+
+          {/* ---- FLAGSHIP EXHIBITION — STREAMPLAYER ---- */}
+          <section
+            id="flagship"
+            className="bg-inkPure text-white px-6 md:px-8 py-20 md:py-28 scroll-mt-16"
+          >
+            <Reveal>
+              <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+                <div>
+                  <p className="font-mono text-[11px] font-medium leading-[1.2] tracking-label uppercase text-[#B8FF2C] mb-4">
+                    01 // Flagship Release
+                  </p>
+                  <h2 className="font-heading text-[clamp(2.2rem,4.8vw,4.2rem)] font-bold leading-[1.02] tracking-heading max-w-[16ch]">
+                    Designed for playback. Built without bloat.
+                  </h2>
+                  <p className="mt-5 text-[16px] md:text-[18px] leading-[1.52] text-white/75 max-w-[58ch]">
+                    StreamPlayer unifies local 4K HDR playback, Live TV (IPTV M3U) streaming, and on-demand HLS streams
+                    into one fast, ad-free Android client.
+                  </p>
+                </div>
+
+                <div className="border border-white/25 px-4 py-3 font-mono text-[12px] text-white/85 shrink-0">
+                  <span className="text-white/50 uppercase mr-2">Package</span>
+                  <span className="text-[#FF2A85]">com.craftladlabs.streamplayer</span>
+                </div>
+              </div>
+            </Reveal>
+
+            <div className="border-t border-white/30 mb-12" />
+
+            {/* 2-Column Exhibition Grid */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+              {/* Left Exhibition Plate: Official StreamPlayer SVG Logo */}
+              <Reveal className="lg:col-span-6 flex">
+                <article className="bg-surface text-ink flex flex-col w-full border border-line">
+                  <div
+                    className="relative overflow-hidden px-8 py-12 min-h-[240px] flex flex-col items-center justify-center gap-5 border-b border-line"
+                    style={{ backgroundColor: 'var(--color-plate-bg)' }}
+                  >
+                    <img
+                      src={STREAMPLAYER_LOGO}
+                      alt="StreamPlayer"
+                      className="w-36 h-36 sm:w-40 sm:h-40 object-contain select-none"
+                    />
+                    <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#B8FF2C]">
+                      v2.0.1 · API 26+
+                    </span>
+                  </div>
+
+                  <div className="p-7 md:p-8 flex-1 flex flex-col justify-between gap-8">
+                    <div>
+                      <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <h3 className="font-heading text-[28px] font-bold leading-[1.1] tracking-[-0.025em] text-ink">
+                          StreamPlayer
+                        </h3>
+                        <span className="font-mono text-[11px] font-medium tracking-label uppercase text-hotMagenta">
+                          Ultra HD Media Engine
+                        </span>
+                      </div>
+                      <p className="text-[15px] leading-[1.58] text-inkBody mb-6">
+                        Our flagship Android media engine built from the ground up with{' '}
+                        <strong className="font-semibold text-ink">AndroidX Media3 (ExoPlayer)</strong> and custom-compiled{' '}
+                        <strong className="font-semibold text-ink">C++ NDK FFmpeg decoders</strong>. Engineered for
+                        instantaneous decoding with zero ads and zero tracking.
+                      </p>
+
+                      <div className="pt-4 border-t border-line font-mono text-[11px] uppercase tracking-[0.08em] text-inkMeta">
+                        libffmpeg.so · HLS (.m3u8) · MKV · MX Gestures · ASS/SSA
+                      </div>
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-3">
+                      <SwissButton
+                        href="https://shorturl.at/KRSsh"
+                        external
+                        variant="accent"
+                        hoverLabel="Get APK v2.0.1"
+                        onTransition={triggerLoader}
                       >
-                        {label}
-                      </button>
+                        Download v2.0.1 Release
+                      </SwissButton>
+                      <SwissButton
+                        href="#privacy"
+                        variant="secondary"
+                        hoverLabel="Read Policy"
+                        onTransition={triggerLoader}
+                      >
+                        App Privacy Policy
+                      </SwissButton>
+                    </div>
+                  </div>
+                </article>
+              </Reveal>
+
+              {/* Right Exhibition Plate: Interactive Engine Inspector */}
+              <Reveal delay={90} className="lg:col-span-6 flex">
+                <article className="bg-surface text-ink p-7 md:p-8 w-full flex flex-col justify-between border border-line">
+                  <div>
+                    <div className="flex items-center justify-between gap-4 pb-5 border-b border-line">
+                      <span className="font-mono text-[11px] font-medium tracking-label uppercase text-inkMeta">
+                        Interactive Engine Inspector
+                      </span>
+                      <span className="font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-electricCobalt flex items-center gap-2">
+                        <span className="w-2 h-2 bg-cyberLime border border-electricCobalt inline-block" />
+                        v2.0.1 Live
+                      </span>
+                    </div>
+
+                    {/* Sharp Tab Bar */}
+                    <div className="grid grid-cols-3 border-b border-line">
+                      {Object.entries(STREAMPLAYER_TABS).map(([key, tab]) => {
+                        const active = activeStreamTab === key;
+                        return (
+                          <button
+                            key={key}
+                            type="button"
+                            onClick={() => {
+                              if (activeStreamTab !== key) {
+                                triggerLoader(() => setActiveStreamTab(key));
+                              }
+                            }}
+                            className={`py-4 px-2 font-mono text-[11px] font-medium uppercase tracking-[0.06em] transition-colors cursor-pointer ${
+                              active
+                                ? 'bg-electricCobalt text-white'
+                                : 'bg-surface text-inkBody hover:bg-cyberLime hover:text-onPrimary'
+                            }`}
+                          >
+                            {tab.label}
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    {/* Active Spec View */}
+                    <div className="pt-7">
+                      <p className="font-mono text-[11px] font-medium uppercase tracking-[0.12em] text-hotMagenta mb-2.5">
+                        {currentTab.badge}
+                      </p>
+                      <h3 className="font-heading text-[26px] md:text-[30px] font-bold leading-[1.12] tracking-[-0.025em] text-ink mb-3">
+                        {currentTab.title}
+                      </h3>
+                      <p className="text-[15px] leading-[1.58] text-inkBody mb-7">
+                        {currentTab.description}
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Spec Rows */}
+                  <div className="border-t border-line divide-y divide-line">
+                    {currentTab.specs.map((spec) => (
+                      <div
+                        key={spec.label}
+                        className="py-4 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1.5"
+                      >
+                        <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-inkMeta shrink-0">
+                          {spec.label}
+                        </span>
+                        <span className="text-[14px] font-medium text-ink sm:text-right">
+                          {spec.value}
+                        </span>
+                      </div>
                     ))}
                   </div>
+                </article>
+              </Reveal>
+            </div>
+          </section>
 
-                  {/* Tab Content */}
-                  <div className="min-h-[250px] flex flex-col justify-between">
+          {/* ---- ARCHITECTURE SEQUENCE ---- */}
+          <section
+            id="architecture"
+            className="bg-surface border border-line px-6 md:px-8 py-20 md:py-28 scroll-mt-16"
+          >
+            <Reveal>
+              <div className="max-w-[780px] mb-12 md:mb-16">
+                <p className="font-mono text-[11px] font-medium leading-[1.2] tracking-label uppercase text-electricCobalt mb-4">
+                  Studio Architecture
+                </p>
+                <h2 className="font-heading text-[clamp(2.1rem,4.4vw,3.9rem)] font-bold leading-[1.03] tracking-heading text-ink">
+                  Fast enough to feel native. Minimal enough to stay private.
+                </h2>
+                <p className="mt-5 text-[16px] md:text-[18px] leading-[1.52] text-inkBody">
+                  A four-layer engineering model designed around predictable performance, zero external trackers, and
+                  dependable Android playback.
+                </p>
+              </div>
+            </Reveal>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {/* Uploaded Image 2 */}
+              <Reveal className="overflow-hidden bg-surfaceAlt border border-line">
+                <img
+                  src={PROCESS_IMAGE}
+                  alt="Ship What Matters — Kotlin, C++ NDK, Media3 bench"
+                  loading="lazy"
+                  className="w-full h-full min-h-[260px] object-cover block"
+                />
+              </Reveal>
+
+              {ARCHITECTURE_STEPS.map((step, idx) => (
+                <Reveal key={step.index} delay={idx * 70}>
+                  <article className="h-full border border-line bg-surfaceAlt p-6 md:p-7 flex flex-col justify-between gap-8 transition-colors duration-300 hover:border-electricCobalt">
                     <div>
-                      <span className="inline-block px-2.5 py-0.5 rounded-md bg-pink-500/15 border border-pink-500/30 text-[10px] font-mono font-bold text-streamRose mb-2.5">
-                        {currentTab.badge}
-                      </span>
-                      <h4 className="text-lg sm:text-xl font-bold text-white mb-2">{currentTab.title}</h4>
-                      <p className="text-xs sm:text-sm text-pink-100/75 leading-relaxed mb-5">{currentTab.description}</p>
+                      <div className="flex items-start justify-between gap-4 mb-6">
+                        <span className="font-heading text-[52px] md:text-[64px] font-bold leading-none tracking-index text-electricCobalt">
+                          {step.index}
+                        </span>
+                        <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-inkMeta pt-2">
+                          {step.timing}
+                        </span>
+                      </div>
+                      <h3 className="font-heading text-[22px] font-bold leading-[1.18] tracking-[-0.02em] text-ink mb-2.5">
+                        {step.title}
+                      </h3>
+                      <p className="text-[14px] md:text-[15px] leading-[1.55] text-inkBody">
+                        {step.description}
+                      </p>
                     </div>
-                    <div className="space-y-2.5">
-                      {currentTab.specs.map((spec) => (
-                        <div
-                          key={spec.label}
-                          className="p-3 rounded-xl bg-white/[0.04] border border-pink-500/15 flex flex-col sm:flex-row sm:items-center justify-between gap-1"
-                        >
-                          <span className="text-xs font-mono text-pink-300/80">{spec.label}</span>
-                          <span className="text-xs font-semibold text-white">{spec.value}</span>
-                        </div>
-                      ))}
+
+                    <div className="pt-4 border-t border-line font-mono text-[11px] uppercase tracking-[0.06em] text-inkMeta">
+                      {step.outputs}
                     </div>
+                  </article>
+                </Reveal>
+              ))}
+
+              <Reveal delay={280}>
+                <article className="accent-tile h-full p-6 md:p-7 flex flex-col justify-between gap-8">
+                  <div>
+                    <span className="accent-tile-label font-mono text-[11px] font-medium tracking-label uppercase">
+                      Distribution
+                    </span>
+                    <h3 className="font-heading text-[28px] font-bold leading-[1.12] tracking-[-0.025em] mt-4">
+                      Android 8.0+ (API 26+)
+                    </h3>
+                    <p className="text-[14px] md:text-[15px] leading-[1.55] opacity-85 mt-3">
+                      Direct release builds and open organization updates maintained from Thiruvananthapuram, Kerala.
+                    </p>
+                  </div>
+                  <div className="flex flex-wrap gap-3">
+                    <SwissButton
+                      href="https://shorturl.at/KRSsh"
+                      external
+                      variant="dark"
+                      hoverLabel="Download APK"
+                      onTransition={triggerLoader}
+                    >
+                      StreamPlayer v2.0.1
+                    </SwissButton>
+                  </div>
+                </article>
+              </Reveal>
+            </div>
+          </section>
+
+          {/* ---- PRIVACY POLICY ACCORDION ---- */}
+          <section
+            id="privacy"
+            className="text-white px-6 md:px-8 py-20 md:py-28 scroll-mt-16 border border-line"
+            style={{ backgroundColor: 'var(--color-privacy-bg)' }}
+          >
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+              <Reveal className="lg:col-span-4 flex flex-col justify-between gap-10">
+                <div>
+                  <p className="font-mono text-[11px] font-medium leading-[1.2] tracking-label uppercase text-[#B8FF2C] mb-4">
+                    Store Compliance &amp; Governance
+                  </p>
+                  <h2 className="font-heading text-[clamp(2.2rem,4vw,3.6rem)] font-bold leading-[1.02] tracking-heading text-white">
+                    Privacy Policy
+                  </h2>
+                  <p className="mt-4 text-[15px] leading-[1.55] text-white/75">
+                    craftladlabs · StreamPlayer (
+                    <code className="font-mono text-[12px] text-[#B8FF2C]">com.craftladlabs.streamplayer</code>)
+                  </p>
+                  <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.08em] text-white/55">
+                    Effective: November 18, 2026
+                  </p>
+
+                  <div className="mt-7 flex flex-wrap gap-3">
+                    <SwissButton
+                      onClick={handleCopyPolicyUrl}
+                      variant="primary"
+                      hoverLabel={copiedPolicy ? 'Copied!' : 'Copy #privacy'}
+                      onTransition={triggerLoader}
+                    >
+                      {copiedPolicy ? 'Copied #privacy URL' : 'Copy Store Privacy URL'}
+                    </SwissButton>
                   </div>
                 </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      {/* ==================== 4. STUDIO CRAFT & ENGINEERING PILLARS ==================== */}
-      <section id="engineering" className="py-20 lg:py-28 relative lab-grid border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-xs font-bold tracking-[0.28em] text-labCobaltLight uppercase">Studio Philosophy</span>
-            <h2 className="text-3xl sm:text-4xl font-black text-white mt-2 mb-4">
-              How We Build at <span className="duotone-text">Ladrillo Craft Labs</span>
-            </h2>
-            <p className="text-slate-300/80 text-sm sm:text-base">
-              Every application engineered in our lab adheres to strict performance, privacy, and architectural standards.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-7">
-            {/* Pillar 1 */}
-            <div className="lab-card rounded-3xl p-8 relative overflow-hidden">
-              <div className="w-12 h-12 rounded-2xl bg-labTerra/15 border border-labTerra/35 flex items-center justify-center text-labTerra mb-6">
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                </svg>
-              </div>
-              <h3 className="text-xl font-bold text-white mb-3">Native Performance</h3>
-              <p className="text-sm text-slate-300/80 leading-relaxed mb-5">
-                We bypass bloated cross-platform wrappers in favor of <strong className="text-white">Kotlin, Jetpack components, and C/C++ NDK libraries</strong>. Direct hardware acceleration ensures cold starts in milliseconds and smooth 60fps UI responsiveness even on mid-range hardware.
-              </p>
-              <div className="pt-4 border-t border-white/10 text-xs font-mono text-labTerraLight">
-                Kotlin &bull; C++ NDK &bull; AndroidX Media3
-              </div>
-            </div>
-
-            {/* Pillar 2 */}
-            <div className="lab-card rounded-3xl p-8 relative overflow-hidden">
-              <div className="w-12 h-12 rounded-2xl bg-labCobalt/20 border border-labCobalt/40 flex items-center justify-center text-labCobaltLight mb-6">
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                </svg>
-              </div>
-              <h3 className="text-xl font-bold text-white mb-3">Privacy-First by Default</h3>
-              <p className="text-sm text-slate-300/80 leading-relaxed mb-5">
-                Our software operates strictly on a <strong className="text-white">local-first data model</strong>. No mandatory account sign-ups, no third-party ad networks, and zero behavioral analytics SDKs. User media libraries, playback preferences, and playlists never leave the device.
-              </p>
-              <div className="pt-4 border-t border-white/10 text-xs font-mono text-labCobaltLight">
-                Zero Telemetry &bull; Local Storage Only
-              </div>
-            </div>
-
-            {/* Pillar 3 */}
-            <div className="lab-card rounded-3xl p-8 relative overflow-hidden">
-              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-labTerra/20 to-labCobalt/20 border border-white/15 flex items-center justify-center text-white mb-6">
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
-                </svg>
-              </div>
-              <h3 className="text-xl font-bold text-white mb-3">Clean Product Design</h3>
-              <p className="text-sm text-slate-300/80 leading-relaxed mb-5">
-                Inspired by industrial precision and tactile interfaces, every screen is designed for <strong className="text-white">ergonomic clarity</strong>. OLED-friendly dark themes, intuitive gesture controls, and structured visual hierarchy keep the focus on the user's content.
-              </p>
-              <div className="pt-4 border-t border-white/10 text-xs font-mono text-slate-300">
-                OLED Dark UI &bull; Tactile Ergonomics
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ==================== 5. APP-STORE-COMPLIANT PRIVACY POLICY ==================== */}
-      <section id="privacy" className="py-20 lg:py-28 relative bg-[#15181D] border-t border-white/10">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-            <div>
-              <span className="text-xs font-bold tracking-[0.26em] text-labTerra uppercase">Store Compliance &amp; Governance</span>
-              <h2 className="text-3xl sm:text-4xl font-black text-white mt-2">
-                Privacy Policy
-              </h2>
-              <p className="text-xs sm:text-sm font-mono text-slate-400 mt-1.5">
-                Ladrillo Craft Labs &bull; StreamPlayer (<span className="text-labCobaltLight">com.ladrillocraftlabs.streamplayer</span>)
-              </p>
-            </div>
-
-            <button
-              onClick={handleCopyPolicyUrl}
-              className="shrink-0 px-4 py-2.5 rounded-xl bg-labSurface hover:bg-labTerra/20 border border-labTerra/40 text-xs font-bold text-labTerraLight transition flex items-center justify-center gap-2 cursor-pointer"
-            >
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24">
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"
-                />
-              </svg>
-              <span>{copiedPolicy ? 'Copied #privacy URL!' : 'Copy Store Privacy URL'}</span>
-            </button>
-          </div>
-
-          <div className="lab-card rounded-3xl p-6 sm:p-10 space-y-6 text-sm sm:text-base text-slate-300/85 leading-relaxed">
-            <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-white/10 text-xs font-mono text-slate-400">
-              <span>
-                Effective Date: <strong className="text-white">November 18, 2026</strong>
-              </span>
-              <span>
-                Studio Location: <strong className="text-white">Thiruvananthapuram, Kerala, India</strong>
-              </span>
-            </div>
-
-            <div>
-              <h3 className="text-base sm:text-lg font-bold text-white mb-2">1. Overview</h3>
-              <p>
-                Ladrillo Craft Labs ("we," "our," or "us") develops and publishes <strong className="text-white">StreamPlayer</strong> (
-                <code className="text-labTerraLight font-mono text-xs">com.ladrillocraftlabs.streamplayer</code>) as a free, lightweight media player application. We respect user privacy and engineer our applications to operate without collecting personal user data.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-base sm:text-lg font-bold text-white mb-2">2. No Personal Data Collection</h3>
-              <p>
-                <strong className="text-white">
-                  Ladrillo Craft Labs does not collect, store, sell, or transmit any personally identifiable information (PII).
-                </strong>{' '}
-                StreamPlayer requires no user account, registration, email address, or phone number, and contains zero third-party advertising networks or behavioral tracking SDKs.
-              </p>
-            </div>
-
-            {privacyExpanded && (
-              <div className="space-y-6">
-                <div>
-                  <h3 className="text-base sm:text-lg font-bold text-white mb-2">3. Android Permissions &amp; On-Device Usage</h3>
-                  <ul className="list-disc pl-5 space-y-2 text-slate-300/80">
-                    <li>
-                      <strong className="text-white">
-                        Media &amp; Storage Access (<code className="font-mono text-xs text-labCobaltLight">READ_MEDIA_VIDEO</code>,{' '}
-                        <code className="font-mono text-xs text-labCobaltLight">READ_EXTERNAL_STORAGE</code>):
-                      </strong>{' '}
-                      Used strictly on-device to scan, index, and play video and audio files stored locally on your Android device. Your local media files are never uploaded externally.
-                    </li>
-                    <li>
-                      <strong className="text-white">
-                        Internet &amp; Network State (<code className="font-mono text-xs text-labCobaltLight">INTERNET</code>,{' '}
-                        <code className="font-mono text-xs text-labCobaltLight">ACCESS_NETWORK_STATE</code>):
-                      </strong>{' '}
-                      Used exclusively to play user-provided network stream URLs, IPTV playlists (M3U), and fetch public media artwork/metadata from open HTTPS metadata catalogs.
-                    </li>
-                    <li>
-                      <strong className="text-white">Wake Lock &amp; Picture-in-Picture / Audio Focus:</strong> Used to keep the screen awake during active playback and support floating-window or background audio playback.
-                    </li>
-                  </ul>
-                </div>
-
-                <div>
-                  <h3 className="text-base sm:text-lg font-bold text-white mb-2">4. External Streams &amp; Local Data Storage</h3>
-                  <p className="mb-2">
-                    StreamPlayer acts as a standalone client player. Any IPTV playlists, direct video URLs, or third-party add-on endpoints you open connect directly from your device to those external servers. Ladrillo Craft Labs does not host, control, or log the streams you access.
-                  </p>
-                  <p>
-                    All playback settings, subtitle preferences, and saved stream URLs are stored locally on your Android device and are permanently removed if you clear app data or uninstall the application. StreamPlayer does not knowingly collect data from children under 13.
-                  </p>
-                </div>
-              </div>
-            )}
-
-            <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <div className="text-xs sm:text-sm text-slate-300">
-                <strong className="text-white">Privacy Contact:</strong> Sidharth M N &bull; Ladrillo Craft Labs &bull;{' '}
-                <a
-                  href="https://sidharthmn.netlify.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-labTerraLight hover:underline"
+                <div
+                  className="hidden lg:block select-none font-heading text-[180px] xl:text-[230px] font-bold leading-[0.8] tracking-[-0.06em] text-electricCobalt opacity-60 pt-8"
+                  aria-hidden="true"
                 >
-                  sidharthmn.netlify.app
-                </a>
-              </div>
-              <button
-                onClick={() => setPrivacyExpanded((prev) => !prev)}
-                className="self-start sm:self-auto text-xs font-mono font-semibold text-labCobaltLight hover:underline cursor-pointer"
-              >
-                {privacyExpanded ? 'Collapse Details ↑' : 'Expand Full Policy ↓'}
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
+                  04
+                </div>
+              </Reveal>
 
-      {/* ==================== 6. STUDIO CONTACT & FOOTER ==================== */}
-      <footer id="contact" className="py-16 bg-labCharcoal border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
-            {/* Brand Column */}
-            <div className="md:col-span-5">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-xl bg-labSurface border border-white/10 p-1.5 flex items-center justify-center">
-                  <svg viewBox="0 0 120 130" className="w-full h-full">
-                    <circle cx="66" cy="11" r="4.2" fill="#E05A2B" />
-                    <circle cx="57" cy="18" r="2.2" fill="#E05A2B" />
-                    <path
-                      d="M 46,24 L 60,24 L 60,118 L 28,96 C 23,92 22,85 26,79 L 48,47 L 48,31 L 45,31 C 43,31 42,29.5 42,27.5 C 42,25.5 43.5,24 46,24 Z"
-                      fill="#E05A2B"
-                    />
-                    <path
-                      d="M 74,24 L 60,24 L 60,118 L 92,96 C 97,92 98,85 94,79 L 72,47 L 72,31 L 75,31 C 77,31 78,29.5 78,27.5 C 78,25.5 76.5,24 74,24 Z"
-                      fill="#2B6CB0"
-                    />
-                    <polygon points="60,55 81,82 60,94 39,82" fill="#181B20" />
-                    <ellipse cx="51" cy="79" rx="5.5" ry="4.5" fill="#E05A2B" />
-                    <ellipse cx="69" cy="79" rx="5.5" ry="4.5" fill="#E05A2B" />
-                  </svg>
+              <Reveal delay={80} className="lg:col-span-8">
+                <div className="bg-surface text-ink px-5 sm:px-7 py-2 divide-y divide-line">
+                  {PRIVACY_SECTIONS.map((item) => {
+                    const isOpen = openPrivacy.has(item.id);
+                    return (
+                      <div key={item.id}>
+                        <button
+                          type="button"
+                          onClick={() => togglePrivacyItem(item.id)}
+                          aria-expanded={isOpen}
+                          className="w-full py-6 flex items-center justify-between gap-6 text-left cursor-pointer group"
+                        >
+                          <span className="font-heading text-[18px] sm:text-[20px] font-bold leading-[1.25] tracking-[-0.015em] text-ink group-hover:text-electricCobalt transition-colors">
+                            {item.title}
+                          </span>
+                          <span
+                            className="font-mono text-[22px] font-medium leading-none text-electricCobalt shrink-0 transition-transform duration-300 ease-swiss"
+                            style={{ transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)' }}
+                            aria-hidden="true"
+                          >
+                            +
+                          </span>
+                        </button>
+                        <div className="accordion-panel" data-open={isOpen ? 'true' : 'false'}>
+                          <div className="accordion-inner">
+                            <div className="pb-6 pr-2 sm:pr-8 text-[15px] leading-[1.62] text-inkBody">
+                              {item.content}
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
                 </div>
-                <div>
-                  <div className="font-extrabold tracking-[0.14em] text-white leading-none">LADRILLO</div>
-                  <div className="text-[10px] font-bold tracking-[0.26em] text-labTerra uppercase mt-1">CRAFT LABS</div>
+
+                <div className="mt-5 flex flex-wrap items-center justify-between gap-4 text-[13px] text-white/75">
+                  <span>
+                    Privacy Contact: <strong className="font-medium text-white">Sidharth M N</strong> · craftladlabs ·{' '}
+                    <a
+                      href="https://sidharthmn.netlify.app/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline decoration-[#B8FF2C] underline-offset-4 hover:text-[#B8FF2C] transition-colors"
+                    >
+                      sidharthmn.netlify.app
+                    </a>
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setOpenPrivacy((prev) =>
+                        prev.size === PRIVACY_SECTIONS.length
+                          ? new Set()
+                          : new Set(PRIVACY_SECTIONS.map((s) => s.id))
+                      )
+                    }
+                    className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#B8FF2C] hover:text-white underline underline-offset-4 cursor-pointer"
+                  >
+                    {openPrivacy.size === PRIVACY_SECTIONS.length ? 'Collapse All' : 'Expand All'}
+                  </button>
                 </div>
-              </div>
-              <p className="text-sm text-slate-400 leading-relaxed max-w-sm mb-4">
-                Independent software engineering and mobile product studio crafting high-performance native Android applications.
-              </p>
-              <div className="inline-flex items-center gap-2 text-xs font-mono text-slate-300 bg-labSlate px-3 py-1.5 rounded-lg border border-white/5">
-                <svg className="w-3.5 h-3.5 text-labTerra" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24">
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+              </Reveal>
+            </div>
+          </section>
+
+          {/* ---- CONTACT & INQUIRY BRIEF ---- */}
+          <section
+            id="contact"
+            className="bg-surface border border-line px-6 md:px-8 py-20 md:py-28 scroll-mt-16"
+          >
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+              <Reveal className="lg:col-span-5 flex flex-col gap-7">
+                <div className="w-full max-w-[380px] overflow-hidden bg-ink">
+                  <img
+                    src={CONTACT_IMAGE}
+                    alt="Minimalist atmospheric studio lighting"
+                    loading="lazy"
+                    className="w-full aspect-[4/3] object-cover block"
                   />
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
-                <span>Thiruvananthapuram, Kerala, India</span>
-              </div>
-            </div>
+                </div>
 
-            {/* Products Column */}
-            <div className="md:col-span-3">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-white mb-4">Products</h4>
-              <ul className="space-y-2.5 text-sm text-slate-400">
-                <li>
-                  <a href="#flagship" className="hover:text-streamRose transition-colors flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-streamPink"></span>
-                    <span>StreamPlayer for Android</span>
-                  </a>
-                </li>
-                <li>
+                <div>
+                  <p className="font-mono text-[11px] font-medium leading-[1.2] tracking-label uppercase text-hotMagenta mb-3">
+                    Contact Studio
+                  </p>
+                  <h2 className="font-heading text-[clamp(2.1rem,4vw,3.4rem)] font-bold leading-[1.02] tracking-heading text-ink max-w-[12ch]">
+                    Reach the lab directly.
+                  </h2>
+                  <p className="mt-4 text-[15px] leading-[1.58] text-inkBody max-w-[42ch]">
+                    Share bug reports, StreamPlayer codec feedback, or collaboration notes. Based in
+                    Thiruvananthapuram, Kerala, India.
+                  </p>
+                </div>
+
+                <div className="border-t border-line text-[14px]">
                   <a
-                    href="https://github.com/Ladrillo-Craft-Labs/StreamPlayer/releases/tag/v1.0.1"
+                    href="https://github.com/craftladlabs"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-white transition-colors"
+                    className="flex items-center justify-between py-3 border-b border-line text-ink hover:text-electricCobalt transition-colors"
                   >
-                    StreamPlayer v1.0.1 Release
+                    <span>GitHub Organization</span>
+                    <span className="font-mono text-[12px] text-inkMeta">craftladlabs ↗</span>
                   </a>
-                </li>
-                <li>
-                  <a href="#privacy" className="hover:text-white transition-colors">
-                    App Privacy Policy
-                  </a>
-                </li>
-              </ul>
-            </div>
-
-            {/* Studio & Founder Links */}
-            <div className="md:col-span-4">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-white mb-4">Studio &amp; Founder</h4>
-              <ul className="space-y-2.5 text-sm text-slate-400">
-                <li>
-                  <a
-                    href="https://github.com/Ladrillo-Craft-Labs"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:text-labCobaltLight transition-colors flex items-center gap-2"
-                  >
-                    <span>GitHub: github.com/Ladrillo-Craft-Labs</span>
-                  </a>
-                </li>
-                <li>
                   <a
                     href="https://sidharthmn.netlify.app/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-labTerraLight transition-colors flex items-center gap-2"
+                    className="flex items-center justify-between py-3 border-b border-line text-ink hover:text-electricCobalt transition-colors"
                   >
-                    <span>Lead Engineer: Sidharth M N</span>
+                    <span>Lead Engineer</span>
+                    <span className="font-mono text-[12px] text-inkMeta">Sidharth M N ↗</span>
                   </a>
-                </li>
-                <li>
                   <a
                     href="https://linktr.ee/sidxoid"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-white transition-colors flex items-center gap-2"
+                    className="flex items-center justify-between py-3 border-b border-line text-ink hover:text-electricCobalt transition-colors"
                   >
-                    <span>Social &amp; Channels: linktr.ee/sidxoid</span>
+                    <span>Social &amp; Channels</span>
+                    <span className="font-mono text-[12px] text-inkMeta">linktr.ee/sidxoid ↗</span>
                   </a>
-                </li>
-              </ul>
-            </div>
-          </div>
+                </div>
+              </Reveal>
 
-          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-            <p>&copy; 2026 Ladrillo Craft Labs. All rights reserved.</p>
-            <p className="font-mono">com.ladrillocraftlabs.streamplayer &bull; Engineered in Kerala</p>
-          </div>
+              <Reveal delay={80} className="lg:col-span-7">
+                <form
+                  onSubmit={handleSubmitBrief}
+                  className="bg-surfaceAlt border border-line p-6 sm:p-8 flex flex-col gap-6"
+                >
+                  {/* Honeypot spam protection for Web3Forms */}
+                  <input
+                    type="checkbox"
+                    name="botcheck"
+                    checked={brief.botcheck}
+                    onChange={(e) => setBrief((prev) => ({ ...prev, botcheck: e.target.checked }))}
+                    className="hidden"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    aria-hidden="true"
+                  />
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <label className="flex flex-col gap-2">
+                      <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink">Name *</span>
+                      <input
+                        type="text"
+                        name="name"
+                        required
+                        value={brief.name}
+                        onChange={(e) => setBrief((prev) => ({ ...prev, name: e.target.value }))}
+                        placeholder="Your name"
+                        className="w-full h-12 px-4 border border-line bg-surface text-[14px] text-ink placeholder:text-[#8A8E94] focus:outline-none focus:border-electricCobalt transition-colors"
+                      />
+                    </label>
+
+                    <label className="flex flex-col gap-2">
+                      <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink">Email *</span>
+                      <input
+                        type="email"
+                        name="email"
+                        required
+                        value={brief.email}
+                        onChange={(e) => setBrief((prev) => ({ ...prev, email: e.target.value }))}
+                        placeholder="you@example.com"
+                        className="w-full h-12 px-4 border border-line bg-surface text-[14px] text-ink placeholder:text-[#8A8E94] focus:outline-none focus:border-electricCobalt transition-colors"
+                      />
+                    </label>
+                  </div>
+
+                  <label className="flex flex-col gap-2">
+                    <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink">Topic</span>
+                    <select
+                      name="topic"
+                      value={brief.topic}
+                      onChange={(e) => setBrief((prev) => ({ ...prev, topic: e.target.value }))}
+                      className="w-full h-12 px-4 border border-line bg-surface text-[14px] text-ink focus:outline-none focus:border-electricCobalt transition-colors"
+                    >
+                      <option>StreamPlayer Support</option>
+                      <option>Codec / Playback Bug Report</option>
+                      <option>Feature Request</option>
+                      <option>Collaboration Inquiry</option>
+                    </select>
+                  </label>
+
+                  <label className="flex flex-col gap-2">
+                    <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink">Message *</span>
+                    <textarea
+                      name="message"
+                      required
+                      rows={6}
+                      value={brief.message}
+                      onChange={(e) => setBrief((prev) => ({ ...prev, message: e.target.value }))}
+                      placeholder="Device model, Android version, stream format, or what you would like to discuss..."
+                      className="w-full p-4 border border-line bg-surface text-[14px] text-ink placeholder:text-[#8A8E94] focus:outline-none focus:border-electricCobalt transition-colors resize-y"
+                    />
+                  </label>
+
+                  {formFeedback && (
+                    <div
+                      role="status"
+                      className={`px-4 py-3 border font-mono text-[12px] ${
+                        formStatus === 'success'
+                          ? 'border-electricCobalt text-ink'
+                          : 'border-hotMagenta text-hotMagenta'
+                      }`}
+                    >
+                      {formFeedback}
+                    </div>
+                  )}
+
+                  <div className="flex flex-wrap items-center gap-3 pt-1">
+                    <SwissButton
+                      type="submit"
+                      variant="primary"
+                      disabled={formStatus === 'submitting'}
+                      hoverLabel={formStatus === 'submitting' ? 'Sending...' : 'Send Now'}
+                    >
+                      {formStatus === 'submitting' ? 'Sending...' : 'Send Message'}
+                    </SwissButton>
+                    <SwissButton
+                      href="https://github.com/craftladlabs"
+                      external
+                      variant="secondary"
+                      hoverLabel="Open GitHub"
+                      onTransition={triggerLoader}
+                    >
+                      Open GitHub
+                    </SwissButton>
+                  </div>
+
+                  <p className="text-[13px] leading-[1.45] text-inkMeta">
+                    Messages are delivered directly via Web3Forms. You can also reach us on GitHub or via{' '}
+                    <a
+                      href="https://linktr.ee/sidxoid"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-electricCobalt underline underline-offset-4"
+                    >
+                      linktr.ee/sidxoid
+                    </a>
+                    .
+                  </p>
+                </form>
+              </Reveal>
+            </div>
+          </section>
+
+          {/* ---- BOTTOM EDITORIAL CTA & UTILITY FOOTER ---- */}
+          <footer className="bg-surface border border-line px-6 md:px-8 pt-20 md:pt-24 pb-8">
+            <div className="flex flex-col gap-16 md:gap-20">
+              <Reveal>
+                <div className="max-w-[900px] flex flex-col items-start gap-7">
+                  <p className="font-mono text-[11px] font-medium leading-[1.2] tracking-label uppercase text-electricCobalt">
+                    Flagship Release Ready
+                  </p>
+                  <h2 className="font-heading text-[clamp(2.1rem,4.6vw,4rem)] font-bold leading-[1.02] tracking-heading text-ink">
+                    Built to play everything, without getting in the way.
+                  </h2>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <SwissButton
+                      href="https://shorturl.at/KRSsh"
+                      external
+                      variant="primary"
+                      hoverLabel="Get APK v2.0.1"
+                      onTransition={triggerLoader}
+                    >
+                      Download StreamPlayer v2.0.1
+                    </SwissButton>
+                    <SwissButton
+                      href="#privacy"
+                      variant="secondary"
+                      hoverLabel="View Policy"
+                      onTransition={triggerLoader}
+                    >
+                      Privacy Policy
+                    </SwissButton>
+                  </div>
+                </div>
+              </Reveal>
+
+              <div className="pt-7 border-t border-line flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div className="flex items-center gap-3 text-[13px] text-inkMeta">
+                  <CllLogoMark className="h-5 w-auto" />
+                  <span>© 2026 craftladlabs · Thiruvananthapuram, Kerala, India</span>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] font-medium text-ink">
+                  <span className="font-mono text-[11px] font-normal text-electricCobalt">
+                    com.craftladlabs.streamplayer
+                  </span>
+                  <a href="#privacy" className="hover:text-electricCobalt transition-colors">
+                    Privacy
+                  </a>
+                  <a
+                    href="https://github.com/craftladlabs"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-electricCobalt transition-colors"
+                  >
+                    GitHub
+                  </a>
+                  <a
+                    href="https://sidharthmn.netlify.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-electricCobalt transition-colors"
+                  >
+                    Sidharth M N
+                  </a>
+                  <a
+                    href="https://linktr.ee/sidxoid"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-electricCobalt transition-colors"
+                  >
+                    Linktree
+                  </a>
+                </div>
+              </div>
+            </div>
+          </footer>
         </div>
-      </footer>
+      </main>
     </div>
   );
 }

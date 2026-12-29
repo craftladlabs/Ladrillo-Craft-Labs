@@ -1,0 +1,136 @@
+{
+  "id": "v1iV1DYEp",
+  "name": "Process Steps",
+  "fields": [
+    {
+      "id": "V8FNtz4zN",
+      "name": "Index",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "DUqsvBOJS",
+      "name": "Slug",
+      "type": "slug",
+      "initialValue": "",
+      "associatedStringVariable": "V8FNtz4zN"
+    },
+    {
+      "id": "LlnJM99_l",
+      "name": "Timing",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "OEDOUqQ31",
+      "name": "Title",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "yBivZSME9",
+      "name": "Description",
+      "type": "string",
+      "initialValue": "",
+      "options": {
+        "displayTextArea": true
+      },
+      "required": true
+    },
+    {
+      "id": "daLbSyepp",
+      "name": "Outputs",
+      "type": "string",
+      "initialValue": "",
+      "options": {
+        "displayTextArea": true
+      },
+      "required": true
+    }
+  ],
+  "items": [
+    {
+      "id": "M0UolSObj",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "v1iV1DYEp",
+      "$parentId": "v1iV1DYEp",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__V8FNtz4zN": "01",
+      "$control__DUqsvBOJS": "01",
+      "$control__LlnJM99_l": "Week 1",
+      "$control__OEDOUqQ31": "Discover & Define",
+      "$control__yBivZSME9": "We align on business goals, audiences, constraints, and the signals that will define success.",
+      "$control__daLbSyepp": "Brief · Content map · User journey",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "F9ZASdubU",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "v1iV1DYEp",
+      "$parentId": "v1iV1DYEp",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__V8FNtz4zN": "02",
+      "$control__DUqsvBOJS": "02",
+      "$control__LlnJM99_l": "Week 2",
+      "$control__OEDOUqQ31": "Set the Direction",
+      "$control__yBivZSME9": "We establish the visual premise, interaction principles, and strongest route forward.",
+      "$control__daLbSyepp": "Creative direction · Key screens · Prototype",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "QpP1RZjc6",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "v1iV1DYEp",
+      "$parentId": "v1iV1DYEp",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__V8FNtz4zN": "03",
+      "$control__DUqsvBOJS": "03",
+      "$control__LlnJM99_l": "Weeks 3–4",
+      "$control__OEDOUqQ31": "Design the System",
+      "$control__yBivZSME9": "We turn the chosen direction into a responsive, reusable system across the full experience.",
+      "$control__daLbSyepp": "Responsive UI · Components · Content model",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "LoXs9valn",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "v1iV1DYEp",
+      "$parentId": "v1iV1DYEp",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__V8FNtz4zN": "04",
+      "$control__DUqsvBOJS": "04",
+      "$control__LlnJM99_l": "Weeks 5–6",
+      "$control__OEDOUqQ31": "Build, Test & Launch",
+      "$control__yBivZSME9": "We implement, refine motion, test critical journeys, and prepare the team for launch.",
+      "$control__daLbSyepp": "Framer build · QA · Handover",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ]
+}

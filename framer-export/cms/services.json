@@ -1,0 +1,119 @@
+{
+  "id": "I9ILCvo8_",
+  "name": "Services",
+  "fields": [
+    {
+      "id": "a6_N0T3Ov",
+      "name": "Index",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "QbD3tUwBG",
+      "name": "Slug",
+      "type": "slug",
+      "initialValue": "",
+      "associatedStringVariable": "a6_N0T3Ov"
+    },
+    {
+      "id": "TwrmTEHjd",
+      "name": "Title",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "veQONxXdj",
+      "name": "Summary",
+      "type": "string",
+      "initialValue": "",
+      "options": {
+        "displayTextArea": true
+      },
+      "required": true
+    },
+    {
+      "id": "Bh6xUu6Rr",
+      "name": "Includes",
+      "type": "string",
+      "initialValue": "",
+      "options": {
+        "displayTextArea": true
+      },
+      "required": true
+    },
+    {
+      "id": "dHmKd4Ao0",
+      "name": "Outcome",
+      "type": "string",
+      "initialValue": "",
+      "options": {
+        "displayTextArea": true
+      },
+      "required": true
+    }
+  ],
+  "items": [
+    {
+      "id": "m1NQOFusl",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "I9ILCvo8_",
+      "$parentId": "I9ILCvo8_",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__a6_N0T3Ov": "01",
+      "$control__QbD3tUwBG": "web-product-design",
+      "$control__TwrmTEHjd": "Web & Product Design",
+      "$control__veQONxXdj": "Digital products and websites that make complex offers feel simple and credible.",
+      "$control__Bh6xUu6Rr": "Research · Information architecture · UX/UI · Prototyping · Design systems",
+      "$control__dHmKd4Ao0": "A validated interface direction and a development-ready system.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "veqFe2HSQ",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "I9ILCvo8_",
+      "$parentId": "I9ILCvo8_",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__a6_N0T3Ov": "02",
+      "$control__QbD3tUwBG": "brand-systems",
+      "$control__TwrmTEHjd": "Brand Systems",
+      "$control__veQONxXdj": "Distinctive identities built to stay coherent across every customer touchpoint.",
+      "$control__Bh6xUu6Rr": "Positioning · Visual identity · Art direction · Guidelines · Launch toolkit",
+      "$control__dHmKd4Ao0": "A flexible brand language your team can use without losing consistency.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "B4E25UXnk",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "I9ILCvo8_",
+      "$parentId": "I9ILCvo8_",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__a6_N0T3Ov": "03",
+      "$control__QbD3tUwBG": "creative-development",
+      "$control__TwrmTEHjd": "Creative Development",
+      "$control__veQONxXdj": "Fast, accessible builds with expressive motion and dependable content workflows.",
+      "$control__Bh6xUu6Rr": "Framer · React · WebGL · CMS · Animation · Performance tuning",
+      "$control__dHmKd4Ao0": "A polished production site your team can confidently maintain.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ]
+}

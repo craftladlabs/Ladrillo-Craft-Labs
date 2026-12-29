@@ -1,0 +1,1116 @@
+{
+  "id": "jZaxCOBvU",
+  "type": "ComponentNode",
+  "name": "Submit",
+  "$parentId": "sn7IXw6X9",
+  "$variants": [
+    {
+      "id": "jJQPgqjD5",
+      "name": "Default"
+    },
+    {
+      "id": "SQnofoCRJ",
+      "name": "Pending"
+    },
+    {
+      "id": "dL2OIsiUj",
+      "name": "Success"
+    },
+    {
+      "id": "FudOdjfAC",
+      "name": "Error"
+    },
+    {
+      "id": "WbK5dVAmU",
+      "name": "Incomplete"
+    },
+    {
+      "id": "nNbaMgWNi",
+      "name": "Default — Vertical Hover"
+    }
+  ],
+  "variables": [
+    {
+      "id": "S7ynj6ZKi",
+      "name": "Title",
+      "type": "string",
+      "initialValue": "Send Project Brief",
+      "optional": false
+    }
+  ],
+  "$control__S7ynj6ZKi": "Send Project Brief",
+  "children": [
+    {
+      "id": "jJQPgqjD5",
+      "type": "FrameNode",
+      "name": "Default",
+      "$groundNodeId": "jJQPgqjD5",
+      "$isPrimary": true,
+      "$scopeId": "jZaxCOBvU",
+      "cursor": "pointer",
+      "fill": "var(--token-17dbd1a6-bbc3-4655-a615-989643bcf37f)",
+      "gap": "10px",
+      "height": "auto",
+      "htmlTag": "button",
+      "layout": "stack",
+      "padding": "16px 22px 16px 22px",
+      "paddingBottom": "16px",
+      "paddingLeft": "22px",
+      "paddingRight": "22px",
+      "paddingTop": "16px",
+      "radius": "0px",
+      "radiusBottomLeft": "0px",
+      "radiusBottomRight": "0px",
+      "radiusTopLeft": "0px",
+      "radiusTopRight": "0px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "center",
+      "stackWrapEnabled": false,
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "420px",
+      "children": [
+        {
+          "id": "STIsa3tGd",
+          "type": "RichTextNode",
+          "$groundNodeId": "jJQPgqjD5",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "start",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "L77mx_OVM",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "S7ynj6ZKi",
+            "providerId": "jZaxCOBvU"
+          },
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "width": "auto",
+          "$rect": {
+            "x": -100,
+            "y": 0,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "GHyx5Jowa",
+          "type": "IconNode",
+          "icon": "Paper Plane Tilt",
+          "$groundNodeId": "jJQPgqjD5",
+          "$scopeId": "jZaxCOBvU",
+          "paginationVariants": null,
+          "height": "18px",
+          "name": null,
+          "position": "relative",
+          "set": "omX0gWFPqDwhaiWwf6ab",
+          "visible": false,
+          "width": "18px",
+          "$control__ezTt3ayMo": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "$control__lschgej4H": 1.5,
+          "$control__qxTvv_EBh": 0,
+          "$rect": {
+            "x": -9,
+            "y": -9,
+            "width": 18,
+            "height": 18
+          }
+        },
+        {
+          "id": "kPmSejDp1",
+          "type": "RichTextNode",
+          "name": "Hover Label",
+          "$groundNodeId": "jJQPgqjD5",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "center",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "L77mx_OVM",
+          "height": "auto",
+          "opacity": 0,
+          "pointerEvents": "none",
+          "position": "absolute",
+          "tag": "p",
+          "text": "Send it now",
+          "top": "58px",
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "width": "100%",
+          "children": [
+            {
+              "id": "v:kPmSejDp1:n0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textAlignment": "center",
+              "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "textStylePreset": "L77mx_OVM",
+              "children": [
+                {
+                  "id": "v:kPmSejDp1:n1",
+                  "type": "TextRun",
+                  "text": "Send it now",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": 0,
+            "y": 58,
+            "width": 420,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 420,
+        "height": 200
+      }
+    },
+    {
+      "id": "SQnofoCRJ",
+      "type": "FrameNode",
+      "name": "Pending",
+      "$groundNodeId": "SQnofoCRJ",
+      "$isReplica": true,
+      "$originalId": "jJQPgqjD5",
+      "$scopeId": "jZaxCOBvU",
+      "cursor": "pointer",
+      "fill": "var(--token-d099e184-0340-41fc-aaa2-5a40115f84dc)",
+      "gap": "10px",
+      "height": "auto",
+      "htmlTag": "button",
+      "layout": "stack",
+      "left": "520px",
+      "opacity": 0.72,
+      "padding": "16px 22px 16px 22px",
+      "paddingBottom": "16px",
+      "paddingLeft": "22px",
+      "paddingRight": "22px",
+      "paddingTop": "16px",
+      "radius": "0px",
+      "radiusBottomLeft": "0px",
+      "radiusBottomRight": "0px",
+      "radiusTopLeft": "0px",
+      "radiusTopRight": "0px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "center",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "420px",
+      "children": [
+        {
+          "id": "SQnofoCRJSTIsa3tGd",
+          "type": "RichTextNode",
+          "$groundNodeId": "SQnofoCRJ",
+          "$originalId": "STIsa3tGd",
+          "$replicaId": "SQnofoCRJ",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "start",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "eXQG1mYt9",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": "Sending your brief…",
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "width": "auto",
+          "children": [
+            {
+              "id": "v:SQnofoCRJSTIsa3tGd:n0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textAlignment": "start",
+              "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "textStylePreset": "eXQG1mYt9",
+              "children": [
+                {
+                  "id": "v:SQnofoCRJSTIsa3tGd:n1",
+                  "type": "TextRun",
+                  "text": "Sending your brief…",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": 0,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "SQnofoCRJGHyx5Jowa",
+          "type": "IconNode",
+          "icon": "Paper Plane Tilt",
+          "$groundNodeId": "SQnofoCRJ",
+          "$originalId": "GHyx5Jowa",
+          "$replicaId": "SQnofoCRJ",
+          "$scopeId": "jZaxCOBvU",
+          "paginationVariants": null,
+          "height": "18px",
+          "name": null,
+          "position": "relative",
+          "set": "omX0gWFPqDwhaiWwf6ab",
+          "visible": false,
+          "width": "18px",
+          "$control__ezTt3ayMo": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "$control__lschgej4H": 1.5,
+          "$control__qxTvv_EBh": 0,
+          "$rect": {
+            "x": -9,
+            "y": -9,
+            "width": 18,
+            "height": 18
+          }
+        },
+        {
+          "id": "SQnofoCRJkPmSejDp1",
+          "type": "RichTextNode",
+          "name": "Hover Label",
+          "$groundNodeId": "SQnofoCRJ",
+          "$originalId": "kPmSejDp1",
+          "$replicaId": "SQnofoCRJ",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "center",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "L77mx_OVM",
+          "height": "auto",
+          "opacity": 0,
+          "pointerEvents": "none",
+          "position": "absolute",
+          "tag": "p",
+          "text": "Send it now",
+          "top": "58px",
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "visible": false,
+          "width": "100%",
+          "children": [
+            {
+              "id": "v:SQnofoCRJkPmSejDp1:n0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textAlignment": "center",
+              "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "textStylePreset": "L77mx_OVM",
+              "children": [
+                {
+                  "id": "v:SQnofoCRJkPmSejDp1:n1",
+                  "type": "TextRun",
+                  "text": "Send it now",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": 0,
+            "y": 58,
+            "width": 420,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 520,
+        "y": 0,
+        "width": 420,
+        "height": 200
+      }
+    },
+    {
+      "id": "dL2OIsiUj",
+      "type": "FrameNode",
+      "name": "Success",
+      "$groundNodeId": "dL2OIsiUj",
+      "$isReplica": true,
+      "$originalId": "jJQPgqjD5",
+      "$scopeId": "jZaxCOBvU",
+      "cursor": "pointer",
+      "fill": "var(--token-55a77b44-9472-4710-9330-272e760e5ab2)",
+      "gap": "10px",
+      "height": "auto",
+      "htmlTag": "button",
+      "layout": "stack",
+      "left": "1040px",
+      "padding": "16px 22px 16px 22px",
+      "paddingBottom": "16px",
+      "paddingLeft": "22px",
+      "paddingRight": "22px",
+      "paddingTop": "16px",
+      "radius": "0px",
+      "radiusBottomLeft": "0px",
+      "radiusBottomRight": "0px",
+      "radiusTopLeft": "0px",
+      "radiusTopRight": "0px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "center",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "420px",
+      "children": [
+        {
+          "id": "dL2OIsiUjSTIsa3tGd",
+          "type": "RichTextNode",
+          "$groundNodeId": "dL2OIsiUj",
+          "$originalId": "STIsa3tGd",
+          "$replicaId": "dL2OIsiUj",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "start",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "eXQG1mYt9",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": "Brief received",
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "width": "auto",
+          "children": [
+            {
+              "id": "v:dL2OIsiUjSTIsa3tGd:n0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textAlignment": "start",
+              "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "textStylePreset": "eXQG1mYt9",
+              "children": [
+                {
+                  "id": "v:dL2OIsiUjSTIsa3tGd:n1",
+                  "type": "TextRun",
+                  "text": "Brief received",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": 0,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "dL2OIsiUjGHyx5Jowa",
+          "type": "IconNode",
+          "icon": "Check",
+          "$groundNodeId": "dL2OIsiUj",
+          "$originalId": "GHyx5Jowa",
+          "$replicaId": "dL2OIsiUj",
+          "$scopeId": "jZaxCOBvU",
+          "paginationVariants": null,
+          "height": "18px",
+          "name": null,
+          "position": "relative",
+          "set": "omX0gWFPqDwhaiWwf6ab",
+          "visible": false,
+          "width": "18px",
+          "$control__ezTt3ayMo": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "$control__lschgej4H": 1.5,
+          "$control__qxTvv_EBh": 0,
+          "$rect": {
+            "x": -9,
+            "y": -9,
+            "width": 18,
+            "height": 18
+          }
+        },
+        {
+          "id": "dL2OIsiUjkPmSejDp1",
+          "type": "RichTextNode",
+          "name": "Hover Label",
+          "$groundNodeId": "dL2OIsiUj",
+          "$originalId": "kPmSejDp1",
+          "$replicaId": "dL2OIsiUj",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "center",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "L77mx_OVM",
+          "height": "auto",
+          "opacity": 0,
+          "pointerEvents": "none",
+          "position": "absolute",
+          "tag": "p",
+          "text": "Send it now",
+          "top": "58px",
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "visible": false,
+          "width": "100%",
+          "children": [
+            {
+              "id": "v:dL2OIsiUjkPmSejDp1:n0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textAlignment": "center",
+              "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "textStylePreset": "L77mx_OVM",
+              "children": [
+                {
+                  "id": "v:dL2OIsiUjkPmSejDp1:n1",
+                  "type": "TextRun",
+                  "text": "Send it now",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": 0,
+            "y": 58,
+            "width": 420,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 1040,
+        "y": 0,
+        "width": 420,
+        "height": 200
+      }
+    },
+    {
+      "id": "FudOdjfAC",
+      "type": "FrameNode",
+      "name": "Error",
+      "$groundNodeId": "FudOdjfAC",
+      "$isReplica": true,
+      "$originalId": "jJQPgqjD5",
+      "$scopeId": "jZaxCOBvU",
+      "cursor": "pointer",
+      "fill": "var(--token-34d7cb6e-4d74-4165-bada-7d70d8d0ff3f)",
+      "gap": "10px",
+      "height": "auto",
+      "htmlTag": "button",
+      "layout": "stack",
+      "left": "1560px",
+      "padding": "16px 22px 16px 22px",
+      "paddingBottom": "16px",
+      "paddingLeft": "22px",
+      "paddingRight": "22px",
+      "paddingTop": "16px",
+      "radius": "0px",
+      "radiusBottomLeft": "0px",
+      "radiusBottomRight": "0px",
+      "radiusTopLeft": "0px",
+      "radiusTopRight": "0px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "center",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "420px",
+      "children": [
+        {
+          "id": "FudOdjfACSTIsa3tGd",
+          "type": "RichTextNode",
+          "$groundNodeId": "FudOdjfAC",
+          "$originalId": "STIsa3tGd",
+          "$replicaId": "FudOdjfAC",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "start",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "eXQG1mYt9",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": "Please try again",
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "width": "auto",
+          "children": [
+            {
+              "id": "v:FudOdjfACSTIsa3tGd:n0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textAlignment": "start",
+              "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "textStylePreset": "eXQG1mYt9",
+              "children": [
+                {
+                  "id": "v:FudOdjfACSTIsa3tGd:n1",
+                  "type": "TextRun",
+                  "text": "Please try again",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": 0,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "FudOdjfACGHyx5Jowa",
+          "type": "IconNode",
+          "icon": "X",
+          "$groundNodeId": "FudOdjfAC",
+          "$originalId": "GHyx5Jowa",
+          "$replicaId": "FudOdjfAC",
+          "$scopeId": "jZaxCOBvU",
+          "paginationVariants": null,
+          "height": "18px",
+          "name": null,
+          "position": "relative",
+          "set": "omX0gWFPqDwhaiWwf6ab",
+          "visible": false,
+          "width": "18px",
+          "$control__ezTt3ayMo": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "$control__lschgej4H": 1.5,
+          "$control__qxTvv_EBh": 0,
+          "$rect": {
+            "x": -9,
+            "y": -9,
+            "width": 18,
+            "height": 18
+          }
+        },
+        {
+          "id": "FudOdjfACkPmSejDp1",
+          "type": "RichTextNode",
+          "name": "Hover Label",
+          "$groundNodeId": "FudOdjfAC",
+          "$originalId": "kPmSejDp1",
+          "$replicaId": "FudOdjfAC",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "center",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "L77mx_OVM",
+          "height": "auto",
+          "opacity": 0,
+          "pointerEvents": "none",
+          "position": "absolute",
+          "tag": "p",
+          "text": "Send it now",
+          "top": "58px",
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "visible": false,
+          "width": "100%",
+          "children": [
+            {
+              "id": "v:FudOdjfACkPmSejDp1:n0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textAlignment": "center",
+              "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "textStylePreset": "L77mx_OVM",
+              "children": [
+                {
+                  "id": "v:FudOdjfACkPmSejDp1:n1",
+                  "type": "TextRun",
+                  "text": "Send it now",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": 0,
+            "y": 58,
+            "width": 420,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 1560,
+        "y": 0,
+        "width": 420,
+        "height": 200
+      }
+    },
+    {
+      "id": "WbK5dVAmU",
+      "type": "FrameNode",
+      "name": "Incomplete",
+      "$groundNodeId": "WbK5dVAmU",
+      "$isReplica": true,
+      "$originalId": "jJQPgqjD5",
+      "$scopeId": "jZaxCOBvU",
+      "cursor": "pointer",
+      "fill": "var(--token-27a89851-4833-4635-8aa0-d8d64c811b08)",
+      "gap": "10px",
+      "height": "auto",
+      "htmlTag": "button",
+      "layout": "stack",
+      "left": "2080px",
+      "opacity": 0.55,
+      "padding": "16px 22px 16px 22px",
+      "paddingBottom": "16px",
+      "paddingLeft": "22px",
+      "paddingRight": "22px",
+      "paddingTop": "16px",
+      "radius": "0px",
+      "radiusBottomLeft": "0px",
+      "radiusBottomRight": "0px",
+      "radiusTopLeft": "0px",
+      "radiusTopRight": "0px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "center",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "420px",
+      "children": [
+        {
+          "id": "WbK5dVAmUSTIsa3tGd",
+          "type": "RichTextNode",
+          "$groundNodeId": "WbK5dVAmU",
+          "$originalId": "STIsa3tGd",
+          "$replicaId": "WbK5dVAmU",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "start",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "L77mx_OVM",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "S7ynj6ZKi",
+            "providerId": "jZaxCOBvU"
+          },
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "width": "auto",
+          "$rect": {
+            "x": -100,
+            "y": 0,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "WbK5dVAmUGHyx5Jowa",
+          "type": "IconNode",
+          "icon": "Paper Plane Tilt",
+          "$groundNodeId": "WbK5dVAmU",
+          "$originalId": "GHyx5Jowa",
+          "$replicaId": "WbK5dVAmU",
+          "$scopeId": "jZaxCOBvU",
+          "paginationVariants": null,
+          "height": "18px",
+          "name": null,
+          "position": "relative",
+          "set": "omX0gWFPqDwhaiWwf6ab",
+          "visible": false,
+          "width": "18px",
+          "$control__ezTt3ayMo": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "$control__lschgej4H": 1.5,
+          "$control__qxTvv_EBh": 0,
+          "$rect": {
+            "x": -9,
+            "y": -9,
+            "width": 18,
+            "height": 18
+          }
+        },
+        {
+          "id": "WbK5dVAmUkPmSejDp1",
+          "type": "RichTextNode",
+          "name": "Hover Label",
+          "$groundNodeId": "WbK5dVAmU",
+          "$originalId": "kPmSejDp1",
+          "$replicaId": "WbK5dVAmU",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "center",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "L77mx_OVM",
+          "height": "auto",
+          "opacity": 0,
+          "pointerEvents": "none",
+          "position": "absolute",
+          "tag": "p",
+          "text": "Send it now",
+          "top": "58px",
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "visible": false,
+          "width": "100%",
+          "children": [
+            {
+              "id": "v:WbK5dVAmUkPmSejDp1:n0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textAlignment": "center",
+              "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "textStylePreset": "L77mx_OVM",
+              "children": [
+                {
+                  "id": "v:WbK5dVAmUkPmSejDp1:n1",
+                  "type": "TextRun",
+                  "text": "Send it now",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": 0,
+            "y": 58,
+            "width": 420,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 2080,
+        "y": 0,
+        "width": 420,
+        "height": 200
+      }
+    },
+    {
+      "id": "nNbaMgWNi",
+      "type": "FrameNode",
+      "name": "Default — Vertical Hover",
+      "gesture": "hover",
+      "$groundNodeId": "nNbaMgWNi",
+      "$inheritsFrom": "jJQPgqjD5",
+      "$isReplica": true,
+      "$originalId": "jJQPgqjD5",
+      "$scopeId": "jZaxCOBvU",
+      "cursor": "pointer",
+      "fill": "var(--token-17dbd1a6-bbc3-4655-a615-989643bcf37f)",
+      "gap": "10px",
+      "height": "auto",
+      "htmlTag": "button",
+      "layout": "stack",
+      "left": "0px",
+      "padding": "16px 22px 16px 22px",
+      "paddingBottom": "16px",
+      "paddingLeft": "22px",
+      "paddingRight": "22px",
+      "paddingTop": "16px",
+      "radius": "0px",
+      "radiusBottomLeft": "0px",
+      "radiusBottomRight": "0px",
+      "radiusTopLeft": "0px",
+      "radiusTopRight": "0px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "center",
+      "stackWrapEnabled": false,
+      "top": "145px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "420px",
+      "children": [
+        {
+          "id": "nNbaMgWNiSTIsa3tGd",
+          "type": "RichTextNode",
+          "$groundNodeId": "nNbaMgWNi",
+          "$originalId": "STIsa3tGd",
+          "$replicaId": "nNbaMgWNi",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "start",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "L77mx_OVM",
+          "height": "auto",
+          "name": null,
+          "opacity": 0,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "S7ynj6ZKi",
+            "providerId": "jZaxCOBvU"
+          },
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "width": "auto",
+          "$rect": {
+            "x": -100,
+            "y": -36,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "nNbaMgWNiGHyx5Jowa",
+          "type": "IconNode",
+          "icon": "Paper Plane Tilt",
+          "$groundNodeId": "nNbaMgWNi",
+          "$originalId": "GHyx5Jowa",
+          "$replicaId": "nNbaMgWNi",
+          "$scopeId": "jZaxCOBvU",
+          "paginationVariants": null,
+          "height": "18px",
+          "name": null,
+          "position": "relative",
+          "set": "omX0gWFPqDwhaiWwf6ab",
+          "visible": false,
+          "width": "18px",
+          "$control__ezTt3ayMo": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "$control__lschgej4H": 1.5,
+          "$control__qxTvv_EBh": 0,
+          "$rect": {
+            "x": -9,
+            "y": -9,
+            "width": 18,
+            "height": 18
+          }
+        },
+        {
+          "id": "nNbaMgWNikPmSejDp1",
+          "type": "RichTextNode",
+          "name": "Hover Label",
+          "$groundNodeId": "nNbaMgWNi",
+          "$originalId": "kPmSejDp1",
+          "$replicaId": "nNbaMgWNi",
+          "$scopeId": "jZaxCOBvU",
+          "textAlignment": "center",
+          "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+          "textStylePreset": "L77mx_OVM",
+          "height": "auto",
+          "left": "0px",
+          "opacity": 1,
+          "pointerEvents": "none",
+          "position": "absolute",
+          "tag": "p",
+          "text": "Send it now",
+          "top": "16px",
+          "transition": {
+            "type": "tween",
+            "ease": [
+              0.76,
+              0,
+              0.24,
+              1
+            ],
+            "duration": "0.46s",
+            "delay": "0s"
+          },
+          "userSelect": "none",
+          "width": "100%",
+          "children": [
+            {
+              "id": "v:nNbaMgWNikPmSejDp1:n0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textAlignment": "center",
+              "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "textStylePreset": "L77mx_OVM",
+              "children": [
+                {
+                  "id": "v:nNbaMgWNikPmSejDp1:n1",
+                  "type": "TextRun",
+                  "text": "Send it now",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": 0,
+            "y": 16,
+            "width": 420,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 145,
+        "width": 420,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

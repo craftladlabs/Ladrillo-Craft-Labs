@@ -1,0 +1,324 @@
+[
+  {
+    "id": "8613ed2d-1bcd-4343-b07e-20b7eae2cf3b",
+    "name": "Default",
+    "light": "rgb(255, 255, 255)",
+    "dark": null,
+    "token": "var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b)"
+  },
+  {
+    "id": "a02164ac-b57e-436f-8310-165ecbffebc3",
+    "name": "Inverse",
+    "light": "rgb(15, 16, 17)",
+    "dark": null,
+    "token": "var(--token-a02164ac-b57e-436f-8310-165ecbffebc3)"
+  },
+  {
+    "id": "f1e1e8b6-0834-4d7e-ba26-e9ed0448b819",
+    "name": "Muted",
+    "light": "rgb(242, 242, 242)",
+    "dark": null,
+    "token": "var(--token-f1e1e8b6-0834-4d7e-ba26-e9ed0448b819)"
+  },
+  {
+    "id": "614ee212-a182-4748-9f96-fbf5d408fe29",
+    "name": "Inverse",
+    "light": "rgb(22, 22, 22)",
+    "dark": null,
+    "token": "var(--token-614ee212-a182-4748-9f96-fbf5d408fe29)"
+  },
+  {
+    "id": "25b59b73-c754-4b12-bc58-444b2db094e5",
+    "name": "Primary",
+    "light": "rgb(15, 16, 17)",
+    "dark": null,
+    "token": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+  },
+  {
+    "id": "1849bef4-540e-4bac-b2c9-baeeb4eff0cb",
+    "name": "Secondary",
+    "light": "rgb(102, 102, 102)",
+    "dark": null,
+    "token": "var(--token-1849bef4-540e-4bac-b2c9-baeeb4eff0cb)"
+  },
+  {
+    "id": "bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d",
+    "name": "Inverse",
+    "light": "rgb(255, 255, 255)",
+    "dark": null,
+    "token": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)"
+  },
+  {
+    "id": "17dbd1a6-bbc3-4655-a615-989643bcf37f",
+    "name": "Primary",
+    "light": "rgb(15, 16, 17)",
+    "dark": null,
+    "token": "var(--token-17dbd1a6-bbc3-4655-a615-989643bcf37f)"
+  },
+  {
+    "id": "d70a0c40-7cc8-45f6-906b-6d73d564fd49",
+    "name": "Primary Hover",
+    "light": "rgb(61, 61, 61)",
+    "dark": null,
+    "token": "var(--token-d70a0c40-7cc8-45f6-906b-6d73d564fd49)"
+  },
+  {
+    "id": "0d2234c5-35ac-41e8-b292-ff067a643713",
+    "name": "Subtle",
+    "light": "rgb(220, 220, 220)",
+    "dark": null,
+    "token": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)"
+  },
+  {
+    "id": "67908471-1312-4b3e-819f-1e464dee8fe5",
+    "name": "Visible",
+    "light": "rgb(0, 0, 0)",
+    "dark": null,
+    "token": "var(--token-67908471-1312-4b3e-819f-1e464dee8fe5)"
+  },
+  {
+    "id": "34d7cb6e-4d74-4165-bada-7d70d8d0ff3f",
+    "name": "Error",
+    "light": "rgb(217, 45, 32)",
+    "dark": null,
+    "token": "var(--token-34d7cb6e-4d74-4165-bada-7d70d8d0ff3f)"
+  },
+  {
+    "id": "55a77b44-9472-4710-9330-272e760e5ab2",
+    "name": "Success",
+    "light": "rgb(22, 130, 93)",
+    "dark": null,
+    "token": "var(--token-55a77b44-9472-4710-9330-272e760e5ab2)"
+  },
+  {
+    "id": "ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c",
+    "name": "Black",
+    "light": "rgb(0, 0, 0)",
+    "dark": null,
+    "token": "var(--token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c)"
+  },
+  {
+    "id": "f11ca7f7-dd52-4b5b-adcc-ea4408324bee",
+    "name": "Subtle",
+    "light": "rgb(232, 232, 232)",
+    "dark": null,
+    "token": "var(--token-f11ca7f7-dd52-4b5b-adcc-ea4408324bee)"
+  },
+  {
+    "id": "b80b0242-bd04-4264-b242-614cf136c74f",
+    "name": "Paper",
+    "light": "rgb(244, 244, 242)",
+    "dark": null,
+    "token": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)"
+  },
+  {
+    "id": "eff49d08-d682-4bb8-8d74-782c35b38db5",
+    "name": "Warm",
+    "light": "rgb(244, 242, 238)",
+    "dark": null,
+    "token": "var(--token-eff49d08-d682-4bb8-8d74-782c35b38db5)"
+  },
+  {
+    "id": "68b57c6d-dac6-4fde-be72-7bc7dfd583ef",
+    "name": "Translucent",
+    "light": "rgba(255, 255, 255, 0.95)",
+    "dark": null,
+    "token": "var(--token-68b57c6d-dac6-4fde-be72-7bc7dfd583ef)"
+  },
+  {
+    "id": "a7f9f7cb-b3c5-4c64-8af6-6d5ae61c1a78",
+    "name": "Transparent",
+    "light": "rgba(0, 0, 0, 0)",
+    "dark": null,
+    "token": "var(--token-a7f9f7cb-b3c5-4c64-8af6-6d5ae61c1a78)"
+  },
+  {
+    "id": "559bd67d-40ef-4f90-b380-b94d9cd592e2",
+    "name": "Secondary Action",
+    "light": "rgb(245, 243, 238)",
+    "dark": null,
+    "token": "var(--token-559bd67d-40ef-4f90-b380-b94d9cd592e2)"
+  },
+  {
+    "id": "6dcdf372-63f9-47c0-8c6a-49f46f7f36ab",
+    "name": "Secondary Action Hover",
+    "light": "rgb(232, 230, 224)",
+    "dark": null,
+    "token": "var(--token-6dcdf372-63f9-47c0-8c6a-49f46f7f36ab)"
+  },
+  {
+    "id": "2b4fa7fc-d6a3-4235-b114-1803bbb9c799",
+    "name": "Black",
+    "light": "rgb(0, 0, 0)",
+    "dark": null,
+    "token": "var(--token-2b4fa7fc-d6a3-4235-b114-1803bbb9c799)"
+  },
+  {
+    "id": "a5ae1158-5f00-4983-9c63-536168260d66",
+    "name": "Muted",
+    "light": "rgb(95, 95, 90)",
+    "dark": null,
+    "token": "var(--token-a5ae1158-5f00-4983-9c63-536168260d66)"
+  },
+  {
+    "id": "c6252e86-e331-41eb-b6b2-ff262b0880b8",
+    "name": "Disabled",
+    "light": "rgb(204, 204, 204)",
+    "dark": null,
+    "token": "var(--token-c6252e86-e331-41eb-b6b2-ff262b0880b8)"
+  },
+  {
+    "id": "2aea2ebf-b103-4d55-baa3-77ccb99a835b",
+    "name": "Meta",
+    "light": "rgba(15, 16, 17, 0.58)",
+    "dark": null,
+    "token": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)"
+  },
+  {
+    "id": "3cafe05c-360e-4423-9690-78ea3bdebedd",
+    "name": "Soft",
+    "light": "rgba(15, 16, 17, 0.68)",
+    "dark": null,
+    "token": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)"
+  },
+  {
+    "id": "c4f72de7-bbbe-472a-af9a-f79e1fa97ebe",
+    "name": "Body",
+    "light": "rgba(15, 16, 17, 0.74)",
+    "dark": null,
+    "token": "var(--token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe)"
+  },
+  {
+    "id": "4a13eba7-b749-4617-874b-e90a2dc92581",
+    "name": "Decorative",
+    "light": "rgba(15, 16, 17, 0.3)",
+    "dark": null,
+    "token": "var(--token-4a13eba7-b749-4617-874b-e90a2dc92581)"
+  },
+  {
+    "id": "45a2779b-de51-413c-96f6-f04947ac1071",
+    "name": "Inverse Muted",
+    "light": "rgb(194, 194, 194)",
+    "dark": null,
+    "token": "var(--token-45a2779b-de51-413c-96f6-f04947ac1071)"
+  },
+  {
+    "id": "eec2a17d-3b51-412d-9baf-0a359bcf925a",
+    "name": "Inverse Ghost",
+    "light": "rgba(255, 255, 255, 0.3)",
+    "dark": null,
+    "token": "var(--token-eec2a17d-3b51-412d-9baf-0a359bcf925a)"
+  },
+  {
+    "id": "61504101-21c8-4c1f-9eca-8eaf39999411",
+    "name": "Default",
+    "light": "rgb(232, 232, 232)",
+    "dark": null,
+    "token": "var(--token-61504101-21c8-4c1f-9eca-8eaf39999411)"
+  },
+  {
+    "id": "6063f5d0-4776-400a-a09f-5d4958b8c7a7",
+    "name": "Inverse",
+    "light": "rgb(255, 255, 255)",
+    "dark": null,
+    "token": "var(--token-6063f5d0-4776-400a-a09f-5d4958b8c7a7)"
+  },
+  {
+    "id": "5239d94c-89fb-48b0-a5be-9602c02e951b",
+    "name": "Strong",
+    "light": "rgb(15, 16, 17)",
+    "dark": null,
+    "token": "var(--token-5239d94c-89fb-48b0-a5be-9602c02e951b)"
+  },
+  {
+    "id": "7a0581fc-2c13-4a5a-a500-94466c552af7",
+    "name": "Placeholder",
+    "light": "rgb(138, 142, 148)",
+    "dark": null,
+    "token": "var(--token-7a0581fc-2c13-4a5a-a500-94466c552af7)"
+  },
+  {
+    "id": "c59c365e-fb9a-4771-89ed-8d694881ba8c",
+    "name": "Muted",
+    "light": "rgb(153, 153, 153)",
+    "dark": null,
+    "token": "var(--token-c59c365e-fb9a-4771-89ed-8d694881ba8c)"
+  },
+  {
+    "id": "d099e184-0340-41fc-aaa2-5a40115f84dc",
+    "name": "Disabled",
+    "light": "rgb(92, 92, 92)",
+    "dark": null,
+    "token": "var(--token-d099e184-0340-41fc-aaa2-5a40115f84dc)"
+  },
+  {
+    "id": "27a89851-4833-4635-8aa0-d8d64c811b08",
+    "name": "Loading",
+    "light": "rgb(138, 138, 138)",
+    "dark": null,
+    "token": "var(--token-27a89851-4833-4635-8aa0-d8d64c811b08)"
+  },
+  {
+    "id": "9d8b5a1e-5165-4e1a-9ca9-e8437c196b34",
+    "name": "Soft",
+    "light": "rgba(0, 0, 0, 0.05)",
+    "dark": null,
+    "token": "var(--token-9d8b5a1e-5165-4e1a-9ca9-e8437c196b34)"
+  },
+  {
+    "id": "21272b11-28a1-4bb5-b258-b55645757a7f",
+    "name": "Inverse Secondary",
+    "light": "rgb(122, 122, 122)",
+    "dark": null,
+    "token": "var(--token-21272b11-28a1-4bb5-b258-b55645757a7f)"
+  },
+  {
+    "id": "396c88c5-8fb8-4eb2-af4a-123de7892d53",
+    "name": "Inverse Soft",
+    "light": "rgb(178, 178, 178)",
+    "dark": null,
+    "token": "var(--token-396c88c5-8fb8-4eb2-af4a-123de7892d53)"
+  },
+  {
+    "id": "c8815fe3-2794-4735-810f-9a774a6b4695",
+    "name": "Ink",
+    "light": "rgb(13, 13, 12)",
+    "dark": null,
+    "token": "var(--token-c8815fe3-2794-4735-810f-9a774a6b4695)"
+  },
+  {
+    "id": "fecf28d9-defd-4304-9432-a8e57ab9bce5",
+    "name": "Inverse",
+    "light": "rgb(243, 242, 238)",
+    "dark": null,
+    "token": "var(--token-fecf28d9-defd-4304-9432-a8e57ab9bce5)"
+  },
+  {
+    "id": "e3c422f9-baf0-4516-a5ed-d75535787a97",
+    "name": "Paper",
+    "light": "rgb(255, 255, 255)",
+    "dark": null,
+    "token": "var(--token-e3c422f9-baf0-4516-a5ed-d75535787a97)"
+  },
+  {
+    "id": "6357685c-4454-42c6-8f2b-74ffea638538",
+    "name": "Text",
+    "light": "rgb(110, 107, 100)",
+    "dark": null,
+    "token": "var(--token-6357685c-4454-42c6-8f2b-74ffea638538)"
+  },
+  {
+    "id": "b9a04397-2cef-45fd-8cde-6be382bba56f",
+    "name": "Text Strong",
+    "light": "rgb(42, 41, 38)",
+    "dark": null,
+    "token": "var(--token-b9a04397-2cef-45fd-8cde-6be382bba56f)"
+  },
+  {
+    "id": "fc9d4b9d-b134-4e88-b712-7f95768d1b0f",
+    "name": "Ink Pure",
+    "light": "rgb(0, 0, 0)",
+    "dark": null,
+    "token": "var(--token-fc9d4b9d-b134-4e88-b712-7f95768d1b0f)"
+  }
+]

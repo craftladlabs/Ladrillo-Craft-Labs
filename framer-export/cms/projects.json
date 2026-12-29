@@ -1,0 +1,253 @@
+{
+  "id": "sIY_5gtVi",
+  "name": "Projects",
+  "fields": [
+    {
+      "id": "lUcTx9zF_",
+      "name": "Project Name",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "AL2tbKbPu",
+      "name": "Slug",
+      "type": "slug",
+      "initialValue": "",
+      "associatedStringVariable": "lUcTx9zF_"
+    },
+    {
+      "required": false,
+      "initialValue": "C",
+      "type": "string",
+      "name": "Mark",
+      "id": "gU60AK0z6"
+    },
+    {
+      "id": "eLdyrSDan",
+      "name": "Category",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "X8DdjkI_Q",
+      "name": "Services",
+      "type": "string",
+      "initialValue": "",
+      "options": {
+        "displayTextArea": true
+      },
+      "required": true
+    },
+    {
+      "id": "da_YD2WGj",
+      "name": "Summary",
+      "type": "string",
+      "initialValue": "",
+      "options": {
+        "displayTextArea": true
+      },
+      "required": true
+    },
+    {
+      "id": "Wu4iQxc4k",
+      "name": "Metric",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "cr_tLJbOP",
+      "name": "Metric Label",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "LRuXElvdt",
+      "name": "Project Color",
+      "type": "color",
+      "initialValue": "#0047FF"
+    },
+    {
+      "id": "lPLeTYMAA",
+      "type": "boolean",
+      "name": "Featured",
+      "initialValue": false
+    },
+    {
+      "id": "VCqveiCxG",
+      "type": "divider",
+      "name": "Project Page"
+    },
+    {
+      "id": "uo4_BDGVF",
+      "name": "Image 01",
+      "type": "image",
+      "required": true
+    },
+    {
+      "id": "jIxkQ9fzy",
+      "name": "Image 02",
+      "type": "image",
+      "required": true
+    },
+    {
+      "id": "xt3rnPMX4",
+      "name": "Description 01",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    },
+    {
+      "id": "W6nW0rl4U",
+      "name": "Description 02",
+      "type": "string",
+      "initialValue": "",
+      "required": true
+    }
+  ],
+  "items": [
+    {
+      "id": "Ott6JG42W",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "sIY_5gtVi",
+      "$parentId": "sIY_5gtVi",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__lUcTx9zF_": "Eon Works",
+      "$control__AL2tbKbPu": "eon-works",
+      "$control__gU60AK0z6": "E",
+      "$control__eLdyrSDan": "Circular materials",
+      "$control__X8DdjkI_Q": "Brand strategy · Digital commerce · Framer",
+      "$control__da_YD2WGj": "A material-first brand and commerce system for a studio shaping circular interiors.",
+      "$control__Wu4iQxc4k": "One system",
+      "$control__cr_tLJbOP": "From material story to specification",
+      "$control__LRuXElvdt": "rgb(242, 201, 76)",
+      "$control__lPLeTYMAA": true,
+      "$control__uo4_BDGVF": "data:framer/asset-reference,maORqAqSB8dYGOfYJUZIFf85LhY.png?originalFilename=imported.png&width=1672&height=941",
+      "$control__jIxkQ9fzy": "data:framer/asset-reference,zttPTwmQGldZyLaoEhOiMUqIu7E.png?originalFilename=imported.png&width=1672&height=941",
+      "$control__xt3rnPMX4": "Eon Works needed one clear story for designers, specifiers, and curious customers. We built the identity around material intelligence, then translated it into a tactile digital catalogue that rewards exploration without slowing down decisions.",
+      "$control__W6nW0rl4U": "The modular commerce system connects origin, finish, performance, and availability on every product page. Bold colour and strict hierarchy keep the experience expressive while giving the sales team a practical tool for everyday conversations.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "jWC49SWRl",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "sIY_5gtVi",
+      "$parentId": "sIY_5gtVi",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__lUcTx9zF_": "Atelier Miro",
+      "$control__AL2tbKbPu": "atelier-miro",
+      "$control__gU60AK0z6": "A",
+      "$control__eLdyrSDan": "Cultural platform",
+      "$control__X8DdjkI_Q": "Creative direction · Editorial design · Development",
+      "$control__da_YD2WGj": "A living digital exhibition space for new commissions, conversations, and ideas in motion.",
+      "$control__Wu4iQxc4k": "Always on",
+      "$control__cr_tLJbOP": "A digital space that evolves with the programme",
+      "$control__LRuXElvdt": "rgb(255, 92, 122)",
+      "$control__lPLeTYMAA": true,
+      "$control__uo4_BDGVF": "data:framer/asset-reference,105Q12eObLyxoELDIz4eSWaqj4.png?originalFilename=imported.png&width=1672&height=941",
+      "$control__jIxkQ9fzy": "data:framer/asset-reference,YuQKRZftIszgqZwXnAWyFfjxU.png?originalFilename=imported.png&width=1672&height=941",
+      "$control__xt3rnPMX4": "Atelier Miro brings exhibitions, essays, and public programmes into one editorial rhythm. The new direction treats every commission as a distinct world while maintaining a recognisable structure across the wider archive.",
+      "$control__W6nW0rl4U": "Flexible story formats let the team publish quickly without flattening the character of the work. Layered media, generous typography, and purposeful motion give the programme a sense of presence long after visitors leave the physical space.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "RTLNSJOfj",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "sIY_5gtVi",
+      "$parentId": "sIY_5gtVi",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__lUcTx9zF_": "Halcyon",
+      "$control__AL2tbKbPu": "halcyon",
+      "$control__gU60AK0z6": "H",
+      "$control__eLdyrSDan": "Financial infrastructure",
+      "$control__X8DdjkI_Q": "Positioning · Product story · Motion system",
+      "$control__da_YD2WGj": "A sharper launch experience that makes financial infrastructure feel clear, credible, and ready to scale.",
+      "$control__Wu4iQxc4k": "Live",
+      "$control__cr_tLJbOP": "One story across product and platform",
+      "$control__LRuXElvdt": "rgb(102, 115, 255)",
+      "$control__lPLeTYMAA": true,
+      "$control__uo4_BDGVF": "data:framer/asset-reference,VCh4n9owV2q31cGnv5phsBYpQIg.png?originalFilename=imported.png&width=1672&height=941",
+      "$control__jIxkQ9fzy": "data:framer/asset-reference,duuMp0aETOBLFD7DDi2NgTULI.png?originalFilename=imported.png&width=1672&height=941",
+      "$control__xt3rnPMX4": "Halcyon connects complex financial operations behind a calm, direct interface. We clarified the positioning, organised the product story around real decision moments, and created a launch system that feels technical without becoming opaque.",
+      "$control__W6nW0rl4U": "An editorial grid carries the narrative from high-level value to detailed product flows. Reflective colour, precise diagrams, and restrained motion create momentum while preserving the confidence expected from an infrastructure partner.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "uuCgSw1bJ",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "sIY_5gtVi",
+      "$parentId": "sIY_5gtVi",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__lUcTx9zF_": "Fieldnote",
+      "$control__AL2tbKbPu": "fieldnote",
+      "$control__gU60AK0z6": "F",
+      "$control__eLdyrSDan": "Climate intelligence",
+      "$control__X8DdjkI_Q": "Brand system · Product design · Development",
+      "$control__da_YD2WGj": "A modular identity and product experience for teams turning environmental signals into action.",
+      "$control__Wu4iQxc4k": "Signal → action",
+      "$control__cr_tLJbOP": "A clearer climate workflow",
+      "$control__LRuXElvdt": "rgb(56, 201, 146)",
+      "$control__lPLeTYMAA": true,
+      "$control__uo4_BDGVF": "data:framer/asset-reference,WfW2tIZvpI0QEqNtuCPJjpQ0Lk.png?originalFilename=imported.png&width=1672&height=941",
+      "$control__jIxkQ9fzy": "data:framer/asset-reference,IoLgx0DGFMTK9dOCEGE0mOJflCQ.png?originalFilename=imported.png&width=1672&height=941",
+      "$control__xt3rnPMX4": "Fieldnote turns scattered environmental signals into a deliberate visual system. The interface prioritises hierarchy, traceability, and calm decision-making for teams working across operations, policy, and reporting.",
+      "$control__W6nW0rl4U": "A shared product language connects dashboards, reports, and stakeholder updates. Vivid data states make change visible at a glance, while the underlying system stays flexible enough to grow with new regions, sources, and use cases.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "N9EkKfNI_",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "sIY_5gtVi",
+      "$parentId": "sIY_5gtVi",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__lUcTx9zF_": "Luma Care",
+      "$control__AL2tbKbPu": "luma-care",
+      "$control__gU60AK0z6": "L",
+      "$control__eLdyrSDan": "Digital health",
+      "$control__X8DdjkI_Q": "Positioning · UX research · Interface system",
+      "$control__da_YD2WGj": "A calmer care journey designed around clarity, reassurance, and informed action.",
+      "$control__Wu4iQxc4k": "24/7",
+      "$control__cr_tLJbOP": "Guidance across the care journey",
+      "$control__LRuXElvdt": "rgb(255, 122, 61)",
+      "$control__lPLeTYMAA": true,
+      "$control__uo4_BDGVF": "data:framer/asset-reference,pPiRlrE1HGZgAMGMHa3xEYi1ec.png?originalFilename=imported.png&width=1672&height=941",
+      "$control__jIxkQ9fzy": "data:framer/asset-reference,xouliAfWg4a1j1hhoIRZv5KwnEw.png?originalFilename=imported.png&width=1672&height=941",
+      "$control__xt3rnPMX4": "Luma Care reframes a sensitive digital journey around clarity and reassurance. Research insights were translated into a warm, structured interface that helps members understand what happens next without adding cognitive load.",
+      "$control__W6nW0rl4U": "Accessible language, predictable interactions, and expressive moments of colour make the service feel both human and dependable. The design system supports onboarding, care plans, and follow-up while giving the team room to introduce new services.",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ]
+}

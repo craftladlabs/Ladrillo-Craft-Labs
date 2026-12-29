@@ -1,0 +1,3948 @@
+{
+  "id": "BTX3kbY68",
+  "type": "WebPageNode",
+  "name": "Project",
+  "$breakpoints": [
+    {
+      "id": "Lo5eEBnkj",
+      "name": "Desktop",
+      "mediaQueryRange": "(min-width: 1200px)"
+    },
+    {
+      "id": "CfwXDoFGL",
+      "name": "Tablet",
+      "mediaQueryRange": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "id": "MONe6x4w2",
+      "name": "Phone",
+      "mediaQueryRange": "(max-width: 809.98px)"
+    }
+  ],
+  "$layoutTemplateDisplayName": "Subpages",
+  "$layoutTemplateId": "OF7SRpWA4",
+  "$parentId": "sn7IXw6X9",
+  "layoutTemplate": "OF7SRpWA4",
+  "metadata": {
+    "title": "{{Project Name}} — Contora",
+    "description": "{{Summary}}",
+    "socialImage": "data:framer/asset-reference,X0R1bF9WijaTCk8az5Gu9cei8.png?originalFilename=c1.png&width=1200&height=630"
+  },
+  "path": "/work/:sIY_5gtVi",
+  "variables": [],
+  "children": [
+    {
+      "id": "Lo5eEBnkj",
+      "type": "FrameNode",
+      "name": "Desktop",
+      "$groundNodeId": "Lo5eEBnkj",
+      "$isPrimary": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(min-width: 1200px)",
+        "name": "Desktop"
+      },
+      "$scopeId": "BTX3kbY68",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "1200px",
+      "children": [
+        {
+          "id": "dR_DNTgyR",
+          "type": "FrameNode",
+          "name": "Project Page Shell",
+          "$groundNodeId": "Lo5eEBnkj",
+          "$mediaQuery": {
+            "range": "(min-width: 1200px)",
+            "name": "Desktop"
+          },
+          "$scopeId": "BTX3kbY68",
+          "gap": "0px",
+          "height": "auto",
+          "layout": "stack",
+          "overflow": "clip",
+          "padding": "0px 0px 24px 0px",
+          "paddingBottom": "24px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "hSXPOmVs_",
+              "type": "FrameNode",
+              "name": "Project Introduction",
+              "$groundNodeId": "Lo5eEBnkj",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "BTX3kbY68",
+              "borderBottom": "1px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "0px",
+              "gap": "64px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1920px",
+              "overflow": "clip",
+              "padding": "176px 32px 96px 32px",
+              "paddingBottom": "96px",
+              "paddingLeft": "32px",
+              "paddingRight": "32px",
+              "paddingTop": "176px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "95%",
+              "children": [
+                {
+                  "id": "PFpsmJZ8l",
+                  "type": "FrameNode",
+                  "name": "Project Kicker",
+                  "$groundNodeId": "Lo5eEBnkj",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "BTX3kbY68",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "space-between",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "RStuJBj5r",
+                      "type": "RichTextNode",
+                      "name": "Category",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "eLdyrSDan",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "auto",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "uomnfCDrG",
+                      "type": "RichTextNode",
+                      "name": "Page Label",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Case study / 01",
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "v:uomnfCDrG:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:uomnfCDrG:n1",
+                              "type": "TextRun",
+                              "text": "Case study / 01",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "ZGPN4i0QB",
+                  "type": "RichTextNode",
+                  "name": "Project Title",
+                  "$groundNodeId": "Lo5eEBnkj",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "BTX3kbY68",
+                  "textStylePreset": "u6zvQPzzQ",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "h1",
+                  "text": {
+                    "type": "reference",
+                    "id": "lUcTx9zF_",
+                    "providerId": "BTX3kbY68"
+                  },
+                  "width": "1fr",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "Z_LOLVkB2",
+                  "type": "FrameNode",
+                  "name": "Project Overview Grid",
+                  "$groundNodeId": "Lo5eEBnkj",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "BTX3kbY68",
+                  "gap": "24px",
+                  "gridAlignment": "center",
+                  "gridColumnCount": 12,
+                  "gridColumnMinWidth": "40px",
+                  "gridRowCount": 1,
+                  "gridRowHeight": "200px",
+                  "gridRowHeightType": "auto",
+                  "height": "auto",
+                  "layout": "grid",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "KY47ci6PB",
+                      "type": "RichTextNode",
+                      "name": "Summary",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "gridItemColumnSpan": 7,
+                      "height": "1fr",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "da_YD2WGj",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "UwKnU42HJ",
+                      "type": "FrameNode",
+                      "name": "Grid Spacer",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "gridItemColumnSpan": 1,
+                      "height": "1px",
+                      "position": "relative",
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -0.5,
+                        "width": 200,
+                        "height": 1
+                      }
+                    },
+                    {
+                      "id": "bnEZWxO7N",
+                      "type": "FrameNode",
+                      "name": "Project Meta",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "borderBottom": "0px",
+                      "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+                      "borderLeft": "0px",
+                      "borderRight": "0px",
+                      "borderStyle": "solid",
+                      "borderTop": "1px",
+                      "gap": "24px",
+                      "gridItemColumnSpan": 4,
+                      "height": "1fr",
+                      "layout": "stack",
+                      "padding": "16px 0px 0px 0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "16px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "smUlELow1",
+                          "type": "RichTextNode",
+                          "name": "Services",
+                          "$groundNodeId": "Lo5eEBnkj",
+                          "$mediaQuery": {
+                            "range": "(min-width: 1200px)",
+                            "name": "Desktop"
+                          },
+                          "$scopeId": "BTX3kbY68",
+                          "textStylePreset": "QILN05JCQ",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": {
+                            "type": "reference",
+                            "id": "X8DdjkI_Q",
+                            "providerId": "BTX3kbY68"
+                          },
+                          "width": "1fr",
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "XO1X8vEs7",
+                          "type": "FrameNode",
+                          "name": "Outcome",
+                          "$groundNodeId": "Lo5eEBnkj",
+                          "$mediaQuery": {
+                            "range": "(min-width: 1200px)",
+                            "name": "Desktop"
+                          },
+                          "$scopeId": "BTX3kbY68",
+                          "gap": "8px",
+                          "height": "auto",
+                          "layout": "stack",
+                          "padding": "0px",
+                          "paddingBottom": "0px",
+                          "paddingLeft": "0px",
+                          "paddingRight": "0px",
+                          "paddingTop": "0px",
+                          "position": "relative",
+                          "stackAlignment": "start",
+                          "stackDirection": "vertical",
+                          "stackDistribution": "start",
+                          "stackWrapEnabled": false,
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "HUItyHAuH",
+                              "type": "RichTextNode",
+                              "name": "Metric",
+                              "$groundNodeId": "Lo5eEBnkj",
+                              "$mediaQuery": {
+                                "range": "(min-width: 1200px)",
+                                "name": "Desktop"
+                              },
+                              "$scopeId": "BTX3kbY68",
+                              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                              "textStylePreset": "Usad4_kZl",
+                              "height": "auto",
+                              "position": "relative",
+                              "tag": "p",
+                              "text": {
+                                "type": "reference",
+                                "id": "Wu4iQxc4k",
+                                "providerId": "BTX3kbY68"
+                              },
+                              "width": "auto",
+                              "$rect": {
+                                "x": -100,
+                                "y": -100,
+                                "width": 200,
+                                "height": 200
+                              }
+                            },
+                            {
+                              "id": "FTrf8K576",
+                              "type": "RichTextNode",
+                              "name": "Metric Label",
+                              "$groundNodeId": "Lo5eEBnkj",
+                              "$mediaQuery": {
+                                "range": "(min-width: 1200px)",
+                                "name": "Desktop"
+                              },
+                              "$scopeId": "BTX3kbY68",
+                              "textStylePreset": "JQg7H5EAd",
+                              "height": "auto",
+                              "position": "relative",
+                              "tag": "p",
+                              "text": {
+                                "type": "reference",
+                                "id": "cr_tLJbOP",
+                                "providerId": "BTX3kbY68"
+                              },
+                              "width": "auto",
+                              "$rect": {
+                                "x": -100,
+                                "y": -100,
+                                "width": 200,
+                                "height": 200
+                              }
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            },
+            {
+              "id": "nNIpqoLZX",
+              "type": "FrameNode",
+              "name": "Project Media 01",
+              "$groundNodeId": "Lo5eEBnkj",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "BTX3kbY68",
+              "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+              "gap": "0px 24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 12,
+              "gridColumnMinWidth": "40px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "maxWidth": "1920px",
+              "padding": "96px 32px 96px 32px",
+              "paddingBottom": "96px",
+              "paddingLeft": "32px",
+              "paddingRight": "32px",
+              "paddingTop": "96px",
+              "position": "relative",
+              "width": "95%",
+              "children": [
+                {
+                  "id": "MJzdlaFup",
+                  "type": "FrameNode",
+                  "name": "Image 01",
+                  "$groundNodeId": "Lo5eEBnkj",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "BTX3kbY68",
+                  "fill": {
+                    "type": "reference",
+                    "id": "uo4_BDGVF",
+                    "providerId": "BTX3kbY68"
+                  },
+                  "gridItemColumnSpan": 8,
+                  "height": "620px",
+                  "overflow": "clip",
+                  "position": "relative",
+                  "width": "1fr",
+                  "$rect": {
+                    "x": -100,
+                    "y": -310,
+                    "width": 200,
+                    "height": 620
+                  }
+                },
+                {
+                  "id": "fA5x6Ou5E",
+                  "type": "FrameNode",
+                  "name": "Description 01",
+                  "$groundNodeId": "Lo5eEBnkj",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "BTX3kbY68",
+                  "borderBottom": "0px",
+                  "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+                  "borderLeft": "0px",
+                  "borderRight": "0px",
+                  "borderStyle": "solid",
+                  "borderTop": "1px",
+                  "gap": "96px",
+                  "gridItemColumnSpan": 4,
+                  "height": "1fr",
+                  "layout": "stack",
+                  "padding": "16px 0px 0px 0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "16px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "DZibXRhjq",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "01 / Context",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:DZibXRhjq:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:DZibXRhjq:n1",
+                              "type": "TextRun",
+                              "text": "01 / Context",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "XlXg_HNdV",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "xt3rnPMX4",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            },
+            {
+              "id": "O0E_oA8QV",
+              "type": "FrameNode",
+              "name": "Project Media 02",
+              "$groundNodeId": "Lo5eEBnkj",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "BTX3kbY68",
+              "borderBottom": "0px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "1px",
+              "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+              "gap": "0px 24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 12,
+              "gridColumnMinWidth": "40px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "maxWidth": "1920px",
+              "padding": "96px 32px 96px 32px",
+              "paddingBottom": "96px",
+              "paddingLeft": "32px",
+              "paddingRight": "32px",
+              "paddingTop": "96px",
+              "position": "relative",
+              "width": "95%",
+              "children": [
+                {
+                  "id": "lW8xOy8HI",
+                  "type": "FrameNode",
+                  "name": "Description 02",
+                  "$groundNodeId": "Lo5eEBnkj",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "BTX3kbY68",
+                  "borderBottom": "0px",
+                  "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+                  "borderLeft": "0px",
+                  "borderRight": "0px",
+                  "borderStyle": "solid",
+                  "borderTop": "1px",
+                  "gap": "96px",
+                  "gridItemColumnSpan": 4,
+                  "height": "1fr",
+                  "layout": "stack",
+                  "padding": "16px 0px 0px 0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "16px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "FgAvqmbT1",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "02 / System",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:FgAvqmbT1:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:FgAvqmbT1:n1",
+                              "type": "TextRun",
+                              "text": "02 / System",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "iGANeUVm1",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "W6nW0rl4U",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "FkLedJXvP",
+                  "type": "FrameNode",
+                  "name": "Image 02",
+                  "$groundNodeId": "Lo5eEBnkj",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "BTX3kbY68",
+                  "fill": {
+                    "type": "reference",
+                    "id": "jIxkQ9fzy",
+                    "providerId": "BTX3kbY68"
+                  },
+                  "gridItemColumnSpan": 8,
+                  "height": "620px",
+                  "overflow": "clip",
+                  "position": "relative",
+                  "width": "1fr",
+                  "$rect": {
+                    "x": -100,
+                    "y": -310,
+                    "width": 200,
+                    "height": 620
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            },
+            {
+              "id": "kHIgN1GLH",
+              "type": "FrameNode",
+              "name": "Project Footer",
+              "$groundNodeId": "Lo5eEBnkj",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "BTX3kbY68",
+              "borderBottom": "1px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "1px",
+              "fill": "var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b)",
+              "gap": "48px",
+              "height": "auto",
+              "htmlTag": "section",
+              "layout": "stack",
+              "maxWidth": "1920px",
+              "padding": "48px 32px 64px 32px",
+              "paddingBottom": "64px",
+              "paddingLeft": "32px",
+              "paddingRight": "32px",
+              "paddingTop": "48px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "95%",
+              "children": [
+                {
+                  "id": "ADAA46FtL",
+                  "type": "FrameNode",
+                  "name": "Footer Head",
+                  "$groundNodeId": "Lo5eEBnkj",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "BTX3kbY68",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "space-between",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "Qi5kmw7dY",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "wT3_zpGnD",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h3",
+                      "text": "Selected work",
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "v:Qi5kmw7dY:n0",
+                          "type": "TextBlock",
+                          "tag": "h3",
+                          "textStylePreset": "wT3_zpGnD",
+                          "children": [
+                            {
+                              "id": "v:Qi5kmw7dY:n1",
+                              "type": "TextRun",
+                              "text": "Selected work",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "w99O8cAHY",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "cursor": "pointer",
+                      "textAlignment": "start",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "link": {
+                        "href": "/work",
+                        "openInNewTab": false,
+                        "smoothScroll": false,
+                        "rel": ""
+                      },
+                      "linkStylePreset": "BmwJsiX6X",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Back to all projects ↗",
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "v:w99O8cAHY:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textAlignment": "start",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:w99O8cAHY:n1",
+                              "type": "TextRun",
+                              "text": "Back to all projects ↗",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "link": {
+                                "href": "/work",
+                                "openInNewTab": false,
+                                "smoothScroll": false,
+                                "rel": ""
+                              },
+                              "linkStylePreset": "BmwJsiX6X"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "daqRBg2gV",
+                  "type": "FrameNode",
+                  "name": "Related Projects",
+                  "$groundNodeId": "Lo5eEBnkj",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "BTX3kbY68",
+                  "collectionList": {
+                    "collection": "sIY_5gtVi",
+                    "repeatedDescendantId": "Y66CC0vjI",
+                    "limit": 3,
+                    "filters": [
+                      {
+                        "variableId": {
+                          "type": "reference",
+                          "id": "AL2tbKbPu",
+                          "providerId": "daqRBg2gV"
+                        },
+                        "transforms": [
+                          {
+                            "name": "equals",
+                            "value": {
+                              "type": "reference",
+                              "id": "AL2tbKbPu",
+                              "providerId": "BTX3kbY68"
+                            }
+                          },
+                          {
+                            "name": "negate"
+                          }
+                        ]
+                      }
+                    ],
+                    "filtersOperator": "and"
+                  },
+                  "gap": "24px",
+                  "gridAlignment": "center",
+                  "gridColumnCount": 3,
+                  "gridColumnMinWidth": "50px",
+                  "height": "auto",
+                  "layout": "grid",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "Y66CC0vjI",
+                      "type": "FrameNode",
+                      "name": "Related Project Item",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "cursor": "pointer",
+                      "gap": "0px",
+                      "height": "auto",
+                      "htmlTag": "article",
+                      "layout": "stack",
+                      "link": {
+                        "href": "/work/:sIY_5gtVi",
+                        "collectionItem": {
+                          "type": "reference",
+                          "id": "AL2tbKbPu",
+                          "providerId": "daqRBg2gV"
+                        }
+                      },
+                      "overflow": "clip",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "imZ6n0tqA",
+                          "type": "ComponentInstanceNode",
+                          "name": "Project Card",
+                          "$componentDisplayName": "Project Card",
+                          "$groundNodeId": "Lo5eEBnkj",
+                          "$mediaQuery": {
+                            "range": "(min-width: 1200px)",
+                            "name": "Desktop"
+                          },
+                          "$scopeId": "BTX3kbY68",
+                          "paginationVariants": null,
+                          "component": "iGqO2oeMs",
+                          "height": "auto",
+                          "position": "relative",
+                          "width": "1fr",
+                          "$control__variant": "D69itY7r2",
+                          "$control__UBsWqsg8o": {
+                            "type": "reference",
+                            "id": "lUcTx9zF_",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__cvbNGKFnc": {
+                            "type": "reference",
+                            "id": "eLdyrSDan",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__OWt9YDfxW": {
+                            "type": "reference",
+                            "id": "X8DdjkI_Q",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__v7pQeQR_s": {
+                            "type": "reference",
+                            "id": "da_YD2WGj",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__x9IVw2yW9": {
+                            "type": "reference",
+                            "id": "Wu4iQxc4k",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__fNTV3_AQd": {
+                            "type": "reference",
+                            "id": "cr_tLJbOP",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__vO9dcohSX": {
+                            "type": "reference",
+                            "id": "LRuXElvdt",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__bncxfEqbJ": {
+                            "type": "reference",
+                            "id": "uo4_BDGVF",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__z1ZVWuaau": {
+                            "type": "reference",
+                            "id": "gU60AK0z6",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "Sg60Lt7TI",
+                      "type": "FrameNode",
+                      "name": "Related Empty State",
+                      "$groundNodeId": "Lo5eEBnkj",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "BTX3kbY68",
+                      "gap": "8px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "padding": "24px 0px 24px 0px",
+                      "paddingBottom": "24px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "24px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "visible": {
+                        "from": {
+                          "type": "reference",
+                          "id": "daqRBg2gV-item-count"
+                        },
+                        "transforms": [
+                          {
+                            "name": "equals",
+                            "value": 0
+                          }
+                        ]
+                      },
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "WbVVVqnhZ",
+                          "type": "RichTextNode",
+                          "name": "Empty State Copy",
+                          "$groundNodeId": "Lo5eEBnkj",
+                          "$mediaQuery": {
+                            "range": "(min-width: 1200px)",
+                            "name": "Desktop"
+                          },
+                          "$scopeId": "BTX3kbY68",
+                          "textStylePreset": "QILN05JCQ",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "More case studies are on the way. Browse the full archive in the meantime.",
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:WbVVVqnhZ:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textStylePreset": "QILN05JCQ",
+                              "children": [
+                                {
+                                  "id": "v:WbVVVqnhZ:n1",
+                                  "type": "TextRun",
+                                  "text": "More case studies are on the way. Browse the full archive in the meantime.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 200
+      }
+    },
+    {
+      "id": "CfwXDoFGL",
+      "type": "FrameNode",
+      "name": "Tablet",
+      "$groundNodeId": "CfwXDoFGL",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+        "name": "Tablet"
+      },
+      "$originalId": "Lo5eEBnkj",
+      "$scopeId": "BTX3kbY68",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "left": "1300px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "810px",
+      "children": [
+        {
+          "id": "CfwXDoFGLdR_DNTgyR",
+          "type": "FrameNode",
+          "name": "Project Page Shell",
+          "$groundNodeId": "CfwXDoFGL",
+          "$mediaQuery": {
+            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+            "name": "Tablet"
+          },
+          "$originalId": "dR_DNTgyR",
+          "$replicaId": "CfwXDoFGL",
+          "$scopeId": "BTX3kbY68",
+          "gap": "0px",
+          "height": "auto",
+          "layout": "stack",
+          "overflow": "clip",
+          "padding": "0px 0px 24px 0px",
+          "paddingBottom": "24px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "CfwXDoFGLhSXPOmVs_",
+              "type": "FrameNode",
+              "name": "Project Introduction",
+              "$groundNodeId": "CfwXDoFGL",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "hSXPOmVs_",
+              "$replicaId": "CfwXDoFGL",
+              "$scopeId": "BTX3kbY68",
+              "borderBottom": "1px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "0px",
+              "gap": "48px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1920px",
+              "overflow": "clip",
+              "padding": "144px 24px 72px 24px",
+              "paddingBottom": "72px",
+              "paddingLeft": "24px",
+              "paddingRight": "24px",
+              "paddingTop": "144px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "95%",
+              "children": [
+                {
+                  "id": "CfwXDoFGLPFpsmJZ8l",
+                  "type": "FrameNode",
+                  "name": "Project Kicker",
+                  "$groundNodeId": "CfwXDoFGL",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "PFpsmJZ8l",
+                  "$replicaId": "CfwXDoFGL",
+                  "$scopeId": "BTX3kbY68",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "space-between",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "CfwXDoFGLRStuJBj5r",
+                      "type": "RichTextNode",
+                      "name": "Category",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "RStuJBj5r",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "eLdyrSDan",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "auto",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "CfwXDoFGLuomnfCDrG",
+                      "type": "RichTextNode",
+                      "name": "Page Label",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "uomnfCDrG",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Case study / 01",
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "v:CfwXDoFGLuomnfCDrG:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:CfwXDoFGLuomnfCDrG:n1",
+                              "type": "TextRun",
+                              "text": "Case study / 01",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "CfwXDoFGLZGPN4i0QB",
+                  "type": "RichTextNode",
+                  "name": "Project Title",
+                  "$groundNodeId": "CfwXDoFGL",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "ZGPN4i0QB",
+                  "$replicaId": "CfwXDoFGL",
+                  "$scopeId": "BTX3kbY68",
+                  "textStylePreset": "u6zvQPzzQ",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "h1",
+                  "text": {
+                    "type": "reference",
+                    "id": "lUcTx9zF_",
+                    "providerId": "BTX3kbY68"
+                  },
+                  "width": "1fr",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "CfwXDoFGLZ_LOLVkB2",
+                  "type": "FrameNode",
+                  "name": "Project Overview Grid",
+                  "$groundNodeId": "CfwXDoFGL",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "Z_LOLVkB2",
+                  "$replicaId": "CfwXDoFGL",
+                  "$scopeId": "BTX3kbY68",
+                  "gap": "20px",
+                  "gridAlignment": "center",
+                  "gridColumnCount": 8,
+                  "gridColumnMinWidth": "40px",
+                  "gridRowCount": 1,
+                  "gridRowHeight": "200px",
+                  "gridRowHeightType": "auto",
+                  "height": "auto",
+                  "layout": "grid",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "CfwXDoFGLKY47ci6PB",
+                      "type": "RichTextNode",
+                      "name": "Summary",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "KY47ci6PB",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "textAlignment": "start",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "gridItemColumnSpan": 5,
+                      "height": "1fr",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "da_YD2WGj",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "CfwXDoFGLUwKnU42HJ",
+                      "type": "FrameNode",
+                      "name": "Grid Spacer",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "UwKnU42HJ",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "gridItemColumnSpan": 1,
+                      "height": "1px",
+                      "position": "relative",
+                      "visible": false,
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -0.5,
+                        "width": 200,
+                        "height": 1
+                      }
+                    },
+                    {
+                      "id": "CfwXDoFGLbnEZWxO7N",
+                      "type": "FrameNode",
+                      "name": "Project Meta",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "bnEZWxO7N",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "borderBottom": "0px",
+                      "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+                      "borderLeft": "0px",
+                      "borderRight": "0px",
+                      "borderStyle": "solid",
+                      "borderTop": "1px",
+                      "gap": "24px",
+                      "gridItemColumnSpan": 3,
+                      "height": "1fr",
+                      "layout": "stack",
+                      "padding": "16px 0px 0px 0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "16px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "CfwXDoFGLsmUlELow1",
+                          "type": "RichTextNode",
+                          "name": "Services",
+                          "$groundNodeId": "CfwXDoFGL",
+                          "$mediaQuery": {
+                            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                            "name": "Tablet"
+                          },
+                          "$originalId": "smUlELow1",
+                          "$replicaId": "CfwXDoFGL",
+                          "$scopeId": "BTX3kbY68",
+                          "textStylePreset": "QILN05JCQ",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": {
+                            "type": "reference",
+                            "id": "X8DdjkI_Q",
+                            "providerId": "BTX3kbY68"
+                          },
+                          "width": "1fr",
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "CfwXDoFGLXO1X8vEs7",
+                          "type": "FrameNode",
+                          "name": "Outcome",
+                          "$groundNodeId": "CfwXDoFGL",
+                          "$mediaQuery": {
+                            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                            "name": "Tablet"
+                          },
+                          "$originalId": "XO1X8vEs7",
+                          "$replicaId": "CfwXDoFGL",
+                          "$scopeId": "BTX3kbY68",
+                          "gap": "8px",
+                          "height": "auto",
+                          "layout": "stack",
+                          "padding": "0px",
+                          "paddingBottom": "0px",
+                          "paddingLeft": "0px",
+                          "paddingRight": "0px",
+                          "paddingTop": "0px",
+                          "position": "relative",
+                          "stackAlignment": "start",
+                          "stackDirection": "vertical",
+                          "stackDistribution": "start",
+                          "stackWrapEnabled": false,
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "CfwXDoFGLHUItyHAuH",
+                              "type": "RichTextNode",
+                              "name": "Metric",
+                              "$groundNodeId": "CfwXDoFGL",
+                              "$mediaQuery": {
+                                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                                "name": "Tablet"
+                              },
+                              "$originalId": "HUItyHAuH",
+                              "$replicaId": "CfwXDoFGL",
+                              "$scopeId": "BTX3kbY68",
+                              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                              "textStylePreset": "Usad4_kZl",
+                              "height": "auto",
+                              "position": "relative",
+                              "tag": "p",
+                              "text": {
+                                "type": "reference",
+                                "id": "Wu4iQxc4k",
+                                "providerId": "BTX3kbY68"
+                              },
+                              "width": "auto",
+                              "$rect": {
+                                "x": -100,
+                                "y": -100,
+                                "width": 200,
+                                "height": 200
+                              }
+                            },
+                            {
+                              "id": "CfwXDoFGLFTrf8K576",
+                              "type": "RichTextNode",
+                              "name": "Metric Label",
+                              "$groundNodeId": "CfwXDoFGL",
+                              "$mediaQuery": {
+                                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                                "name": "Tablet"
+                              },
+                              "$originalId": "FTrf8K576",
+                              "$replicaId": "CfwXDoFGL",
+                              "$scopeId": "BTX3kbY68",
+                              "textStylePreset": "JQg7H5EAd",
+                              "height": "auto",
+                              "position": "relative",
+                              "tag": "p",
+                              "text": {
+                                "type": "reference",
+                                "id": "cr_tLJbOP",
+                                "providerId": "BTX3kbY68"
+                              },
+                              "width": "auto",
+                              "$rect": {
+                                "x": -100,
+                                "y": -100,
+                                "width": 200,
+                                "height": 200
+                              }
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            },
+            {
+              "id": "CfwXDoFGLnNIpqoLZX",
+              "type": "FrameNode",
+              "name": "Project Media 01",
+              "$groundNodeId": "CfwXDoFGL",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "nNIpqoLZX",
+              "$replicaId": "CfwXDoFGL",
+              "$scopeId": "BTX3kbY68",
+              "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+              "gap": "0px 20px",
+              "gridAlignment": "center",
+              "gridColumnCount": 8,
+              "gridColumnMinWidth": "40px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "maxWidth": "1920px",
+              "padding": "72px 24px 72px 24px",
+              "paddingBottom": "72px",
+              "paddingLeft": "24px",
+              "paddingRight": "24px",
+              "paddingTop": "72px",
+              "position": "relative",
+              "width": "95%",
+              "children": [
+                {
+                  "id": "CfwXDoFGLMJzdlaFup",
+                  "type": "FrameNode",
+                  "name": "Image 01",
+                  "$groundNodeId": "CfwXDoFGL",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "MJzdlaFup",
+                  "$replicaId": "CfwXDoFGL",
+                  "$scopeId": "BTX3kbY68",
+                  "fill": {
+                    "type": "reference",
+                    "id": "uo4_BDGVF",
+                    "providerId": "BTX3kbY68"
+                  },
+                  "gridItemColumnSpan": 5,
+                  "height": "520px",
+                  "overflow": "clip",
+                  "position": "relative",
+                  "width": "1fr",
+                  "$rect": {
+                    "x": -100,
+                    "y": -260,
+                    "width": 200,
+                    "height": 520
+                  }
+                },
+                {
+                  "id": "CfwXDoFGLfA5x6Ou5E",
+                  "type": "FrameNode",
+                  "name": "Description 01",
+                  "$groundNodeId": "CfwXDoFGL",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "fA5x6Ou5E",
+                  "$replicaId": "CfwXDoFGL",
+                  "$scopeId": "BTX3kbY68",
+                  "borderBottom": "0px",
+                  "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+                  "borderLeft": "0px",
+                  "borderRight": "0px",
+                  "borderStyle": "solid",
+                  "borderTop": "1px",
+                  "gap": "48px",
+                  "gridItemColumnSpan": 3,
+                  "height": "1fr",
+                  "layout": "stack",
+                  "padding": "16px 0px 0px 0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "16px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "CfwXDoFGLDZibXRhjq",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "DZibXRhjq",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "01 / Context",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:CfwXDoFGLDZibXRhjq:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:CfwXDoFGLDZibXRhjq:n1",
+                              "type": "TextRun",
+                              "text": "01 / Context",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "CfwXDoFGLXlXg_HNdV",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "XlXg_HNdV",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "xt3rnPMX4",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            },
+            {
+              "id": "CfwXDoFGLO0E_oA8QV",
+              "type": "FrameNode",
+              "name": "Project Media 02",
+              "$groundNodeId": "CfwXDoFGL",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "O0E_oA8QV",
+              "$replicaId": "CfwXDoFGL",
+              "$scopeId": "BTX3kbY68",
+              "borderBottom": "0px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "1px",
+              "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+              "gap": "0px 20px",
+              "gridAlignment": "center",
+              "gridColumnCount": 8,
+              "gridColumnMinWidth": "40px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "maxWidth": "1920px",
+              "padding": "72px 24px 72px 24px",
+              "paddingBottom": "72px",
+              "paddingLeft": "24px",
+              "paddingRight": "24px",
+              "paddingTop": "72px",
+              "position": "relative",
+              "width": "95%",
+              "children": [
+                {
+                  "id": "CfwXDoFGLlW8xOy8HI",
+                  "type": "FrameNode",
+                  "name": "Description 02",
+                  "$groundNodeId": "CfwXDoFGL",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "lW8xOy8HI",
+                  "$replicaId": "CfwXDoFGL",
+                  "$scopeId": "BTX3kbY68",
+                  "borderBottom": "0px",
+                  "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+                  "borderLeft": "0px",
+                  "borderRight": "0px",
+                  "borderStyle": "solid",
+                  "borderTop": "1px",
+                  "gap": "48px",
+                  "gridItemColumnSpan": 3,
+                  "height": "1fr",
+                  "layout": "stack",
+                  "padding": "16px 0px 0px 0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "16px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "CfwXDoFGLFgAvqmbT1",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "FgAvqmbT1",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "02 / System",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:CfwXDoFGLFgAvqmbT1:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:CfwXDoFGLFgAvqmbT1:n1",
+                              "type": "TextRun",
+                              "text": "02 / System",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "CfwXDoFGLiGANeUVm1",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "iGANeUVm1",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "W6nW0rl4U",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "CfwXDoFGLFkLedJXvP",
+                  "type": "FrameNode",
+                  "name": "Image 02",
+                  "$groundNodeId": "CfwXDoFGL",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "FkLedJXvP",
+                  "$replicaId": "CfwXDoFGL",
+                  "$scopeId": "BTX3kbY68",
+                  "fill": {
+                    "type": "reference",
+                    "id": "jIxkQ9fzy",
+                    "providerId": "BTX3kbY68"
+                  },
+                  "gridItemColumnSpan": 5,
+                  "height": "520px",
+                  "overflow": "clip",
+                  "position": "relative",
+                  "width": "1fr",
+                  "$rect": {
+                    "x": -100,
+                    "y": -260,
+                    "width": 200,
+                    "height": 520
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            },
+            {
+              "id": "CfwXDoFGLkHIgN1GLH",
+              "type": "FrameNode",
+              "name": "Project Footer",
+              "$groundNodeId": "CfwXDoFGL",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "kHIgN1GLH",
+              "$replicaId": "CfwXDoFGL",
+              "$scopeId": "BTX3kbY68",
+              "borderBottom": "1px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "1px",
+              "fill": "var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b)",
+              "gap": "40px",
+              "height": "auto",
+              "htmlTag": "section",
+              "layout": "stack",
+              "maxWidth": "1920px",
+              "padding": "40px 24px 56px 24px",
+              "paddingBottom": "56px",
+              "paddingLeft": "24px",
+              "paddingRight": "24px",
+              "paddingTop": "40px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "95%",
+              "children": [
+                {
+                  "id": "CfwXDoFGLADAA46FtL",
+                  "type": "FrameNode",
+                  "name": "Footer Head",
+                  "$groundNodeId": "CfwXDoFGL",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "ADAA46FtL",
+                  "$replicaId": "CfwXDoFGL",
+                  "$scopeId": "BTX3kbY68",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "space-between",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "CfwXDoFGLQi5kmw7dY",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "Qi5kmw7dY",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "wT3_zpGnD",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h3",
+                      "text": "Selected work",
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "v:CfwXDoFGLQi5kmw7dY:n0",
+                          "type": "TextBlock",
+                          "tag": "h3",
+                          "textStylePreset": "wT3_zpGnD",
+                          "children": [
+                            {
+                              "id": "v:CfwXDoFGLQi5kmw7dY:n1",
+                              "type": "TextRun",
+                              "text": "Selected work",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "CfwXDoFGLw99O8cAHY",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "w99O8cAHY",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "cursor": "pointer",
+                      "textAlignment": "start",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "link": {
+                        "href": "/work",
+                        "openInNewTab": false,
+                        "smoothScroll": false,
+                        "rel": ""
+                      },
+                      "linkStylePreset": "BmwJsiX6X",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Back to all projects ↗",
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "v:CfwXDoFGLw99O8cAHY:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textAlignment": "start",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:CfwXDoFGLw99O8cAHY:n1",
+                              "type": "TextRun",
+                              "text": "Back to all projects ↗",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "link": {
+                                "href": "/work",
+                                "openInNewTab": false,
+                                "smoothScroll": false,
+                                "rel": ""
+                              },
+                              "linkStylePreset": "BmwJsiX6X"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "CfwXDoFGLdaqRBg2gV",
+                  "type": "FrameNode",
+                  "name": "Related Projects",
+                  "$groundNodeId": "CfwXDoFGL",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "daqRBg2gV",
+                  "$replicaId": "CfwXDoFGL",
+                  "$scopeId": "BTX3kbY68",
+                  "collectionList": {
+                    "collection": "sIY_5gtVi",
+                    "repeatedDescendantId": "Y66CC0vjI",
+                    "limit": 3,
+                    "filters": [
+                      {
+                        "variableId": {
+                          "type": "reference",
+                          "id": "AL2tbKbPu",
+                          "providerId": "daqRBg2gV"
+                        },
+                        "transforms": [
+                          {
+                            "name": "equals",
+                            "value": {
+                              "type": "reference",
+                              "id": "AL2tbKbPu",
+                              "providerId": "BTX3kbY68"
+                            }
+                          },
+                          {
+                            "name": "negate"
+                          }
+                        ]
+                      }
+                    ],
+                    "filtersOperator": "and"
+                  },
+                  "gap": "16px",
+                  "gridAlignment": "center",
+                  "gridColumnCount": 3,
+                  "gridColumnMinWidth": "50px",
+                  "height": "auto",
+                  "layout": "grid",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "CfwXDoFGLY66CC0vjI",
+                      "type": "FrameNode",
+                      "name": "Related Project Item",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "Y66CC0vjI",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "cursor": "pointer",
+                      "gap": "0px",
+                      "height": "auto",
+                      "htmlTag": "article",
+                      "layout": "stack",
+                      "link": {
+                        "href": "/work/:sIY_5gtVi",
+                        "collectionItem": {
+                          "type": "reference",
+                          "id": "AL2tbKbPu",
+                          "providerId": "daqRBg2gV"
+                        }
+                      },
+                      "overflow": "clip",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "CfwXDoFGLimZ6n0tqA",
+                          "type": "ComponentInstanceNode",
+                          "name": "Project Card",
+                          "$componentDisplayName": "Project Card",
+                          "$groundNodeId": "CfwXDoFGL",
+                          "$mediaQuery": {
+                            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                            "name": "Tablet"
+                          },
+                          "$originalId": "imZ6n0tqA",
+                          "$replicaId": "CfwXDoFGL",
+                          "$scopeId": "BTX3kbY68",
+                          "paginationVariants": null,
+                          "component": "iGqO2oeMs",
+                          "height": "auto",
+                          "position": "relative",
+                          "width": "1fr",
+                          "$control__variant": "D69itY7r2",
+                          "$control__UBsWqsg8o": {
+                            "type": "reference",
+                            "id": "lUcTx9zF_",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__cvbNGKFnc": {
+                            "type": "reference",
+                            "id": "eLdyrSDan",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__OWt9YDfxW": {
+                            "type": "reference",
+                            "id": "X8DdjkI_Q",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__v7pQeQR_s": {
+                            "type": "reference",
+                            "id": "da_YD2WGj",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__x9IVw2yW9": {
+                            "type": "reference",
+                            "id": "Wu4iQxc4k",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__fNTV3_AQd": {
+                            "type": "reference",
+                            "id": "cr_tLJbOP",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__vO9dcohSX": {
+                            "type": "reference",
+                            "id": "LRuXElvdt",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__bncxfEqbJ": {
+                            "type": "reference",
+                            "id": "uo4_BDGVF",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__z1ZVWuaau": {
+                            "type": "reference",
+                            "id": "gU60AK0z6",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "CfwXDoFGLSg60Lt7TI",
+                      "type": "FrameNode",
+                      "name": "Related Empty State",
+                      "$groundNodeId": "CfwXDoFGL",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "Sg60Lt7TI",
+                      "$replicaId": "CfwXDoFGL",
+                      "$scopeId": "BTX3kbY68",
+                      "gap": "8px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "padding": "24px 0px 24px 0px",
+                      "paddingBottom": "24px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "24px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "visible": {
+                        "from": {
+                          "type": "reference",
+                          "id": "daqRBg2gV-item-count"
+                        },
+                        "transforms": [
+                          {
+                            "name": "equals",
+                            "value": 0
+                          }
+                        ]
+                      },
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "CfwXDoFGLWbVVVqnhZ",
+                          "type": "RichTextNode",
+                          "name": "Empty State Copy",
+                          "$groundNodeId": "CfwXDoFGL",
+                          "$mediaQuery": {
+                            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                            "name": "Tablet"
+                          },
+                          "$originalId": "WbVVVqnhZ",
+                          "$replicaId": "CfwXDoFGL",
+                          "$scopeId": "BTX3kbY68",
+                          "textStylePreset": "QILN05JCQ",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "More case studies are on the way. Browse the full archive in the meantime.",
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:CfwXDoFGLWbVVVqnhZ:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textStylePreset": "QILN05JCQ",
+                              "children": [
+                                {
+                                  "id": "v:CfwXDoFGLWbVVVqnhZ:n1",
+                                  "type": "TextRun",
+                                  "text": "More case studies are on the way. Browse the full archive in the meantime.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 1300,
+        "y": 0,
+        "width": 810,
+        "height": 200
+      }
+    },
+    {
+      "id": "MONe6x4w2",
+      "type": "FrameNode",
+      "name": "Phone",
+      "$groundNodeId": "MONe6x4w2",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(max-width: 809.98px)",
+        "name": "Phone"
+      },
+      "$originalId": "Lo5eEBnkj",
+      "$scopeId": "BTX3kbY68",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "left": "2210px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "390px",
+      "children": [
+        {
+          "id": "MONe6x4w2dR_DNTgyR",
+          "type": "FrameNode",
+          "name": "Project Page Shell",
+          "$groundNodeId": "MONe6x4w2",
+          "$mediaQuery": {
+            "range": "(max-width: 809.98px)",
+            "name": "Phone"
+          },
+          "$originalId": "dR_DNTgyR",
+          "$replicaId": "MONe6x4w2",
+          "$scopeId": "BTX3kbY68",
+          "gap": "0px",
+          "height": "auto",
+          "layout": "stack",
+          "overflow": "clip",
+          "padding": "0px 0px 24px 0px",
+          "paddingBottom": "24px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "MONe6x4w2hSXPOmVs_",
+              "type": "FrameNode",
+              "name": "Project Introduction",
+              "$groundNodeId": "MONe6x4w2",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "hSXPOmVs_",
+              "$replicaId": "MONe6x4w2",
+              "$scopeId": "BTX3kbY68",
+              "borderBottom": "1px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "0px",
+              "gap": "32px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1920px",
+              "overflow": "clip",
+              "padding": "128px 16px 64px 16px",
+              "paddingBottom": "64px",
+              "paddingLeft": "16px",
+              "paddingRight": "16px",
+              "paddingTop": "128px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "95%",
+              "children": [
+                {
+                  "id": "MONe6x4w2PFpsmJZ8l",
+                  "type": "FrameNode",
+                  "name": "Project Kicker",
+                  "$groundNodeId": "MONe6x4w2",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "PFpsmJZ8l",
+                  "$replicaId": "MONe6x4w2",
+                  "$scopeId": "BTX3kbY68",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "space-between",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "MONe6x4w2RStuJBj5r",
+                      "type": "RichTextNode",
+                      "name": "Category",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "RStuJBj5r",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "eLdyrSDan",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "auto",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "MONe6x4w2uomnfCDrG",
+                      "type": "RichTextNode",
+                      "name": "Page Label",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "uomnfCDrG",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Case study / 01",
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "v:MONe6x4w2uomnfCDrG:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:MONe6x4w2uomnfCDrG:n1",
+                              "type": "TextRun",
+                              "text": "Case study / 01",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "MONe6x4w2ZGPN4i0QB",
+                  "type": "RichTextNode",
+                  "name": "Project Title",
+                  "$groundNodeId": "MONe6x4w2",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "ZGPN4i0QB",
+                  "$replicaId": "MONe6x4w2",
+                  "$scopeId": "BTX3kbY68",
+                  "textStylePreset": "u6zvQPzzQ",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "h1",
+                  "text": {
+                    "type": "reference",
+                    "id": "lUcTx9zF_",
+                    "providerId": "BTX3kbY68"
+                  },
+                  "width": "1fr",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "MONe6x4w2Z_LOLVkB2",
+                  "type": "FrameNode",
+                  "name": "Project Overview Grid",
+                  "$groundNodeId": "MONe6x4w2",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "Z_LOLVkB2",
+                  "$replicaId": "MONe6x4w2",
+                  "$scopeId": "BTX3kbY68",
+                  "gap": "32px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "MONe6x4w2KY47ci6PB",
+                      "type": "RichTextNode",
+                      "name": "Summary",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "KY47ci6PB",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "textAlignment": "start",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "da_YD2WGj",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "MONe6x4w2UwKnU42HJ",
+                      "type": "FrameNode",
+                      "name": "Grid Spacer",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "UwKnU42HJ",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "height": "1px",
+                      "position": "relative",
+                      "visible": false,
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -0.5,
+                        "width": 200,
+                        "height": 1
+                      }
+                    },
+                    {
+                      "id": "MONe6x4w2bnEZWxO7N",
+                      "type": "FrameNode",
+                      "name": "Project Meta",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "bnEZWxO7N",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "borderBottom": "0px",
+                      "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+                      "borderLeft": "0px",
+                      "borderRight": "0px",
+                      "borderStyle": "solid",
+                      "borderTop": "1px",
+                      "gap": "24px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "padding": "16px 0px 0px 0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "16px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "MONe6x4w2smUlELow1",
+                          "type": "RichTextNode",
+                          "name": "Services",
+                          "$groundNodeId": "MONe6x4w2",
+                          "$mediaQuery": {
+                            "range": "(max-width: 809.98px)",
+                            "name": "Phone"
+                          },
+                          "$originalId": "smUlELow1",
+                          "$replicaId": "MONe6x4w2",
+                          "$scopeId": "BTX3kbY68",
+                          "textStylePreset": "QILN05JCQ",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": {
+                            "type": "reference",
+                            "id": "X8DdjkI_Q",
+                            "providerId": "BTX3kbY68"
+                          },
+                          "width": "1fr",
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "MONe6x4w2XO1X8vEs7",
+                          "type": "FrameNode",
+                          "name": "Outcome",
+                          "$groundNodeId": "MONe6x4w2",
+                          "$mediaQuery": {
+                            "range": "(max-width: 809.98px)",
+                            "name": "Phone"
+                          },
+                          "$originalId": "XO1X8vEs7",
+                          "$replicaId": "MONe6x4w2",
+                          "$scopeId": "BTX3kbY68",
+                          "gap": "16px",
+                          "height": "auto",
+                          "layout": "stack",
+                          "padding": "0px",
+                          "paddingBottom": "0px",
+                          "paddingLeft": "0px",
+                          "paddingRight": "0px",
+                          "paddingTop": "0px",
+                          "position": "relative",
+                          "stackAlignment": "start",
+                          "stackDirection": "vertical",
+                          "stackDistribution": "start",
+                          "stackWrapEnabled": false,
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "MONe6x4w2HUItyHAuH",
+                              "type": "RichTextNode",
+                              "name": "Metric",
+                              "$groundNodeId": "MONe6x4w2",
+                              "$mediaQuery": {
+                                "range": "(max-width: 809.98px)",
+                                "name": "Phone"
+                              },
+                              "$originalId": "HUItyHAuH",
+                              "$replicaId": "MONe6x4w2",
+                              "$scopeId": "BTX3kbY68",
+                              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                              "textStylePreset": "Usad4_kZl",
+                              "height": "auto",
+                              "position": "relative",
+                              "tag": "p",
+                              "text": {
+                                "type": "reference",
+                                "id": "Wu4iQxc4k",
+                                "providerId": "BTX3kbY68"
+                              },
+                              "width": "auto",
+                              "$rect": {
+                                "x": -100,
+                                "y": -100,
+                                "width": 200,
+                                "height": 200
+                              }
+                            },
+                            {
+                              "id": "MONe6x4w2FTrf8K576",
+                              "type": "RichTextNode",
+                              "name": "Metric Label",
+                              "$groundNodeId": "MONe6x4w2",
+                              "$mediaQuery": {
+                                "range": "(max-width: 809.98px)",
+                                "name": "Phone"
+                              },
+                              "$originalId": "FTrf8K576",
+                              "$replicaId": "MONe6x4w2",
+                              "$scopeId": "BTX3kbY68",
+                              "textStylePreset": "JQg7H5EAd",
+                              "height": "auto",
+                              "position": "relative",
+                              "tag": "p",
+                              "text": {
+                                "type": "reference",
+                                "id": "cr_tLJbOP",
+                                "providerId": "BTX3kbY68"
+                              },
+                              "width": "auto",
+                              "$rect": {
+                                "x": -100,
+                                "y": -100,
+                                "width": 200,
+                                "height": 200
+                              }
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            },
+            {
+              "id": "MONe6x4w2nNIpqoLZX",
+              "type": "FrameNode",
+              "name": "Project Media 01",
+              "$groundNodeId": "MONe6x4w2",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "nNIpqoLZX",
+              "$replicaId": "MONe6x4w2",
+              "$scopeId": "BTX3kbY68",
+              "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+              "gap": "24px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1920px",
+              "padding": "64px 16px 64px 16px",
+              "paddingBottom": "64px",
+              "paddingLeft": "16px",
+              "paddingRight": "16px",
+              "paddingTop": "64px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "95%",
+              "children": [
+                {
+                  "id": "MONe6x4w2MJzdlaFup",
+                  "type": "FrameNode",
+                  "name": "Image 01",
+                  "$groundNodeId": "MONe6x4w2",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "MJzdlaFup",
+                  "$replicaId": "MONe6x4w2",
+                  "$scopeId": "BTX3kbY68",
+                  "fill": {
+                    "type": "reference",
+                    "id": "uo4_BDGVF",
+                    "providerId": "BTX3kbY68"
+                  },
+                  "height": "340px",
+                  "overflow": "clip",
+                  "position": "relative",
+                  "width": "1fr",
+                  "$rect": {
+                    "x": -100,
+                    "y": -170,
+                    "width": 200,
+                    "height": 340
+                  }
+                },
+                {
+                  "id": "MONe6x4w2fA5x6Ou5E",
+                  "type": "FrameNode",
+                  "name": "Description 01",
+                  "$groundNodeId": "MONe6x4w2",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "fA5x6Ou5E",
+                  "$replicaId": "MONe6x4w2",
+                  "$scopeId": "BTX3kbY68",
+                  "borderBottom": "0px",
+                  "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+                  "borderLeft": "0px",
+                  "borderRight": "0px",
+                  "borderStyle": "solid",
+                  "borderTop": "1px",
+                  "gap": "32px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "16px 0px 0px 0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "16px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "MONe6x4w2DZibXRhjq",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "DZibXRhjq",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "01 / Context",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:MONe6x4w2DZibXRhjq:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:MONe6x4w2DZibXRhjq:n1",
+                              "type": "TextRun",
+                              "text": "01 / Context",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "MONe6x4w2XlXg_HNdV",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "XlXg_HNdV",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "xt3rnPMX4",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            },
+            {
+              "id": "MONe6x4w2O0E_oA8QV",
+              "type": "FrameNode",
+              "name": "Project Media 02",
+              "$groundNodeId": "MONe6x4w2",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "O0E_oA8QV",
+              "$replicaId": "MONe6x4w2",
+              "$scopeId": "BTX3kbY68",
+              "borderBottom": "0px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "1px",
+              "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+              "gap": "24px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1920px",
+              "padding": "64px 16px 64px 16px",
+              "paddingBottom": "64px",
+              "paddingLeft": "16px",
+              "paddingRight": "16px",
+              "paddingTop": "64px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "95%",
+              "children": [
+                {
+                  "id": "MONe6x4w2lW8xOy8HI",
+                  "type": "FrameNode",
+                  "name": "Description 02",
+                  "$groundNodeId": "MONe6x4w2",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "lW8xOy8HI",
+                  "$replicaId": "MONe6x4w2",
+                  "$scopeId": "BTX3kbY68",
+                  "borderBottom": "0px",
+                  "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+                  "borderLeft": "0px",
+                  "borderRight": "0px",
+                  "borderStyle": "solid",
+                  "borderTop": "1px",
+                  "gap": "32px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "16px 0px 0px 0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "16px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "MONe6x4w2FgAvqmbT1",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "FgAvqmbT1",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "02 / System",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:MONe6x4w2FgAvqmbT1:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:MONe6x4w2FgAvqmbT1:n1",
+                              "type": "TextRun",
+                              "text": "02 / System",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "MONe6x4w2iGANeUVm1",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "iGANeUVm1",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": {
+                        "type": "reference",
+                        "id": "W6nW0rl4U",
+                        "providerId": "BTX3kbY68"
+                      },
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "MONe6x4w2FkLedJXvP",
+                  "type": "FrameNode",
+                  "name": "Image 02",
+                  "$groundNodeId": "MONe6x4w2",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "FkLedJXvP",
+                  "$replicaId": "MONe6x4w2",
+                  "$scopeId": "BTX3kbY68",
+                  "fill": {
+                    "type": "reference",
+                    "id": "jIxkQ9fzy",
+                    "providerId": "BTX3kbY68"
+                  },
+                  "height": "340px",
+                  "overflow": "clip",
+                  "position": "relative",
+                  "width": "1fr",
+                  "$rect": {
+                    "x": -100,
+                    "y": -170,
+                    "width": 200,
+                    "height": 340
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            },
+            {
+              "id": "MONe6x4w2kHIgN1GLH",
+              "type": "FrameNode",
+              "name": "Project Footer",
+              "$groundNodeId": "MONe6x4w2",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "kHIgN1GLH",
+              "$replicaId": "MONe6x4w2",
+              "$scopeId": "BTX3kbY68",
+              "borderBottom": "1px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "1px",
+              "fill": "var(--token-8613ed2d-1bcd-4343-b07e-20b7eae2cf3b)",
+              "gap": "32px",
+              "height": "auto",
+              "htmlTag": "section",
+              "layout": "stack",
+              "maxWidth": "1920px",
+              "padding": "40px 20px 56px 20px",
+              "paddingBottom": "56px",
+              "paddingLeft": "20px",
+              "paddingRight": "20px",
+              "paddingTop": "40px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "95%",
+              "children": [
+                {
+                  "id": "MONe6x4w2ADAA46FtL",
+                  "type": "FrameNode",
+                  "name": "Footer Head",
+                  "$groundNodeId": "MONe6x4w2",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "ADAA46FtL",
+                  "$replicaId": "MONe6x4w2",
+                  "$scopeId": "BTX3kbY68",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "MONe6x4w2Qi5kmw7dY",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "Qi5kmw7dY",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "textAlignment": "start",
+                      "textStylePreset": "wT3_zpGnD",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h3",
+                      "text": "Selected work",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:MONe6x4w2Qi5kmw7dY:n0",
+                          "type": "TextBlock",
+                          "tag": "h3",
+                          "textAlignment": "start",
+                          "textStylePreset": "wT3_zpGnD",
+                          "children": [
+                            {
+                              "id": "v:MONe6x4w2Qi5kmw7dY:n1",
+                              "type": "TextRun",
+                              "text": "Selected work",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "MONe6x4w2w99O8cAHY",
+                      "type": "RichTextNode",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "w99O8cAHY",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "cursor": "pointer",
+                      "textAlignment": "start",
+                      "textStylePreset": "JQg7H5EAd",
+                      "height": "auto",
+                      "link": {
+                        "href": "/work",
+                        "openInNewTab": false,
+                        "smoothScroll": false,
+                        "rel": ""
+                      },
+                      "linkStylePreset": "BmwJsiX6X",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Back to all projects ↗",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:MONe6x4w2w99O8cAHY:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textAlignment": "start",
+                          "textStylePreset": "JQg7H5EAd",
+                          "children": [
+                            {
+                              "id": "v:MONe6x4w2w99O8cAHY:n1",
+                              "type": "TextRun",
+                              "text": "Back to all projects ↗",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "link": {
+                                "href": "/work",
+                                "openInNewTab": false,
+                                "smoothScroll": false,
+                                "rel": ""
+                              },
+                              "linkStylePreset": "BmwJsiX6X"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "MONe6x4w2daqRBg2gV",
+                  "type": "FrameNode",
+                  "name": "Related Projects",
+                  "$groundNodeId": "MONe6x4w2",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "daqRBg2gV",
+                  "$replicaId": "MONe6x4w2",
+                  "$scopeId": "BTX3kbY68",
+                  "collectionList": {
+                    "collection": "sIY_5gtVi",
+                    "repeatedDescendantId": "Y66CC0vjI",
+                    "limit": 3,
+                    "filters": [
+                      {
+                        "variableId": {
+                          "type": "reference",
+                          "id": "AL2tbKbPu",
+                          "providerId": "daqRBg2gV"
+                        },
+                        "transforms": [
+                          {
+                            "name": "equals",
+                            "value": {
+                              "type": "reference",
+                              "id": "AL2tbKbPu",
+                              "providerId": "BTX3kbY68"
+                            }
+                          },
+                          {
+                            "name": "negate"
+                          }
+                        ]
+                      }
+                    ],
+                    "filtersOperator": "and"
+                  },
+                  "gap": "40px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "MONe6x4w2Y66CC0vjI",
+                      "type": "FrameNode",
+                      "name": "Related Project Item",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "Y66CC0vjI",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "cursor": "pointer",
+                      "gap": "0px",
+                      "height": "auto",
+                      "htmlTag": "article",
+                      "layout": "stack",
+                      "link": {
+                        "href": "/work/:sIY_5gtVi",
+                        "collectionItem": {
+                          "type": "reference",
+                          "id": "AL2tbKbPu",
+                          "providerId": "daqRBg2gV"
+                        }
+                      },
+                      "overflow": "clip",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "MONe6x4w2imZ6n0tqA",
+                          "type": "ComponentInstanceNode",
+                          "name": "Project Card",
+                          "$componentDisplayName": "Project Card",
+                          "$groundNodeId": "MONe6x4w2",
+                          "$mediaQuery": {
+                            "range": "(max-width: 809.98px)",
+                            "name": "Phone"
+                          },
+                          "$originalId": "imZ6n0tqA",
+                          "$replicaId": "MONe6x4w2",
+                          "$scopeId": "BTX3kbY68",
+                          "paginationVariants": null,
+                          "component": "iGqO2oeMs",
+                          "height": "auto",
+                          "position": "relative",
+                          "width": "1fr",
+                          "$control__variant": "D69itY7r2",
+                          "$control__UBsWqsg8o": {
+                            "type": "reference",
+                            "id": "lUcTx9zF_",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__cvbNGKFnc": {
+                            "type": "reference",
+                            "id": "eLdyrSDan",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__OWt9YDfxW": {
+                            "type": "reference",
+                            "id": "X8DdjkI_Q",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__v7pQeQR_s": {
+                            "type": "reference",
+                            "id": "da_YD2WGj",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__x9IVw2yW9": {
+                            "type": "reference",
+                            "id": "Wu4iQxc4k",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__fNTV3_AQd": {
+                            "type": "reference",
+                            "id": "cr_tLJbOP",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__vO9dcohSX": {
+                            "type": "reference",
+                            "id": "LRuXElvdt",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__bncxfEqbJ": {
+                            "type": "reference",
+                            "id": "uo4_BDGVF",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$control__z1ZVWuaau": {
+                            "type": "reference",
+                            "id": "gU60AK0z6",
+                            "providerId": "daqRBg2gV"
+                          },
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "MONe6x4w2Sg60Lt7TI",
+                      "type": "FrameNode",
+                      "name": "Related Empty State",
+                      "$groundNodeId": "MONe6x4w2",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "Sg60Lt7TI",
+                      "$replicaId": "MONe6x4w2",
+                      "$scopeId": "BTX3kbY68",
+                      "gap": "8px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "padding": "24px 0px 24px 0px",
+                      "paddingBottom": "24px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "24px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "visible": {
+                        "from": {
+                          "type": "reference",
+                          "id": "daqRBg2gV-item-count"
+                        },
+                        "transforms": [
+                          {
+                            "name": "equals",
+                            "value": 0
+                          }
+                        ]
+                      },
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "MONe6x4w2WbVVVqnhZ",
+                          "type": "RichTextNode",
+                          "name": "Empty State Copy",
+                          "$groundNodeId": "MONe6x4w2",
+                          "$mediaQuery": {
+                            "range": "(max-width: 809.98px)",
+                            "name": "Phone"
+                          },
+                          "$originalId": "WbVVVqnhZ",
+                          "$replicaId": "MONe6x4w2",
+                          "$scopeId": "BTX3kbY68",
+                          "textStylePreset": "QILN05JCQ",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "More case studies are on the way. Browse the full archive in the meantime.",
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:MONe6x4w2WbVVVqnhZ:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textStylePreset": "QILN05JCQ",
+                              "children": [
+                                {
+                                  "id": "v:MONe6x4w2WbVVVqnhZ:n1",
+                                  "type": "TextRun",
+                                  "text": "More case studies are on the way. Browse the full archive in the meantime.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -95,
+                "y": -100,
+                "width": 190,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 2210,
+        "y": 0,
+        "width": 390,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

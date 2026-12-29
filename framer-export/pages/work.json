@@ -1,0 +1,2008 @@
+{
+  "id": "AFOSjYZwm",
+  "type": "WebPageNode",
+  "name": "Work",
+  "$breakpoints": [
+    {
+      "id": "Pf97pDyE_",
+      "name": "Desktop",
+      "mediaQueryRange": "(min-width: 1200px)"
+    },
+    {
+      "id": "MmfDpjZ9_",
+      "name": "Tablet",
+      "mediaQueryRange": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "id": "JiC8FPFGo",
+      "name": "Phone",
+      "mediaQueryRange": "(max-width: 809.98px)"
+    }
+  ],
+  "$layoutTemplateDisplayName": "Subpages",
+  "$layoutTemplateId": "OF7SRpWA4",
+  "$parentId": "sn7IXw6X9",
+  "layoutTemplate": "OF7SRpWA4",
+  "metadata": {
+    "title": "Work — Contora Studio",
+    "description": "Explore branding, product, and web projects shaped for clarity, attention, and lasting use.",
+    "socialImage": "data:framer/asset-reference,X0R1bF9WijaTCk8az5Gu9cei8.png?originalFilename=c1.png&width=1200&height=630"
+  },
+  "path": "/work",
+  "variables": [],
+  "children": [
+    {
+      "id": "Pf97pDyE_",
+      "type": "FrameNode",
+      "name": "Desktop",
+      "$groundNodeId": "Pf97pDyE_",
+      "$isPrimary": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(min-width: 1200px)",
+        "name": "Desktop"
+      },
+      "$scopeId": "AFOSjYZwm",
+      "gap": "0px",
+      "height": "auto",
+      "htmlTag": "main",
+      "layout": "stack",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "1200px",
+      "children": [
+        {
+          "id": "BWYGbQmcG",
+          "type": "FrameNode",
+          "name": "Services Hero",
+          "$groundNodeId": "Pf97pDyE_",
+          "$mediaQuery": {
+            "range": "(min-width: 1200px)",
+            "name": "Desktop"
+          },
+          "$scopeId": "AFOSjYZwm",
+          "fill": "var(--token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c)",
+          "gap": "48px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "176px 32px 120px 32px",
+          "paddingBottom": "120px",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "paddingTop": "176px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "Sm0z4NV5j",
+              "type": "ComponentInstanceNode",
+              "name": "Services Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "Pf97pDyE_",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "AFOSjYZwm",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "82%",
+              "$control__variant": "RK8IBdGBK",
+              "$control__FjWxqf5ah": "Work archive",
+              "$control__cIMY7I5Td": "A complete view of work shaped for clarity and attention.",
+              "$control__XpzGhxWzD": "Brand systems, digital products, and editorial websites built to make complex ideas feel immediate.",
+              "$control__FiYx7U3eE": "var(--token-21272b11-28a1-4bb5-b258-b55645757a7f)",
+              "$control__vFvUFKHa3": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "$control__goqAdYoIB": "var(--token-396c88c5-8fb8-4eb2-af4a-123de7892d53)",
+              "$rect": {
+                "x": -82,
+                "y": -100,
+                "width": 164,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "kdD99W40R",
+          "type": "FrameNode",
+          "name": "Work Archive Hero",
+          "$groundNodeId": "Pf97pDyE_",
+          "$mediaQuery": {
+            "range": "(min-width: 1200px)",
+            "name": "Desktop"
+          },
+          "$scopeId": "AFOSjYZwm",
+          "fill": "var(--token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c)",
+          "gap": "48px",
+          "height": "620px",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "112px 32px 96px 32px",
+          "paddingBottom": "96px",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "paddingTop": "112px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "F8us1TsfU",
+              "type": "ComponentInstanceNode",
+              "$componentDisplayName": "Video",
+              "$groundNodeId": "Pf97pDyE_",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "AFOSjYZwm",
+              "centerAnchorX": "50%",
+              "centerAnchorY": "50%",
+              "paginationVariants": null,
+              "component": "lRDHiNWNVWmE0lqtoVHP",
+              "constraintsLocked": true,
+              "height": "800px",
+              "name": null,
+              "position": "absolute",
+              "width": "100%",
+              "zIndex": 1,
+              "$control__srcType": "Upload",
+              "$control__srcUrl": "https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4",
+              "$control__srcFile": "data:framer/asset-reference,VMX1HMJ3HDiy2mJIN7vwhxndhtg.mp4?originalFilename=water.mp4&width=1920&height=1080",
+              "$control__posterEnabled": true,
+              "$control__controls": false,
+              "$control__backgroundColor": "rgba(0,0,0,0)",
+              "$control__volume": 25,
+              "$rect": {
+                "x": 0,
+                "y": -90,
+                "width": 200,
+                "height": 800
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -310,
+            "width": 200,
+            "height": 620
+          }
+        },
+        {
+          "id": "QiFYNrDBt",
+          "type": "FrameNode",
+          "name": "All Projects",
+          "$groundNodeId": "Pf97pDyE_",
+          "$mediaQuery": {
+            "range": "(min-width: 1200px)",
+            "name": "Desktop"
+          },
+          "$scopeId": "AFOSjYZwm",
+          "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+          "gap": "48px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "96px 32px 0px 32px",
+          "paddingBottom": "0px",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "paddingTop": "96px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "IihhimyHp",
+              "type": "FrameNode",
+              "name": "Archive Introduction",
+              "$groundNodeId": "Pf97pDyE_",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "AFOSjYZwm",
+              "gap": "24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 12,
+              "gridColumnMinWidth": "50px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "overflow": "visible",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "bIZLU9HEE",
+                  "type": "RichTextNode",
+                  "name": "Archive Label",
+                  "$groundNodeId": "Pf97pDyE_",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "AFOSjYZwm",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                  "textStylePreset": "Yr2x_e407",
+                  "gridItemColumnSpan": 4,
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "All projects",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:bIZLU9HEE:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                      "textStylePreset": "Yr2x_e407",
+                      "children": [
+                        {
+                          "id": "v:bIZLU9HEE:n1",
+                          "type": "TextRun",
+                          "text": "All projects",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "xPRbi8xX3",
+                  "type": "RichTextNode",
+                  "name": "Archive Copy",
+                  "$groundNodeId": "Pf97pDyE_",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "AFOSjYZwm",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe)",
+                  "textStylePreset": "BZIZ5gUl_",
+                  "gridItemColumnSpan": 8,
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "From first positioning to final interaction, each case study shows how strategy, identity, and digital craft work as one system.",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:xPRbi8xX3:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe)",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "children": [
+                        {
+                          "id": "v:xPRbi8xX3:n1",
+                          "type": "TextRun",
+                          "text": "From first positioning to final interaction, each case study shows how strategy, identity, and digital craft work as one system.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "BJTfKJdXx",
+              "type": "FrameNode",
+              "name": "Projects Archive Collection",
+              "$groundNodeId": "Pf97pDyE_",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "AFOSjYZwm",
+              "borderBottom": "1px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "0px",
+              "collectionList": {
+                "collection": "sIY_5gtVi",
+                "repeatedDescendantId": "DRbZMsJKl"
+              },
+              "gap": "64px 24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 2,
+              "gridColumnMinWidth": "50px",
+              "height": "auto",
+              "layout": "grid",
+              "maxWidth": "100%",
+              "overflow": "clip",
+              "padding": "0px 0px 48px 0px",
+              "paddingBottom": "48px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "DRbZMsJKl",
+                  "type": "FrameNode",
+                  "name": "Project Archive Item",
+                  "$groundNodeId": "Pf97pDyE_",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "AFOSjYZwm",
+                  "cursor": "pointer",
+                  "gap": "0px",
+                  "height": "auto",
+                  "htmlTag": "article",
+                  "layout": "stack",
+                  "link": {
+                    "href": "/work/:sIY_5gtVi",
+                    "collectionItem": {
+                      "type": "reference",
+                      "id": "AL2tbKbPu",
+                      "providerId": "BJTfKJdXx"
+                    }
+                  },
+                  "overflow": "clip",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "htoMkar1I",
+                      "type": "ComponentInstanceNode",
+                      "name": "Project Card",
+                      "$componentDisplayName": "Project Card",
+                      "$groundNodeId": "Pf97pDyE_",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "AFOSjYZwm",
+                      "paginationVariants": null,
+                      "component": "iGqO2oeMs",
+                      "height": "auto",
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__variant": "D69itY7r2",
+                      "$control__UBsWqsg8o": {
+                        "type": "reference",
+                        "id": "lUcTx9zF_",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__cvbNGKFnc": {
+                        "type": "reference",
+                        "id": "eLdyrSDan",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__OWt9YDfxW": {
+                        "type": "reference",
+                        "id": "X8DdjkI_Q",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__v7pQeQR_s": {
+                        "type": "reference",
+                        "id": "da_YD2WGj",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__x9IVw2yW9": {
+                        "type": "reference",
+                        "id": "Wu4iQxc4k",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__fNTV3_AQd": {
+                        "type": "reference",
+                        "id": "cr_tLJbOP",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__vO9dcohSX": {
+                        "type": "reference",
+                        "id": "LRuXElvdt",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__bncxfEqbJ": {
+                        "type": "reference",
+                        "id": "uo4_BDGVF",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__z1ZVWuaau": {
+                        "type": "reference",
+                        "id": "gU60AK0z6",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -50,
+                    "y": -50,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "wRb_biZvF",
+                  "type": "FrameNode",
+                  "name": "Projects Empty State",
+                  "$groundNodeId": "Pf97pDyE_",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "AFOSjYZwm",
+                  "gap": "16px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "overflow": "clip",
+                  "padding": "32px 0px 32px 0px",
+                  "paddingBottom": "32px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "32px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "visible": {
+                    "from": {
+                      "type": "reference",
+                      "id": "BJTfKJdXx-item-count"
+                    },
+                    "transforms": [
+                      {
+                        "name": "equals",
+                        "value": 0
+                      }
+                    ]
+                  },
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "ZA1dFqqZg",
+                      "type": "RichTextNode",
+                      "name": "Empty State Title",
+                      "$groundNodeId": "Pf97pDyE_",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "AFOSjYZwm",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "i_EUTiQTP",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "h4",
+                      "text": "New work is taking shape.",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:ZA1dFqqZg:n0",
+                          "type": "TextBlock",
+                          "tag": "h4",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                          "textStylePreset": "i_EUTiQTP",
+                          "children": [
+                            {
+                              "id": "v:ZA1dFqqZg:n1",
+                              "type": "TextRun",
+                              "text": "New work is taking shape.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "AEe_avuYV",
+                      "type": "RichTextNode",
+                      "name": "Empty State Copy",
+                      "$groundNodeId": "Pf97pDyE_",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "AFOSjYZwm",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                      "textStylePreset": "QILN05JCQ",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "We’re preparing the next case study. Return soon, or start a conversation about your own project.",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:AEe_avuYV:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                          "textStylePreset": "QILN05JCQ",
+                          "children": [
+                            {
+                              "id": "v:AEe_avuYV:n1",
+                              "type": "TextRun",
+                              "text": "We’re preparing the next case study. Return soon, or start a conversation about your own project.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 200
+      }
+    },
+    {
+      "id": "MmfDpjZ9_",
+      "type": "FrameNode",
+      "name": "Tablet",
+      "$groundNodeId": "MmfDpjZ9_",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+        "name": "Tablet"
+      },
+      "$originalId": "Pf97pDyE_",
+      "$scopeId": "AFOSjYZwm",
+      "gap": "0px",
+      "height": "auto",
+      "htmlTag": "main",
+      "layout": "stack",
+      "left": "1240px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "810px",
+      "children": [
+        {
+          "id": "MmfDpjZ9_BWYGbQmcG",
+          "type": "FrameNode",
+          "name": "Services Hero",
+          "$groundNodeId": "MmfDpjZ9_",
+          "$mediaQuery": {
+            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+            "name": "Tablet"
+          },
+          "$originalId": "BWYGbQmcG",
+          "$replicaId": "MmfDpjZ9_",
+          "$scopeId": "AFOSjYZwm",
+          "fill": "var(--token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c)",
+          "gap": "48px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "144px 24px 96px 24px",
+          "paddingBottom": "96px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "paddingTop": "144px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "MmfDpjZ9_Sm0z4NV5j",
+              "type": "ComponentInstanceNode",
+              "name": "Services Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "MmfDpjZ9_",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "Sm0z4NV5j",
+              "$replicaId": "MmfDpjZ9_",
+              "$scopeId": "AFOSjYZwm",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "100%",
+              "$control__variant": "RK8IBdGBK",
+              "$control__FjWxqf5ah": "Work archive",
+              "$control__cIMY7I5Td": "A complete view of work shaped for clarity and attention.",
+              "$control__XpzGhxWzD": "Brand systems, digital products, and editorial websites built to make complex ideas feel immediate.",
+              "$control__FiYx7U3eE": "var(--token-21272b11-28a1-4bb5-b258-b55645757a7f)",
+              "$control__vFvUFKHa3": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "$control__goqAdYoIB": "var(--token-396c88c5-8fb8-4eb2-af4a-123de7892d53)",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "MmfDpjZ9_kdD99W40R",
+          "type": "FrameNode",
+          "name": "Work Archive Hero",
+          "$groundNodeId": "MmfDpjZ9_",
+          "$mediaQuery": {
+            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+            "name": "Tablet"
+          },
+          "$originalId": "kdD99W40R",
+          "$replicaId": "MmfDpjZ9_",
+          "$scopeId": "AFOSjYZwm",
+          "fill": "var(--token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c)",
+          "gap": "40px",
+          "height": "620px",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "96px 24px 80px 24px",
+          "paddingBottom": "80px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "paddingTop": "96px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "MmfDpjZ9_F8us1TsfU",
+              "type": "ComponentInstanceNode",
+              "$componentDisplayName": "Video",
+              "$groundNodeId": "MmfDpjZ9_",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "F8us1TsfU",
+              "$replicaId": "MmfDpjZ9_",
+              "$scopeId": "AFOSjYZwm",
+              "centerAnchorX": "50%",
+              "centerAnchorY": "50%",
+              "paginationVariants": null,
+              "component": "lRDHiNWNVWmE0lqtoVHP",
+              "constraintsLocked": true,
+              "height": "800px",
+              "name": null,
+              "position": "absolute",
+              "width": "100%",
+              "zIndex": 1,
+              "$control__srcType": "Upload",
+              "$control__srcUrl": "https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4",
+              "$control__srcFile": "data:framer/asset-reference,VMX1HMJ3HDiy2mJIN7vwhxndhtg.mp4?originalFilename=water.mp4&width=1920&height=1080",
+              "$control__posterEnabled": true,
+              "$control__controls": false,
+              "$control__backgroundColor": "rgba(0,0,0,0)",
+              "$control__volume": 25,
+              "$rect": {
+                "x": 0,
+                "y": -90,
+                "width": 200,
+                "height": 800
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -310,
+            "width": 200,
+            "height": 620
+          }
+        },
+        {
+          "id": "MmfDpjZ9_QiFYNrDBt",
+          "type": "FrameNode",
+          "name": "All Projects",
+          "$groundNodeId": "MmfDpjZ9_",
+          "$mediaQuery": {
+            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+            "name": "Tablet"
+          },
+          "$originalId": "QiFYNrDBt",
+          "$replicaId": "MmfDpjZ9_",
+          "$scopeId": "AFOSjYZwm",
+          "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+          "gap": "40px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "80px 24px 96px 24px",
+          "paddingBottom": "96px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "paddingTop": "80px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "MmfDpjZ9_IihhimyHp",
+              "type": "FrameNode",
+              "name": "Archive Introduction",
+              "$groundNodeId": "MmfDpjZ9_",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "IihhimyHp",
+              "$replicaId": "MmfDpjZ9_",
+              "$scopeId": "AFOSjYZwm",
+              "gap": "24px",
+              "gridAlignment": "center",
+              "gridColumnCount": 12,
+              "gridColumnMinWidth": "50px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "overflow": "visible",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "MmfDpjZ9_bIZLU9HEE",
+                  "type": "RichTextNode",
+                  "name": "Archive Label",
+                  "$groundNodeId": "MmfDpjZ9_",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "bIZLU9HEE",
+                  "$replicaId": "MmfDpjZ9_",
+                  "$scopeId": "AFOSjYZwm",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                  "textStylePreset": "Yr2x_e407",
+                  "gridItemColumnSpan": 4,
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "All projects",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:MmfDpjZ9_bIZLU9HEE:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                      "textStylePreset": "Yr2x_e407",
+                      "children": [
+                        {
+                          "id": "v:MmfDpjZ9_bIZLU9HEE:n1",
+                          "type": "TextRun",
+                          "text": "All projects",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "MmfDpjZ9_xPRbi8xX3",
+                  "type": "RichTextNode",
+                  "name": "Archive Copy",
+                  "$groundNodeId": "MmfDpjZ9_",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "xPRbi8xX3",
+                  "$replicaId": "MmfDpjZ9_",
+                  "$scopeId": "AFOSjYZwm",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe)",
+                  "textStylePreset": "BZIZ5gUl_",
+                  "gridItemColumnSpan": 8,
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "From first positioning to final interaction, each case study shows how strategy, identity, and digital craft work as one system.",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:MmfDpjZ9_xPRbi8xX3:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe)",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "children": [
+                        {
+                          "id": "v:MmfDpjZ9_xPRbi8xX3:n1",
+                          "type": "TextRun",
+                          "text": "From first positioning to final interaction, each case study shows how strategy, identity, and digital craft work as one system.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "MmfDpjZ9_BJTfKJdXx",
+              "type": "FrameNode",
+              "name": "Projects Archive Collection",
+              "$groundNodeId": "MmfDpjZ9_",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "BJTfKJdXx",
+              "$replicaId": "MmfDpjZ9_",
+              "$scopeId": "AFOSjYZwm",
+              "borderBottom": "1px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "0px",
+              "collectionList": {
+                "collection": "sIY_5gtVi",
+                "repeatedDescendantId": "DRbZMsJKl"
+              },
+              "gap": "48px 16px",
+              "gridAlignment": "center",
+              "gridColumnCount": 2,
+              "gridColumnMinWidth": "50px",
+              "height": "auto",
+              "layout": "grid",
+              "maxWidth": "100%",
+              "overflow": "clip",
+              "padding": "0px 0px 48px 0px",
+              "paddingBottom": "48px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "MmfDpjZ9_DRbZMsJKl",
+                  "type": "FrameNode",
+                  "name": "Project Archive Item",
+                  "$groundNodeId": "MmfDpjZ9_",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "DRbZMsJKl",
+                  "$replicaId": "MmfDpjZ9_",
+                  "$scopeId": "AFOSjYZwm",
+                  "cursor": "pointer",
+                  "gap": "0px",
+                  "height": "auto",
+                  "htmlTag": "article",
+                  "layout": "stack",
+                  "link": {
+                    "href": "/work/:sIY_5gtVi",
+                    "collectionItem": {
+                      "type": "reference",
+                      "id": "AL2tbKbPu",
+                      "providerId": "BJTfKJdXx"
+                    }
+                  },
+                  "overflow": "clip",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "MmfDpjZ9_htoMkar1I",
+                      "type": "ComponentInstanceNode",
+                      "name": "Project Card",
+                      "$componentDisplayName": "Project Card",
+                      "$groundNodeId": "MmfDpjZ9_",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "htoMkar1I",
+                      "$replicaId": "MmfDpjZ9_",
+                      "$scopeId": "AFOSjYZwm",
+                      "paginationVariants": null,
+                      "component": "iGqO2oeMs",
+                      "height": "auto",
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__variant": "D69itY7r2",
+                      "$control__UBsWqsg8o": {
+                        "type": "reference",
+                        "id": "lUcTx9zF_",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__cvbNGKFnc": {
+                        "type": "reference",
+                        "id": "eLdyrSDan",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__OWt9YDfxW": {
+                        "type": "reference",
+                        "id": "X8DdjkI_Q",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__v7pQeQR_s": {
+                        "type": "reference",
+                        "id": "da_YD2WGj",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__x9IVw2yW9": {
+                        "type": "reference",
+                        "id": "Wu4iQxc4k",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__fNTV3_AQd": {
+                        "type": "reference",
+                        "id": "cr_tLJbOP",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__vO9dcohSX": {
+                        "type": "reference",
+                        "id": "LRuXElvdt",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__bncxfEqbJ": {
+                        "type": "reference",
+                        "id": "uo4_BDGVF",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__z1ZVWuaau": {
+                        "type": "reference",
+                        "id": "gU60AK0z6",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -50,
+                    "y": -50,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "MmfDpjZ9_wRb_biZvF",
+                  "type": "FrameNode",
+                  "name": "Projects Empty State",
+                  "$groundNodeId": "MmfDpjZ9_",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "wRb_biZvF",
+                  "$replicaId": "MmfDpjZ9_",
+                  "$scopeId": "AFOSjYZwm",
+                  "gap": "16px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "overflow": "clip",
+                  "padding": "32px 0px 32px 0px",
+                  "paddingBottom": "32px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "32px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "visible": {
+                    "from": {
+                      "type": "reference",
+                      "id": "BJTfKJdXx-item-count"
+                    },
+                    "transforms": [
+                      {
+                        "name": "equals",
+                        "value": 0
+                      }
+                    ]
+                  },
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "MmfDpjZ9_ZA1dFqqZg",
+                      "type": "RichTextNode",
+                      "name": "Empty State Title",
+                      "$groundNodeId": "MmfDpjZ9_",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "ZA1dFqqZg",
+                      "$replicaId": "MmfDpjZ9_",
+                      "$scopeId": "AFOSjYZwm",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "i_EUTiQTP",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "h4",
+                      "text": "New work is taking shape.",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:MmfDpjZ9_ZA1dFqqZg:n0",
+                          "type": "TextBlock",
+                          "tag": "h4",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                          "textStylePreset": "i_EUTiQTP",
+                          "children": [
+                            {
+                              "id": "v:MmfDpjZ9_ZA1dFqqZg:n1",
+                              "type": "TextRun",
+                              "text": "New work is taking shape.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "MmfDpjZ9_AEe_avuYV",
+                      "type": "RichTextNode",
+                      "name": "Empty State Copy",
+                      "$groundNodeId": "MmfDpjZ9_",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "AEe_avuYV",
+                      "$replicaId": "MmfDpjZ9_",
+                      "$scopeId": "AFOSjYZwm",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                      "textStylePreset": "QILN05JCQ",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "We’re preparing the next case study. Return soon, or start a conversation about your own project.",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:MmfDpjZ9_AEe_avuYV:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                          "textStylePreset": "QILN05JCQ",
+                          "children": [
+                            {
+                              "id": "v:MmfDpjZ9_AEe_avuYV:n1",
+                              "type": "TextRun",
+                              "text": "We’re preparing the next case study. Return soon, or start a conversation about your own project.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 1240,
+        "y": 0,
+        "width": 810,
+        "height": 200
+      }
+    },
+    {
+      "id": "JiC8FPFGo",
+      "type": "FrameNode",
+      "name": "Phone",
+      "$groundNodeId": "JiC8FPFGo",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(max-width: 809.98px)",
+        "name": "Phone"
+      },
+      "$originalId": "Pf97pDyE_",
+      "$scopeId": "AFOSjYZwm",
+      "gap": "0px",
+      "height": "auto",
+      "htmlTag": "main",
+      "layout": "stack",
+      "left": "2090px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "390px",
+      "children": [
+        {
+          "id": "JiC8FPFGoBWYGbQmcG",
+          "type": "FrameNode",
+          "name": "Services Hero",
+          "$groundNodeId": "JiC8FPFGo",
+          "$mediaQuery": {
+            "range": "(max-width: 809.98px)",
+            "name": "Phone"
+          },
+          "$originalId": "BWYGbQmcG",
+          "$replicaId": "JiC8FPFGo",
+          "$scopeId": "AFOSjYZwm",
+          "fill": "var(--token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c)",
+          "gap": "48px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "120px 20px 72px 20px",
+          "paddingBottom": "72px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "paddingTop": "120px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "JiC8FPFGoSm0z4NV5j",
+              "type": "ComponentInstanceNode",
+              "name": "Services Header",
+              "$componentDisplayName": "Section Header",
+              "$groundNodeId": "JiC8FPFGo",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "Sm0z4NV5j",
+              "$replicaId": "JiC8FPFGo",
+              "$scopeId": "AFOSjYZwm",
+              "paginationVariants": null,
+              "component": "u6HCwoWmL",
+              "height": "auto",
+              "position": "relative",
+              "width": "100%",
+              "$control__variant": "RK8IBdGBK",
+              "$control__FjWxqf5ah": "Work archive",
+              "$control__cIMY7I5Td": "A complete view of work shaped for clarity and attention.",
+              "$control__XpzGhxWzD": "Brand systems, digital products, and editorial websites built to make complex ideas feel immediate.",
+              "$control__FiYx7U3eE": "var(--token-21272b11-28a1-4bb5-b258-b55645757a7f)",
+              "$control__vFvUFKHa3": "var(--token-bd5fc77f-a685-4b1a-a482-b7f13a4f1f9d)",
+              "$control__goqAdYoIB": "var(--token-396c88c5-8fb8-4eb2-af4a-123de7892d53)",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "JiC8FPFGokdD99W40R",
+          "type": "FrameNode",
+          "name": "Work Archive Hero",
+          "$groundNodeId": "JiC8FPFGo",
+          "$mediaQuery": {
+            "range": "(max-width: 809.98px)",
+            "name": "Phone"
+          },
+          "$originalId": "kdD99W40R",
+          "$replicaId": "JiC8FPFGo",
+          "$scopeId": "AFOSjYZwm",
+          "fill": "var(--token-ea4a6051-b3ec-4b2d-9dfc-b76b2e74940c)",
+          "gap": "32px",
+          "height": "620px",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "64px 16px 56px 16px",
+          "paddingBottom": "56px",
+          "paddingLeft": "16px",
+          "paddingRight": "16px",
+          "paddingTop": "64px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "JiC8FPFGoF8us1TsfU",
+              "type": "ComponentInstanceNode",
+              "$componentDisplayName": "Video",
+              "$groundNodeId": "JiC8FPFGo",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "F8us1TsfU",
+              "$replicaId": "JiC8FPFGo",
+              "$scopeId": "AFOSjYZwm",
+              "centerAnchorX": "50%",
+              "centerAnchorY": "50%",
+              "paginationVariants": null,
+              "component": "lRDHiNWNVWmE0lqtoVHP",
+              "constraintsLocked": true,
+              "height": "800px",
+              "name": null,
+              "position": "absolute",
+              "width": "100%",
+              "zIndex": 1,
+              "$control__srcType": "Upload",
+              "$control__srcUrl": "https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4",
+              "$control__srcFile": "data:framer/asset-reference,VMX1HMJ3HDiy2mJIN7vwhxndhtg.mp4?originalFilename=water.mp4&width=1920&height=1080",
+              "$control__posterEnabled": true,
+              "$control__controls": false,
+              "$control__backgroundColor": "rgba(0,0,0,0)",
+              "$control__volume": 25,
+              "$rect": {
+                "x": 0,
+                "y": -90,
+                "width": 200,
+                "height": 800
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -310,
+            "width": 200,
+            "height": 620
+          }
+        },
+        {
+          "id": "JiC8FPFGoQiFYNrDBt",
+          "type": "FrameNode",
+          "name": "All Projects",
+          "$groundNodeId": "JiC8FPFGo",
+          "$mediaQuery": {
+            "range": "(max-width: 809.98px)",
+            "name": "Phone"
+          },
+          "$originalId": "QiFYNrDBt",
+          "$replicaId": "JiC8FPFGo",
+          "$scopeId": "AFOSjYZwm",
+          "fill": "var(--token-b80b0242-bd04-4264-b242-614cf136c74f)",
+          "gap": "32px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "overflow": "clip",
+          "padding": "64px 16px 80px 16px",
+          "paddingBottom": "80px",
+          "paddingLeft": "16px",
+          "paddingRight": "16px",
+          "paddingTop": "64px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "JiC8FPFGoIihhimyHp",
+              "type": "FrameNode",
+              "name": "Archive Introduction",
+              "$groundNodeId": "JiC8FPFGo",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "IihhimyHp",
+              "$replicaId": "JiC8FPFGo",
+              "$scopeId": "AFOSjYZwm",
+              "gap": "16px",
+              "height": "auto",
+              "layout": "stack",
+              "overflow": "visible",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "JiC8FPFGobIZLU9HEE",
+                  "type": "RichTextNode",
+                  "name": "Archive Label",
+                  "$groundNodeId": "JiC8FPFGo",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "bIZLU9HEE",
+                  "$replicaId": "JiC8FPFGo",
+                  "$scopeId": "AFOSjYZwm",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                  "textStylePreset": "Yr2x_e407",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "All projects",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:JiC8FPFGobIZLU9HEE:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                      "textStylePreset": "Yr2x_e407",
+                      "children": [
+                        {
+                          "id": "v:JiC8FPFGobIZLU9HEE:n1",
+                          "type": "TextRun",
+                          "text": "All projects",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "JiC8FPFGoxPRbi8xX3",
+                  "type": "RichTextNode",
+                  "name": "Archive Copy",
+                  "$groundNodeId": "JiC8FPFGo",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "xPRbi8xX3",
+                  "$replicaId": "JiC8FPFGo",
+                  "$scopeId": "AFOSjYZwm",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe)",
+                  "textStylePreset": "BZIZ5gUl_",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "From first positioning to final interaction, each case study shows how strategy, identity, and digital craft work as one system.",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:JiC8FPFGoxPRbi8xX3:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe)",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "children": [
+                        {
+                          "id": "v:JiC8FPFGoxPRbi8xX3:n1",
+                          "type": "TextRun",
+                          "text": "From first positioning to final interaction, each case study shows how strategy, identity, and digital craft work as one system.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-c4f72de7-bbbe-472a-af9a-f79e1fa97ebe)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "JiC8FPFGoBJTfKJdXx",
+              "type": "FrameNode",
+              "name": "Projects Archive Collection",
+              "$groundNodeId": "JiC8FPFGo",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "BJTfKJdXx",
+              "$replicaId": "JiC8FPFGo",
+              "$scopeId": "AFOSjYZwm",
+              "borderBottom": "1px",
+              "borderColor": "var(--token-0d2234c5-35ac-41e8-b292-ff067a643713)",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "0px",
+              "collectionList": {
+                "collection": "sIY_5gtVi",
+                "repeatedDescendantId": "DRbZMsJKl"
+              },
+              "gap": "32px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "100%",
+              "overflow": "clip",
+              "padding": "0px 0px 48px 0px",
+              "paddingBottom": "48px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "JiC8FPFGoDRbZMsJKl",
+                  "type": "FrameNode",
+                  "name": "Project Archive Item",
+                  "$groundNodeId": "JiC8FPFGo",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "DRbZMsJKl",
+                  "$replicaId": "JiC8FPFGo",
+                  "$scopeId": "AFOSjYZwm",
+                  "cursor": "pointer",
+                  "gap": "0px",
+                  "height": "auto",
+                  "htmlTag": "article",
+                  "layout": "stack",
+                  "link": {
+                    "href": "/work/:sIY_5gtVi",
+                    "collectionItem": {
+                      "type": "reference",
+                      "id": "AL2tbKbPu",
+                      "providerId": "BJTfKJdXx"
+                    }
+                  },
+                  "overflow": "clip",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "JiC8FPFGohtoMkar1I",
+                      "type": "ComponentInstanceNode",
+                      "name": "Project Card",
+                      "$componentDisplayName": "Project Card",
+                      "$groundNodeId": "JiC8FPFGo",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "htoMkar1I",
+                      "$replicaId": "JiC8FPFGo",
+                      "$scopeId": "AFOSjYZwm",
+                      "paginationVariants": null,
+                      "component": "iGqO2oeMs",
+                      "height": "auto",
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__variant": "D69itY7r2",
+                      "$control__UBsWqsg8o": {
+                        "type": "reference",
+                        "id": "lUcTx9zF_",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__cvbNGKFnc": {
+                        "type": "reference",
+                        "id": "eLdyrSDan",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__OWt9YDfxW": {
+                        "type": "reference",
+                        "id": "X8DdjkI_Q",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__v7pQeQR_s": {
+                        "type": "reference",
+                        "id": "da_YD2WGj",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__x9IVw2yW9": {
+                        "type": "reference",
+                        "id": "Wu4iQxc4k",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__fNTV3_AQd": {
+                        "type": "reference",
+                        "id": "cr_tLJbOP",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__vO9dcohSX": {
+                        "type": "reference",
+                        "id": "LRuXElvdt",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__bncxfEqbJ": {
+                        "type": "reference",
+                        "id": "uo4_BDGVF",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$control__z1ZVWuaau": {
+                        "type": "reference",
+                        "id": "gU60AK0z6",
+                        "providerId": "BJTfKJdXx"
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -50,
+                    "y": -50,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "JiC8FPFGowRb_biZvF",
+                  "type": "FrameNode",
+                  "name": "Projects Empty State",
+                  "$groundNodeId": "JiC8FPFGo",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "wRb_biZvF",
+                  "$replicaId": "JiC8FPFGo",
+                  "$scopeId": "AFOSjYZwm",
+                  "gap": "16px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "overflow": "clip",
+                  "padding": "32px 0px 32px 0px",
+                  "paddingBottom": "32px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "32px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "visible": {
+                    "from": {
+                      "type": "reference",
+                      "id": "BJTfKJdXx-item-count"
+                    },
+                    "transforms": [
+                      {
+                        "name": "equals",
+                        "value": 0
+                      }
+                    ]
+                  },
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "JiC8FPFGoZA1dFqqZg",
+                      "type": "RichTextNode",
+                      "name": "Empty State Title",
+                      "$groundNodeId": "JiC8FPFGo",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "ZA1dFqqZg",
+                      "$replicaId": "JiC8FPFGo",
+                      "$scopeId": "AFOSjYZwm",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "i_EUTiQTP",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "h4",
+                      "text": "New work is taking shape.",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:JiC8FPFGoZA1dFqqZg:n0",
+                          "type": "TextBlock",
+                          "tag": "h4",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                          "textStylePreset": "i_EUTiQTP",
+                          "children": [
+                            {
+                              "id": "v:JiC8FPFGoZA1dFqqZg:n1",
+                              "type": "TextRun",
+                              "text": "New work is taking shape.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "JiC8FPFGoAEe_avuYV",
+                      "type": "RichTextNode",
+                      "name": "Empty State Copy",
+                      "$groundNodeId": "JiC8FPFGo",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "AEe_avuYV",
+                      "$replicaId": "JiC8FPFGo",
+                      "$scopeId": "AFOSjYZwm",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                      "textStylePreset": "QILN05JCQ",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "We’re preparing the next case study. Return soon, or start a conversation about your own project.",
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:JiC8FPFGoAEe_avuYV:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                          "textStylePreset": "QILN05JCQ",
+                          "children": [
+                            {
+                              "id": "v:JiC8FPFGoAEe_avuYV:n1",
+                              "type": "TextRun",
+                              "text": "We’re preparing the next case study. Return soon, or start a conversation about your own project.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 2090,
+        "y": 0,
+        "width": 390,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

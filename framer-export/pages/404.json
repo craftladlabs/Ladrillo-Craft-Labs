@@ -1,0 +1,1330 @@
+{
+  "id": "I1t84mLuM",
+  "type": "WebPageNode",
+  "name": "404",
+  "$breakpoints": [
+    {
+      "id": "RaDdiQHMt",
+      "name": "Desktop",
+      "mediaQueryRange": "(min-width: 1200px)"
+    },
+    {
+      "id": "kNlDcXjTb",
+      "name": "Tablet",
+      "mediaQueryRange": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "id": "CMkm19m8A",
+      "name": "Phone",
+      "mediaQueryRange": "(max-width: 809.98px)"
+    }
+  ],
+  "$layoutTemplateDisplayName": "Subpages",
+  "$layoutTemplateId": "OF7SRpWA4",
+  "$parentId": "sn7IXw6X9",
+  "layoutTemplate": "OF7SRpWA4",
+  "metadata": {
+    "title": "Page Not Found — Contora",
+    "description": "The page you requested could not be found. Explore Contora’s work or return home.",
+    "socialImage": "data:framer/asset-reference,X0R1bF9WijaTCk8az5Gu9cei8.png?originalFilename=c1.png&width=1200&height=630",
+    "noIndex": true,
+    "noIndexSite": false
+  },
+  "path": "/404",
+  "variables": [],
+  "children": [
+    {
+      "id": "RaDdiQHMt",
+      "type": "FrameNode",
+      "name": "Desktop",
+      "$groundNodeId": "RaDdiQHMt",
+      "$isPrimary": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(min-width: 1200px)",
+        "name": "Desktop"
+      },
+      "$scopeId": "I1t84mLuM",
+      "gap": "0px",
+      "height": "auto",
+      "htmlTag": "main",
+      "layout": "stack",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "1200px",
+      "children": [
+        {
+          "id": "r3mG67bbJ",
+          "type": "FrameNode",
+          "name": "Page Not Found",
+          "$groundNodeId": "RaDdiQHMt",
+          "$mediaQuery": {
+            "range": "(min-width: 1200px)",
+            "name": "Desktop"
+          },
+          "$scopeId": "I1t84mLuM",
+          "fill": "var(--token-eff49d08-d682-4bb8-8d74-782c35b38db5)",
+          "gap": "32px",
+          "gridAlignment": "start",
+          "gridColumnCount": 12,
+          "gridColumnMinWidth": "50px",
+          "gridRowCount": 1,
+          "gridRowHeight": "200px",
+          "gridRowHeightType": "auto",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "grid",
+          "maxWidth": "1920px",
+          "minHeight": "78vh",
+          "padding": "112px 32px 112px 32px",
+          "paddingBottom": "112px",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "paddingTop": "112px",
+          "position": "relative",
+          "width": "1fr",
+          "children": [
+            {
+              "id": "k0Q4W1ib8",
+              "type": "FrameNode",
+              "name": "Error Code",
+              "$groundNodeId": "RaDdiQHMt",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "I1t84mLuM",
+              "gap": "0px",
+              "gridItemColumnSpan": 7,
+              "height": "auto",
+              "layout": "stack",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "DeIB_TrSQ",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "RaDdiQHMt",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-4a13eba7-b749-4617-874b-e90a2dc92581)",
+                  "textStylePreset": "wdporkdYe",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "404",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:DeIB_TrSQ:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-4a13eba7-b749-4617-874b-e90a2dc92581)",
+                      "textStylePreset": "wdporkdYe",
+                      "children": [
+                        {
+                          "id": "v:DeIB_TrSQ:n1",
+                          "type": "TextRun",
+                          "text": "404",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-4a13eba7-b749-4617-874b-e90a2dc92581)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "FQ_GY4Bg2",
+              "type": "FrameNode",
+              "name": "Error Message",
+              "$groundNodeId": "RaDdiQHMt",
+              "$mediaQuery": {
+                "range": "(min-width: 1200px)",
+                "name": "Desktop"
+              },
+              "$scopeId": "I1t84mLuM",
+              "gap": "24px",
+              "gridItemColumnSpan": 5,
+              "height": "auto",
+              "layout": "stack",
+              "minHeight": "560px",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "end",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "wyb4UHN2s",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "RaDdiQHMt",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                  "textStylePreset": "Yr2x_e407",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "ERROR / ROUTE NOT FOUND",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:wyb4UHN2s:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                      "textStylePreset": "Yr2x_e407",
+                      "children": [
+                        {
+                          "id": "v:wyb4UHN2s:n1",
+                          "type": "TextRun",
+                          "text": "ERROR / ROUTE NOT FOUND",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "SQL8vv_dD",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "RaDdiQHMt",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                  "textStylePreset": "u6zvQPzzQ",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "h1",
+                  "text": "This page isn’t part of the system.",
+                  "textWrap": "balance",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:SQL8vv_dD:n0",
+                      "type": "TextBlock",
+                      "tag": "h1",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "u6zvQPzzQ",
+                      "children": [
+                        {
+                          "id": "v:SQL8vv_dD:n1",
+                          "type": "TextRun",
+                          "text": "This page isn’t part of the system.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "Bc0myOL7c",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "RaDdiQHMt",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                  "textStylePreset": "BZIZ5gUl_",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "The work is still here. Return to the studio or browse the complete project archive.",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:Bc0myOL7c:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "children": [
+                        {
+                          "id": "v:Bc0myOL7c:n1",
+                          "type": "TextRun",
+                          "text": "The work is still here. Return to the studio or browse the complete project archive.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "AXDO5AAug",
+                  "type": "FrameNode",
+                  "name": "Page Actions",
+                  "$groundNodeId": "RaDdiQHMt",
+                  "$mediaQuery": {
+                    "range": "(min-width: 1200px)",
+                    "name": "Desktop"
+                  },
+                  "$scopeId": "I1t84mLuM",
+                  "gap": "12px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": true,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "kYLaF5yXO",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Button",
+                      "$groundNodeId": "RaDdiQHMt",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "I1t84mLuM",
+                      "paginationVariants": null,
+                      "component": "IjtC6TuFS",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "auto",
+                      "$control__variant": "yvspiNaWt",
+                      "$control__Gf52lJ3i0": "Back home",
+                      "$control__M0_O87cWV": "/",
+                      "$control__RIuQ1KRiE": "Return home",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "fkLMX01L4",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Button",
+                      "$groundNodeId": "RaDdiQHMt",
+                      "$mediaQuery": {
+                        "range": "(min-width: 1200px)",
+                        "name": "Desktop"
+                      },
+                      "$scopeId": "I1t84mLuM",
+                      "paginationVariants": null,
+                      "component": "IjtC6TuFS",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "auto",
+                      "$control__variant": "NQoC6Mvks",
+                      "$control__Gf52lJ3i0": "View projects",
+                      "$control__M0_O87cWV": "/work",
+                      "$control__RIuQ1KRiE": "Open archive",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -280,
+                "width": 200,
+                "height": 560
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -312,
+            "width": 200,
+            "height": 624
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 200
+      }
+    },
+    {
+      "id": "kNlDcXjTb",
+      "type": "FrameNode",
+      "name": "Tablet",
+      "$groundNodeId": "kNlDcXjTb",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+        "name": "Tablet"
+      },
+      "$originalId": "RaDdiQHMt",
+      "$scopeId": "I1t84mLuM",
+      "gap": "0px",
+      "height": "auto",
+      "htmlTag": "main",
+      "layout": "stack",
+      "left": "1240px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "810px",
+      "children": [
+        {
+          "id": "kNlDcXjTbr3mG67bbJ",
+          "type": "FrameNode",
+          "name": "Page Not Found",
+          "$groundNodeId": "kNlDcXjTb",
+          "$mediaQuery": {
+            "range": "(min-width: 810px) and (max-width: 1199.98px)",
+            "name": "Tablet"
+          },
+          "$originalId": "r3mG67bbJ",
+          "$replicaId": "kNlDcXjTb",
+          "$scopeId": "I1t84mLuM",
+          "fill": "var(--token-eff49d08-d682-4bb8-8d74-782c35b38db5)",
+          "gap": "48px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "minHeight": "720px",
+          "padding": "96px 24px 96px 24px",
+          "paddingBottom": "96px",
+          "paddingLeft": "24px",
+          "paddingRight": "24px",
+          "paddingTop": "96px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "kNlDcXjTbk0Q4W1ib8",
+              "type": "FrameNode",
+              "name": "Error Code",
+              "$groundNodeId": "kNlDcXjTb",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "k0Q4W1ib8",
+              "$replicaId": "kNlDcXjTb",
+              "$scopeId": "I1t84mLuM",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "kNlDcXjTbDeIB_TrSQ",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "kNlDcXjTb",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "DeIB_TrSQ",
+                  "$replicaId": "kNlDcXjTb",
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-4a13eba7-b749-4617-874b-e90a2dc92581)",
+                  "textStylePreset": "wdporkdYe",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "404",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:kNlDcXjTbDeIB_TrSQ:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-4a13eba7-b749-4617-874b-e90a2dc92581)",
+                      "textStylePreset": "wdporkdYe",
+                      "children": [
+                        {
+                          "id": "v:kNlDcXjTbDeIB_TrSQ:n1",
+                          "type": "TextRun",
+                          "text": "404",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-4a13eba7-b749-4617-874b-e90a2dc92581)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "kNlDcXjTbFQ_GY4Bg2",
+              "type": "FrameNode",
+              "name": "Error Message",
+              "$groundNodeId": "kNlDcXjTb",
+              "$mediaQuery": {
+                "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                "name": "Tablet"
+              },
+              "$originalId": "FQ_GY4Bg2",
+              "$replicaId": "kNlDcXjTb",
+              "$scopeId": "I1t84mLuM",
+              "gap": "24px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "620px",
+              "minHeight": "0px",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "end",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "kNlDcXjTbwyb4UHN2s",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "kNlDcXjTb",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "wyb4UHN2s",
+                  "$replicaId": "kNlDcXjTb",
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                  "textStylePreset": "Yr2x_e407",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "ERROR / ROUTE NOT FOUND",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:kNlDcXjTbwyb4UHN2s:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                      "textStylePreset": "Yr2x_e407",
+                      "children": [
+                        {
+                          "id": "v:kNlDcXjTbwyb4UHN2s:n1",
+                          "type": "TextRun",
+                          "text": "ERROR / ROUTE NOT FOUND",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "kNlDcXjTbSQL8vv_dD",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "kNlDcXjTb",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "SQL8vv_dD",
+                  "$replicaId": "kNlDcXjTb",
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                  "textStylePreset": "u6zvQPzzQ",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "h1",
+                  "text": "This page isn’t part of the system.",
+                  "textWrap": "balance",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:kNlDcXjTbSQL8vv_dD:n0",
+                      "type": "TextBlock",
+                      "tag": "h1",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "u6zvQPzzQ",
+                      "children": [
+                        {
+                          "id": "v:kNlDcXjTbSQL8vv_dD:n1",
+                          "type": "TextRun",
+                          "text": "This page isn’t part of the system.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "kNlDcXjTbBc0myOL7c",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "kNlDcXjTb",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "Bc0myOL7c",
+                  "$replicaId": "kNlDcXjTb",
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                  "textStylePreset": "BZIZ5gUl_",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "The work is still here. Return to the studio or browse the complete project archive.",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:kNlDcXjTbBc0myOL7c:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "children": [
+                        {
+                          "id": "v:kNlDcXjTbBc0myOL7c:n1",
+                          "type": "TextRun",
+                          "text": "The work is still here. Return to the studio or browse the complete project archive.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "kNlDcXjTbAXDO5AAug",
+                  "type": "FrameNode",
+                  "name": "Page Actions",
+                  "$groundNodeId": "kNlDcXjTb",
+                  "$mediaQuery": {
+                    "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                    "name": "Tablet"
+                  },
+                  "$originalId": "AXDO5AAug",
+                  "$replicaId": "kNlDcXjTb",
+                  "$scopeId": "I1t84mLuM",
+                  "gap": "12px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": true,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "kNlDcXjTbkYLaF5yXO",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Button",
+                      "$groundNodeId": "kNlDcXjTb",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "kYLaF5yXO",
+                      "$replicaId": "kNlDcXjTb",
+                      "$scopeId": "I1t84mLuM",
+                      "paginationVariants": null,
+                      "component": "IjtC6TuFS",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "auto",
+                      "$control__variant": "yvspiNaWt",
+                      "$control__Gf52lJ3i0": "Back home",
+                      "$control__M0_O87cWV": "/",
+                      "$control__RIuQ1KRiE": "Return home",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "kNlDcXjTbfkLMX01L4",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Button",
+                      "$groundNodeId": "kNlDcXjTb",
+                      "$mediaQuery": {
+                        "range": "(min-width: 810px) and (max-width: 1199.98px)",
+                        "name": "Tablet"
+                      },
+                      "$originalId": "fkLMX01L4",
+                      "$replicaId": "kNlDcXjTb",
+                      "$scopeId": "I1t84mLuM",
+                      "paginationVariants": null,
+                      "component": "IjtC6TuFS",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "auto",
+                      "$control__variant": "NQoC6Mvks",
+                      "$control__Gf52lJ3i0": "View projects",
+                      "$control__M0_O87cWV": "/work",
+                      "$control__RIuQ1KRiE": "Open archive",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -360,
+            "width": 200,
+            "height": 720
+          }
+        }
+      ],
+      "$rect": {
+        "x": 1240,
+        "y": 0,
+        "width": 810,
+        "height": 200
+      }
+    },
+    {
+      "id": "CMkm19m8A",
+      "type": "FrameNode",
+      "name": "Phone",
+      "$groundNodeId": "CMkm19m8A",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Subpages",
+      "$layoutTemplateId": "OF7SRpWA4",
+      "$mediaQuery": {
+        "range": "(max-width: 809.98px)",
+        "name": "Phone"
+      },
+      "$originalId": "RaDdiQHMt",
+      "$scopeId": "I1t84mLuM",
+      "gap": "0px",
+      "height": "auto",
+      "htmlTag": "main",
+      "layout": "stack",
+      "left": "2090px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "390px",
+      "children": [
+        {
+          "id": "CMkm19m8Ar3mG67bbJ",
+          "type": "FrameNode",
+          "name": "Page Not Found",
+          "$groundNodeId": "CMkm19m8A",
+          "$mediaQuery": {
+            "range": "(max-width: 809.98px)",
+            "name": "Phone"
+          },
+          "$originalId": "r3mG67bbJ",
+          "$replicaId": "CMkm19m8A",
+          "$scopeId": "I1t84mLuM",
+          "fill": "var(--token-eff49d08-d682-4bb8-8d74-782c35b38db5)",
+          "gap": "32px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "maxWidth": "1920px",
+          "minHeight": "0px",
+          "padding": "64px 16px 80px 16px",
+          "paddingBottom": "80px",
+          "paddingLeft": "16px",
+          "paddingRight": "16px",
+          "paddingTop": "64px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "CMkm19m8Ak0Q4W1ib8",
+              "type": "FrameNode",
+              "name": "Error Code",
+              "$groundNodeId": "CMkm19m8A",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "k0Q4W1ib8",
+              "$replicaId": "CMkm19m8A",
+              "$scopeId": "I1t84mLuM",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "CMkm19m8ADeIB_TrSQ",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "CMkm19m8A",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "DeIB_TrSQ",
+                  "$replicaId": "CMkm19m8A",
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-4a13eba7-b749-4617-874b-e90a2dc92581)",
+                  "textStylePreset": "wdporkdYe",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "404",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:CMkm19m8ADeIB_TrSQ:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-4a13eba7-b749-4617-874b-e90a2dc92581)",
+                      "textStylePreset": "wdporkdYe",
+                      "children": [
+                        {
+                          "id": "v:CMkm19m8ADeIB_TrSQ:n1",
+                          "type": "TextRun",
+                          "text": "404",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-4a13eba7-b749-4617-874b-e90a2dc92581)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "CMkm19m8AFQ_GY4Bg2",
+              "type": "FrameNode",
+              "name": "Error Message",
+              "$groundNodeId": "CMkm19m8A",
+              "$mediaQuery": {
+                "range": "(max-width: 809.98px)",
+                "name": "Phone"
+              },
+              "$originalId": "FQ_GY4Bg2",
+              "$replicaId": "CMkm19m8A",
+              "$scopeId": "I1t84mLuM",
+              "gap": "20px",
+              "height": "auto",
+              "layout": "stack",
+              "minHeight": "0px",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "end",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "CMkm19m8Awyb4UHN2s",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "CMkm19m8A",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "wyb4UHN2s",
+                  "$replicaId": "CMkm19m8A",
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                  "textStylePreset": "Yr2x_e407",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "ERROR / ROUTE NOT FOUND",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:CMkm19m8Awyb4UHN2s:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)",
+                      "textStylePreset": "Yr2x_e407",
+                      "children": [
+                        {
+                          "id": "v:CMkm19m8Awyb4UHN2s:n1",
+                          "type": "TextRun",
+                          "text": "ERROR / ROUTE NOT FOUND",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-2aea2ebf-b103-4d55-baa3-77ccb99a835b)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "CMkm19m8ASQL8vv_dD",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "CMkm19m8A",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "SQL8vv_dD",
+                  "$replicaId": "CMkm19m8A",
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                  "textStylePreset": "u6zvQPzzQ",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "h1",
+                  "text": "This page isn’t part of the system.",
+                  "textWrap": "balance",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:CMkm19m8ASQL8vv_dD:n0",
+                      "type": "TextBlock",
+                      "tag": "h1",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)",
+                      "textStylePreset": "u6zvQPzzQ",
+                      "children": [
+                        {
+                          "id": "v:CMkm19m8ASQL8vv_dD:n1",
+                          "type": "TextRun",
+                          "text": "This page isn’t part of the system.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-25b59b73-c754-4b12-bc58-444b2db094e5)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "CMkm19m8ABc0myOL7c",
+                  "type": "RichTextNode",
+                  "$groundNodeId": "CMkm19m8A",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "Bc0myOL7c",
+                  "$replicaId": "CMkm19m8A",
+                  "$scopeId": "I1t84mLuM",
+                  "textAlignment": "start",
+                  "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                  "textStylePreset": "BZIZ5gUl_",
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "The work is still here. Return to the studio or browse the complete project archive.",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:CMkm19m8ABc0myOL7c:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)",
+                      "textStylePreset": "BZIZ5gUl_",
+                      "children": [
+                        {
+                          "id": "v:CMkm19m8ABc0myOL7c:n1",
+                          "type": "TextRun",
+                          "text": "The work is still here. Return to the studio or browse the complete project archive.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-3cafe05c-360e-4423-9690-78ea3bdebedd)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "CMkm19m8AAXDO5AAug",
+                  "type": "FrameNode",
+                  "name": "Page Actions",
+                  "$groundNodeId": "CMkm19m8A",
+                  "$mediaQuery": {
+                    "range": "(max-width: 809.98px)",
+                    "name": "Phone"
+                  },
+                  "$originalId": "AXDO5AAug",
+                  "$replicaId": "CMkm19m8A",
+                  "$scopeId": "I1t84mLuM",
+                  "gap": "10px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": true,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "CMkm19m8AkYLaF5yXO",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Button",
+                      "$groundNodeId": "CMkm19m8A",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "kYLaF5yXO",
+                      "$replicaId": "CMkm19m8A",
+                      "$scopeId": "I1t84mLuM",
+                      "paginationVariants": null,
+                      "component": "IjtC6TuFS",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__variant": "yvspiNaWt",
+                      "$control__Gf52lJ3i0": "Back home",
+                      "$control__M0_O87cWV": "/",
+                      "$control__RIuQ1KRiE": "Return home",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "CMkm19m8AfkLMX01L4",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Button",
+                      "$groundNodeId": "CMkm19m8A",
+                      "$mediaQuery": {
+                        "range": "(max-width: 809.98px)",
+                        "name": "Phone"
+                      },
+                      "$originalId": "fkLMX01L4",
+                      "$replicaId": "CMkm19m8A",
+                      "$scopeId": "I1t84mLuM",
+                      "paginationVariants": null,
+                      "component": "IjtC6TuFS",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__variant": "NQoC6Mvks",
+                      "$control__Gf52lJ3i0": "View projects",
+                      "$control__M0_O87cWV": "/work",
+                      "$control__RIuQ1KRiE": "Open archive",
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 2090,
+        "y": 0,
+        "width": 390,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}
