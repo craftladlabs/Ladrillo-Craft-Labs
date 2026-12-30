@@ -450,7 +450,7 @@ export default function App() {
               <SwissButton
                 href="#flagship"
                 variant="primary"
-                hoverLabel="StreamPlayer v2.0.1"
+                hoverLabel="StreamPlayer v3.0.1"
                 onTransition={triggerLoader}
               >
                 Explore StreamPlayer
@@ -626,7 +626,7 @@ export default function App() {
                       className="w-36 h-36 sm:w-40 sm:h-40 object-contain select-none"
                     />
                     <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#B8FF2C]">
-                      v2.0.1 · API 26+
+                      v3.0.1 · API 26+
                     </span>
                   </div>
 
@@ -685,7 +685,7 @@ export default function App() {
                       </span>
                       <span className="font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-electricCobalt flex items-center gap-2">
                         <span className="w-2 h-2 bg-cyberLime border border-electricCobalt inline-block" />
-                        v2.0.1 Live
+                        v3.0.1 Live
                       </span>
                     </div>
 
