@@ -129,14 +129,13 @@ export function QuickReturnHeader({ onTransition, theme = 'cyber', onCycleTheme 
           </button>
 
           <SwissButton
-            href="https://shorturl.at/KRSsh"
-            external
+            href="#flagship"
             variant="primary"
-            hoverLabel="Get APK v2.0.1"
+            hoverLabel="Our Products"
             onTransition={onTransition}
             className="hidden sm:inline-flex !py-2.5 !px-4 !text-[11px]"
           >
-            Download v2.0.1
+            View Products
           </SwissButton>
 
           <button
@@ -191,14 +190,14 @@ export function QuickReturnHeader({ onTransition, theme = 'cyber', onCycleTheme 
               Theme: {activeTheme.label} (Change)
             </SwissButton>
             <SwissButton
-              href="https://shorturl.at/KRSsh"
-              external
+              href="#flagship"
               variant="primary"
-              hoverLabel="Get APK v2.0.1"
+              hoverLabel="Our Products"
               onTransition={onTransition}
+              onClick={() => setMenuOpen(false)}
               className="w-full"
             >
-              Download StreamPlayer v2.0.1
+              View Products
             </SwissButton>
             <SwissButton
               href="https://github.com/craftladlabs"

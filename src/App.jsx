@@ -654,13 +654,13 @@ export default function App() {
 
                     <div className="flex flex-wrap items-center gap-3">
                       <SwissButton
-                        href="https://shorturl.at/KRSsh"
+                        href="https://streamplayerapp.netlify.app/"
                         external
-                        variant="accent"
-                        hoverLabel="Get APK v2.0.1"
+                        variant="primary"
+                        hoverLabel="Visit Site ↗"
                         onTransition={triggerLoader}
                       >
-                        Download v2.0.1 Release
+                        Official Site
                       </SwissButton>
                       <SwissButton
                         href="#privacy"
@@ -822,13 +822,12 @@ export default function App() {
                   </div>
                   <div className="flex flex-wrap gap-3">
                     <SwissButton
-                      href="https://shorturl.at/KRSsh"
-                      external
+                      href="#contact"
                       variant="dark"
-                      hoverLabel="Download APK"
+                      hoverLabel="Get in Touch"
                       onTransition={triggerLoader}
                     >
-                      StreamPlayer v2.0.1
+                      Contact
                     </SwissButton>
                   </div>
                 </article>
@@ -1001,6 +1000,13 @@ export default function App() {
                     <span>Social &amp; Channels</span>
                     <span className="font-mono text-[12px] text-inkMeta">linktr.ee/sidxoid ↗</span>
                   </a>
+                  <a
+                    href="mailto:craftladlabs@gmail.com"
+                    className="flex items-center justify-between py-3 border-b border-line text-ink hover:text-electricCobalt transition-colors"
+                  >
+                    <span>Email</span>
+                    <span className="font-mono text-[12px] text-inkMeta">craftladlabs@gmail.com ↗</span>
+                  </a>
                 </div>
               </div>
 
@@ -1140,13 +1146,12 @@ export default function App() {
                   </h2>
                   <div className="flex flex-wrap items-center gap-3">
                     <SwissButton
-                      href="https://shorturl.at/KRSsh"
-                      external
+                      href="#flagship"
                       variant="primary"
-                      hoverLabel="Get APK v2.0.1"
+                      hoverLabel="Our Products"
                       onTransition={triggerLoader}
                     >
-                      Download StreamPlayer v2.0.1
+                      View Products
                     </SwissButton>
                     <SwissButton
                       href="#privacy"
@@ -1157,6 +1162,12 @@ export default function App() {
                       Privacy Policy
                     </SwissButton>
                   </div>
+                  <a
+                    href="mailto:craftladlabs@gmail.com"
+                    className="font-mono text-[14px] font-medium text-electricCobalt hover:text-ink underline underline-offset-4 transition-colors"
+                  >
+                    craftladlabs@gmail.com
+                  </a>
                 </div>
               </Reveal>
 
