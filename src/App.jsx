@@ -544,16 +544,16 @@ export default function App() {
             </div>
 
             {/* Uploaded Image 1 + Transparent CLL Brand Tile */}
-            <Reveal delay={100} className="mt-10 md:mt-14 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-              <div className="lg:col-span-7 overflow-hidden bg-surfaceAlt border border-line">
+            <div className="mt-10 md:mt-14 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+              <Reveal variant="curtain" className="lg:col-span-7 overflow-hidden bg-surfaceAlt border border-line">
                 <img
                   src={APPROACH_IMAGE}
                   alt="Native Android. Zero Bloat. — craftladlabs engineering setup"
                   loading="lazy"
                   className="w-full h-full aspect-[16/9] object-cover block"
                 />
-              </div>
-              <div className="lg:col-span-5 bg-surfaceAlt border border-line p-6 md:p-8 flex flex-col justify-between gap-8">
+              </Reveal>
+              <Reveal delay={100} className="lg:col-span-5 bg-surfaceAlt border border-line p-6 md:p-8 flex flex-col justify-between gap-8">
                 <div className="flex flex-col items-start gap-4">
                   <CllLogoMark className="w-[210px] sm:w-[240px] h-auto" />
                   <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -578,8 +578,8 @@ export default function App() {
                     <div className="font-mono text-[11px] text-inkMeta mt-1">Direct APK</div>
                   </div>
                 </div>
-              </div>
-            </Reveal>
+              </Reveal>
+            </div>
           </section>
 
           {/* ---- FLAGSHIP EXHIBITION — STREAMPLAYER ---- */}
@@ -699,7 +699,7 @@ export default function App() {
                             type="button"
                             onClick={() => {
                               if (activeStreamTab !== key) {
-                                triggerLoader(() => setActiveStreamTab(key));
+                                setActiveStreamTab(key);
                               }
                             }}
                             className={`py-4 px-2 font-mono text-[11px] font-medium uppercase tracking-[0.06em] transition-colors cursor-pointer ${
@@ -715,7 +715,7 @@ export default function App() {
                     </div>
 
                     {/* Active Spec View */}
-                    <div className="pt-7">
+                    <div key={activeStreamTab} className="stream-tab-content pt-7">
                       <p className="font-mono text-[11px] font-medium uppercase tracking-[0.12em] text-hotMagenta mb-2.5">
                         {currentTab.badge}
                       </p>
@@ -729,7 +729,7 @@ export default function App() {
                   </div>
 
                   {/* Spec Rows */}
-                  <div className="border-t border-line divide-y divide-line">
+                  <div key={activeStreamTab} className="stream-tab-content border-t border-line divide-y divide-line">
                     {currentTab.specs.map((spec) => (
                       <div
                         key={spec.label}
@@ -771,7 +771,7 @@ export default function App() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {/* Uploaded Image 2 */}
-              <Reveal className="overflow-hidden bg-surfaceAlt border border-line">
+              <Reveal variant="curtain" className="overflow-hidden bg-surfaceAlt border border-line">
                 <img
                   src={PROCESS_IMAGE}
                   alt="Ship What Matters — Kotlin, C++ NDK, Media3 bench"
@@ -950,15 +950,15 @@ export default function App() {
             className="bg-surface border border-line px-6 md:px-8 py-20 md:py-28 scroll-mt-16"
           >
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-              <Reveal className="lg:col-span-5 flex flex-col gap-7">
-                <div className="w-full max-w-[380px] overflow-hidden bg-ink">
+              <div className="lg:col-span-5 flex flex-col gap-7">
+                <Reveal variant="curtain" className="w-full max-w-[380px] overflow-hidden bg-ink">
                   <img
                     src={CONTACT_IMAGE}
                     alt="Minimalist atmospheric studio lighting"
                     loading="lazy"
                     className="w-full aspect-[4/3] object-cover block"
                   />
-                </div>
+                </Reveal>
 
                 <div>
                   <p className="font-mono text-[11px] font-medium leading-[1.2] tracking-label uppercase text-hotMagenta mb-3">
@@ -1002,7 +1002,7 @@ export default function App() {
                     <span className="font-mono text-[12px] text-inkMeta">linktr.ee/sidxoid ↗</span>
                   </a>
                 </div>
-              </Reveal>
+              </div>
 
               <Reveal delay={80} className="lg:col-span-7">
                 <form

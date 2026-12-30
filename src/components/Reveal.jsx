@@ -2,9 +2,12 @@ import { useEffect, useRef, useState } from 'react';
 
 /**
  * Reveal
- * Lightweight IntersectionObserver scroll reveal inspired by SwissMotion.tsx.
+ * GPU-only scroll-driven reveal that animates once and stays settled.
+ * Supports:
+ * - "fade-up" (default): transform (translate3d) + opacity
+ * - "curtain": clip-path inset curtain wipe for editorial media frames
  */
-export function Reveal({ children, delay = 0, className = '' }) {
+export function Reveal({ children, delay = 0, variant = 'fade-up', className = '' }) {
   const ref = useRef(null);
   const [visible, setVisible] = useState(false);
 
@@ -14,7 +17,7 @@ export function Reveal({ children, delay = 0, className = '' }) {
 
     const revealIfInView = () => {
       const rect = el.getBoundingClientRect();
-      if (rect.top < window.innerHeight && rect.bottom > 0) {
+      if (rect.top < window.innerHeight * 0.98 && rect.bottom > 0) {
         setVisible(true);
         return true;
       }
@@ -32,7 +35,7 @@ export function Reveal({ children, delay = 0, className = '' }) {
           }
         }
       },
-      { threshold: 0.01, rootMargin: '0px 0px 0px 0px' }
+      { threshold: 0.01, rootMargin: '0px 0px -12px 0px' }
     );
 
     observer.observe(el);
@@ -51,10 +54,12 @@ export function Reveal({ children, delay = 0, className = '' }) {
     };
   }, []);
 
+  const baseClass = variant === 'curtain' ? 'swiss-curtain' : 'swiss-reveal';
+
   return (
     <div
       ref={ref}
-      className={`swiss-reveal ${visible ? 'is-visible' : ''} ${className}`}
+      className={`${baseClass} ${visible ? 'is-visible' : ''} ${className}`}
       style={{ transitionDelay: `${delay}ms` }}
     >
       {children}

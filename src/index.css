@@ -400,17 +400,67 @@ code, .font-mono {
   opacity: 1;
 }
 
-/* Swiss Motion Reveal */
+/* GPU-Only Scroll-Linked Reveal (transform/opacity only, animates once and settles) */
 .swiss-reveal {
   opacity: 0;
-  transform: translateY(28px);
-  transition: opacity 0.7s var(--ease-swiss), transform 0.7s var(--ease-swiss);
-  will-change: opacity, transform;
+  transform: translate3d(0, 24px, 0);
+  transition: opacity 0.65s var(--ease-swiss), transform 0.65s var(--ease-swiss);
 }
 
 .swiss-reveal.is-visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: translate3d(0, 0, 0);
+}
+
+/* Clip-Path Curtain Wipe Reveal for Editorial Media Plates */
+.swiss-curtain {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.85s var(--ease-roll);
+}
+
+.swiss-curtain > img {
+  transform: scale(1.05);
+  transition: transform 0.95s var(--ease-swiss);
+}
+
+.swiss-curtain.is-visible {
+  clip-path: inset(0 0 0 0);
+}
+
+.swiss-curtain.is-visible > img {
+  transform: scale(1);
+}
+
+/* GPU-only hairline scroll progress bar inside QuickReturnHeader */
+.scroll-progress-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background-color: var(--color-secondary);
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
+:root[data-theme="dark"] .scroll-progress-bar {
+  background-color: #b8ff2c;
+}
+
+@keyframes stream-tab-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stream-tab-content {
+  animation: stream-tab-enter 0.35s var(--ease-swiss) both;
 }
 
 /* Branded Cyber Lime + Electric Cobalt CLL Loader (ONLY place with solid lime bg) */
@@ -442,23 +492,23 @@ code, .font-mono {
 
 .cll-loader-overlay {
   background-color: #b8ff2c;
-  transition: transform 0.55s var(--ease-roll), opacity 0.35s var(--ease-swiss);
+  transition: clip-path 0.6s var(--ease-roll), opacity 0.3s var(--ease-swiss);
 }
 
 .cll-loader-overlay[data-phase="enter"] {
-  transform: translateY(0%);
+  clip-path: inset(0 0 0 0);
   opacity: 1;
   pointer-events: auto;
 }
 
 .cll-loader-overlay[data-phase="exit"] {
-  transform: translateY(-100%);
+  clip-path: inset(0 0 100% 0);
   opacity: 1;
   pointer-events: none;
 }
 
 .cll-loader-overlay[data-phase="idle"] {
-  transform: translateY(-100%);
+  clip-path: inset(0 0 100% 0);
   opacity: 0;
   pointer-events: none;
 }
@@ -472,15 +522,20 @@ code, .font-mono {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .swiss-reveal {
+  .swiss-reveal,
+  .swiss-curtain,
+  .swiss-curtain > img {
     opacity: 1 !important;
     transform: none !important;
+    clip-path: none !important;
     transition: none !important;
   }
   .swiss-btn-roll > span,
+  .stream-tab-content,
   .cll-loader-overlay,
   .cll-loader-logo,
-  .cll-loader-progress {
+  .cll-loader-progress,
+  .scroll-progress-bar {
     transition: none !important;
     animation: none !important;
   }

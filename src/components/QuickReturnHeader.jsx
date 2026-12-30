@@ -23,6 +23,7 @@ const THEME_META = {
 export function QuickReturnHeader({ onTransition, theme = 'cyber', onCycleTheme }) {
   const [visible, setVisible] = useState(true);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [scrollProgress, setScrollProgress] = useState(0);
   const lastScrollY = useRef(0);
   const scrollDelta = useRef(0);
 
@@ -34,6 +35,9 @@ export function QuickReturnHeader({ onTransition, theme = 'cyber', onCycleTheme 
 
     const onScroll = () => {
       const current = window.scrollY || 0;
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      setScrollProgress(Math.min(1, Math.max(0, current / maxScroll)));
+
       const diff = current - lastScrollY.current;
       scrollDelta.current += diff;
 
@@ -154,6 +158,13 @@ export function QuickReturnHeader({ onTransition, theme = 'cyber', onCycleTheme 
           </button>
         </div>
       </div>
+
+      {/* GPU-only scroll progress bar */}
+      <div
+        className="scroll-progress-bar"
+        style={{ transform: `scaleX(${scrollProgress})` }}
+        aria-hidden="true"
+      />
 
       {/* Mobile Drawer */}
       {menuOpen && (
