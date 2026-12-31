@@ -5,8 +5,7 @@ import { QuickReturnHeader } from './components/QuickReturnHeader';
 import { Reveal } from './components/Reveal';
 import { SwissButton } from './components/SwissButton';
 
-const HERO_VIDEO = 'https://framerusercontent.com/assets/TUYdJNb4F5FkPOy0XD1vWVIZY.mp4';
-const HERO_POSTER = 'https://framerusercontent.com/images/YTKizlePGdhI9QXZQ2TWE7cXgtg.png';
+const HERO_VIDEO = '/cll-outro.mp4';
 const APPROACH_IMAGE = '/studio-native-android.jpg';
 const PROCESS_IMAGE = '/studio-ship-what-matters.jpg';
 const CONTACT_IMAGE = 'https://framerusercontent.com/images/Ztsh1waF6cXu6Nljn0tIedrS4YY.png';
@@ -392,7 +391,6 @@ export default function App() {
       <section className="relative h-[100svh] min-h-[620px] w-full overflow-hidden bg-inkPure">
         <video
           src={HERO_VIDEO}
-          poster={HERO_POSTER}
           autoPlay
           loop
           muted
